@@ -21,7 +21,7 @@ Mosaik vive tutto sulla microSD. La memoria interna della console non viene tocc
 
 ## 4. Copia i giochi
 
-Spegni la console e collega la scheda al computer: compare un'unità chiamata `ARCADE`. La guida [Caricare i giochi](Caricare-i-giochi) spiega dove mettere i file.
+Spegni la console e collega la scheda al computer: compare un'unità chiamata `MOSAIK` (`ARCADE` sulle schede installate prima della 0.9.6). La guida [Caricare i giochi](Caricare-i-giochi) spiega dove mettere i file.
 
 ## Tornare al sistema originale
 

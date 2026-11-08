@@ -20,7 +20,7 @@
 
 ## In arcade games
 
-Press **Menu** to open the game menu: resume, save and load state, aspect ratio, video filter, bezel, screen rotation, game options, controls, restart, exit. To leave the game choose **Exit to menu**.
+Press **Menu** to open the game menu: resume, save and load state, aspect ratio, video filter, bezel, screen rotation, CPU profile, game options, controls, restart, exit. To leave the game choose **Exit to menu**.
 
 ### Shortcuts (hold Menu)
 

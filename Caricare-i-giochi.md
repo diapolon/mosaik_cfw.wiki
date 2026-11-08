@@ -1,4 +1,4 @@
-Con la console spenta, collega la microSD al computer. Tutto si trova nella cartella `Arcade` dell'unità `ARCADE`.
+Con la console spenta, collega la microSD al computer. Tutto si trova nella cartella `Arcade` dell'unità `MOSAIK` (`ARCADE` sulle schede installate prima della 0.9.6).
 
 > **ROM e BIOS non sono inclusi.** Usa solo copie di giochi di cui hai diritto.
 

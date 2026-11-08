@@ -52,9 +52,10 @@ Settings open with **Start** and are organized in five categories.
 | Clean up images | Deletes images of games no longer on the card. |
 | Update system | Downloads the new version over Wi-Fi. |
 | Update channel | Stable or Development (test builds). |
+| Update notice | Once a day, when Wi-Fi is connected, checks for a new version and shows a notice on the home screen. It doesn't download anything. |
 | Diagnostic log | Off by default. Turn it on to track down a problem: it writes to `Arcade/Logs`, fully from the next start. |
 | About | Space on the card and what uses it. |
 
 ## Per-game settings
 
-From the in-game menu you can change aspect ratio, filter, bezel, rotation, options and controls for that game only.
+From the in-game menu you can change aspect ratio, filter, bezel, rotation, CPU profile, options and controls for that game only. With the CPU profile on Automatic the game uses the general profile; Minimum and Power saving use less power, but heavy games may slow down.

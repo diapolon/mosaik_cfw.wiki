@@ -22,7 +22,7 @@ Check that you wrote the image for your model: `smartpro` or `brickpro` in the f
 
 ## The computer asks to format the card
 
-Say no. The card contains boot partitions your computer can't read: that's normal. The one with your files is called `ARCADE`.
+Say no. The card contains boot partitions your computer can't read: that's normal. The one with your files is called `MOSAIK` (`ARCADE` on cards installed before 0.9.6).
 
 ## Damaged files or odd errors after copying
 

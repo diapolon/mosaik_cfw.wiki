@@ -21,7 +21,7 @@ Mosaik lives entirely on the microSD. The console's internal storage is left alo
 
 ## 4. Copy your games
 
-Turn the console off and connect the card to your computer: a drive called `ARCADE` appears. The [Loading games](Loading-games) guide explains where the files go.
+Turn the console off and connect the card to your computer: a drive called `MOSAIK` (`ARCADE` on cards installed before 0.9.6) appears. The [Loading games](Loading-games) guide explains where the files go.
 
 ## Going back to the original system
 

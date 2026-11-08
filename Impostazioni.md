@@ -52,9 +52,10 @@ Le impostazioni si aprono con **Start** e sono divise in cinque categorie.
 | Pulisci immagini | Elimina le immagini di giochi non più sulla scheda. |
 | Aggiorna sistema | Scarica la versione nuova via Wi-Fi. |
 | Canale aggiornamenti | Stabile o Sviluppo (versioni di prova). |
+| Avviso aggiornamenti | Una volta al giorno, con il Wi-Fi collegato, controlla se c'è una versione nuova e lo segnala nella home. Non scarica nulla. |
 | Registro diagnostico | Spento di base. Accendilo se c'è un problema da capire: scrive in `Arcade/Logs`, del tutto dal prossimo avvio. |
 | Informazioni | Spazio sulla scheda e cosa lo occupa. |
 
 ## Impostazioni del singolo gioco
 
-Dal menu in gioco puoi cambiare proporzioni, filtro, cornice, rotazione, opzioni e comandi solo per quel gioco.
+Dal menu in gioco puoi cambiare proporzioni, filtro, cornice, rotazione, profilo CPU, opzioni e comandi solo per quel gioco. Con il profilo CPU su Automatico il gioco usa il profilo generale; Minimo e Risparmio consumano meno, ma i giochi pesanti possono rallentare.

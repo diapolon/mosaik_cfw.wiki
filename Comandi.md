@@ -20,7 +20,7 @@
 
 ## Nei giochi arcade
 
-Premi **Menu** per aprire il menu del gioco: riprendi, salva e carica stato, proporzioni, filtro video, cornice, rotazione dello schermo, opzioni del gioco, comandi, ricomincia, esci. Per uscire dal gioco scegli **Esci al menu**.
+Premi **Menu** per aprire il menu del gioco: riprendi, salva e carica stato, proporzioni, filtro video, cornice, rotazione dello schermo, profilo CPU, opzioni del gioco, comandi, ricomincia, esci. Per uscire dal gioco scegli **Esci al menu**.
 
 ### Tasti rapidi (tieni premuto Menu)
 

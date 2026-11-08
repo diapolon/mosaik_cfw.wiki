@@ -1,4 +1,4 @@
-With the console off, connect the microSD to your computer. Everything is in the `Arcade` folder of the `ARCADE` drive.
+With the console off, connect the microSD to your computer. Everything is in the `Arcade` folder of the `MOSAIK` drive (`ARCADE` on cards installed before 0.9.6).
 
 > **ROMs and BIOS files are not included.** Only use copies of games you have the right to use.
 
