@@ -10,7 +10,7 @@ Check that you wrote the image for your model: `smartpro` or `brickpro` in the f
 
 ## A game won't start
 
-- The message *The core could not load the ROM* means missing files or a ROM set other than the one required: see [Loading games](Loading-games).
+- Since 0.9.7 the console tells you itself: when a game can't start, **Game diagnosis** says what's missing and where to copy it. You can also open it from the game details: press X, then choose **Game diagnosis**.
 - Run **Verify ROMs** and open the game's details page: it shows what's missing, including a BIOS.
 - Neo Geo games need `neogeo.zip` in `Arcade/Bios`.
 

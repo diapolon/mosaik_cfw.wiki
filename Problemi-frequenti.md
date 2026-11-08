@@ -10,7 +10,7 @@ Controlla di aver scritto l'immagine del tuo modello: `smartpro` o `brickpro` ne
 
 ## Un gioco non parte
 
-- Il messaggio *Il core non ha caricato la ROM* indica file mancanti o una raccolta di ROM diversa da quella richiesta: vedi [Caricare i giochi](Caricare-i-giochi).
+- Dalla 0.9.7 te lo dice la console: quando un gioco non parte, la **Diagnosi del gioco** spiega cosa manca e dove copiarlo. Puoi aprirla anche dalla scheda del gioco: premi X e scegli **Diagnosi del gioco**.
 - Esegui **Verifica ROM** e apri la scheda del gioco: indica cosa manca, compreso un BIOS.
 - I giochi Neo Geo hanno bisogno di `neogeo.zip` in `Arcade/Bios`.
 
