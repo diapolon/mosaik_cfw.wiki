@@ -12,7 +12,7 @@ Networks are remembered. With Wi-Fi connected the time sets itself.
 2. Open **Settings → Tools → Update system**.
 3. Press **A** to download. When the download has been checked, press **A** again to install. The console restarts when it's done.
 
-> ROMs, saves and settings are left untouched. Every update is signed and checked before it is installed, and if the new system fails to start, the console goes back to the previous one by itself.
+> ROMs, saves and settings are left untouched. Every update is signed and checked before it is installed, and if a new system fails to start, the console tries to go back to the previous one by itself. This does not cover every failure: in the worst case, write the image to the card again.
 
 ## Update channel
 

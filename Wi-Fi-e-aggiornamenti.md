@@ -12,7 +12,7 @@ Le reti restano memorizzate. Con il Wi-Fi collegato l'ora si regola da sola.
 2. Apri **Impostazioni → Strumenti → Aggiorna sistema**.
 3. Premi **A** per scaricare. Quando il download è stato controllato, premi di nuovo **A** per installare. Alla fine la console si riavvia.
 
-> ROM, salvataggi e impostazioni non vengono toccati. Ogni aggiornamento è firmato e controllato prima di essere installato, e se il sistema nuovo non parte la console torna da sola a quello precedente.
+> ROM, salvataggi e impostazioni non vengono toccati. Ogni aggiornamento è firmato e controllato prima di essere installato, e se un sistema nuovo non parte la console prova a tornare da sola a quello precedente. Non copre ogni guasto: nel caso peggiore, riscrivi l'immagine sulla scheda.
 
 ## Canale degli aggiornamenti
 
