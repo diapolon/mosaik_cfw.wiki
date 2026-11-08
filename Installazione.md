@@ -2,7 +2,7 @@ Mosaik vive tutto sulla microSD. La memoria interna della console non viene tocc
 
 ## 1. Scrivi l'immagine
 
-1. [Scarica l'immagine](https://github.com/diapolon/mosaik_cfw/releases) del tuo modello. Non serve decomprimerla.
+1. [Scarica l'immagine](https://github.com/diapolon/mosaik_cfw/releases) del tuo modello. Non serve decomprimerla. **Controlla il nome del file: con l'immagine dell'altro modello la console non parte.** Non si rovina nulla: basta scrivere quella giusta.
 2. Apri [balenaEtcher](https://etcher.balena.io/), scegli il file e la microSD, poi avvia la scrittura. Etcher controlla da solo che la copia sia corretta.
 
 > **Tutto ciò che c'è sulla scheda viene cancellato.** Se il computer alla fine chiede di formattare una parte della scheda, rispondi di no.

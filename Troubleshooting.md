@@ -1,3 +1,7 @@
+## The console doesn't turn on with the card
+
+Check that you wrote the image for your model: `smartpro` or `brickpro` in the file name. With the wrong one the console doesn't start, but nothing gets damaged: write the right image. Without the card the original system starts as usual.
+
 ## Black or red screen at startup
 
 1. Hold the power button for 10-20 seconds.

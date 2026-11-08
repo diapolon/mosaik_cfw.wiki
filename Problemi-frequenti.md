@@ -1,3 +1,7 @@
+## La console non si accende con la scheda
+
+Controlla di aver scritto l'immagine del tuo modello: `smartpro` o `brickpro` nel nome del file. Con quella sbagliata la console non parte, ma non si rovina nulla: scrivi l'immagine giusta. Senza la scheda parte il sistema originale, come sempre.
+
 ## Schermo nero o rosso all'avvio
 
 1. Tieni premuto il tasto di accensione per 10-20 secondi.
