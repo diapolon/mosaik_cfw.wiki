@@ -1,0 +1,59 @@
+Le impostazioni si aprono con **Start** e sono divise in cinque categorie.
+
+![Le impostazioni di Mosaik, divise in categorie](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/settings.png)
+
+## Schermo e suono
+
+| Voce | Descrizione |
+|---|---|
+| Luminosità, Volume | Valgono anche nei giochi. |
+| Musica | Musica di sottofondo dai file nella cartella `Music`. A passa al brano successivo. |
+| LED | Effetto delle luci: spente, fisse, respiro o pulsazione. A batteria scarica lampeggiano in rosso. |
+| Colore e luminosità dei LED | «Tema» usa il colore principale del tema scelto. |
+
+## Aspetto
+
+| Voce | Descrizione |
+|---|---|
+| Tema, Variante | Tessera, Cabinato e Onda, con le loro combinazioni di colori. |
+| Lingua | Italiano, inglese, tedesco, spagnolo, francese e portoghese. |
+| Miniature per riga | Quante copertine mostrare in ogni riga della libreria. |
+| Copertine in home | Grandezza delle copertine, nei temi a carosello. |
+| Salvaschermo | Le schermate dei tuoi giochi oppure lo schermo spento, dopo 2 o 5 minuti. |
+
+## Giochi
+
+| Voce | Descrizione |
+|---|---|
+| Proporzioni | Originale, Pixel interi (immagine nitida) o Schermo intero. |
+| Filtro video, Cornici | Effetti sull'immagine e cornice attorno al gioco. |
+| Giochi doppi | Se un gioco è in entrambi gli emulatori, mostra entrambi o uno solo. |
+| Giochi senza ROM | Mostra anche i giochi del catalogo che non hai. |
+| Generi dei giochi | Rinomina e accorpa i generi. |
+| Profilo prestazioni | Risparmio allunga la batteria, Prestazioni aiuta i giochi più pesanti. Vale nei giochi: il launcher da fermo rallenta da solo per scaldare meno. |
+| Controller | Sceglie se un controller esterno è il giocatore 1 o il 2. |
+| Riprendi l'ultimo gioco | Se spegni durante una partita, alla riaccensione riparte da lì. |
+
+## Sistema
+
+| Voce | Descrizione |
+|---|---|
+| Wi-Fi | Sinistra e destra accendono e spengono; A mostra le reti. |
+| Data e ora, Fuso orario | L'ora segue anche l'ora legale. |
+| Sospensione automatica | Mette in sospensione dopo un periodo senza usare i tasti, nel launcher. Il tasto di accensione la risveglia. |
+| Spegnimento automatico | Spegne dopo un periodo senza usare i tasti, nel launcher. |
+
+## Strumenti
+
+| Voce | Descrizione |
+|---|---|
+| Verifica ROM | Controlla che ogni zip contenga i file giusti. |
+| Scarica immagini | Copertine e informazioni, con il Wi-Fi. |
+| Pulisci immagini | Elimina le immagini di giochi non più sulla scheda. |
+| Aggiorna sistema | Scarica la versione nuova via Wi-Fi. |
+| Registro diagnostico | Spento di base. Accendilo se c'è un problema da capire: scrive in `Arcade/Logs`, del tutto dal prossimo avvio. |
+| Informazioni | Spazio sulla scheda e cosa lo occupa. |
+
+## Impostazioni del singolo gioco
+
+Dal menu in gioco puoi cambiare proporzioni, filtro, cornice, rotazione, opzioni e comandi solo per quel gioco.

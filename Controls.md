@@ -1,0 +1,48 @@
+## Everywhere
+
+| Button | What it does |
+|---|---|
+| Power, short press | Asks whether to sleep (from version 0.9.3; before that it sleeps right away), even during a game: confirm with A or by pressing again. One more press wakes the console and the game continues where it was. |
+| Power, held | After a couple of seconds it asks whether to power off. During a game it saves and powers off. |
+| Volume + / − | Change the volume, with an on-screen bar even in games. |
+
+## In the launcher
+
+| Button | What it does |
+|---|---|
+| A | Open, confirm, start the game |
+| B | Back |
+| X | Game details |
+| Y | Add to or remove from favorites |
+| Start | Settings |
+| Select | Filters and sorting (in the library) |
+| L / R | Switch tabs in the library |
+
+## In arcade games
+
+Press **Menu** to open the game menu: resume, save and load state, aspect ratio, video filter, bezel, screen rotation, game options, controls, restart, exit. To leave the game choose **Exit to menu**.
+
+### Shortcuts (hold Menu)
+
+| Combination | What it does |
+|---|---|
+| Menu + R | Save state |
+| Menu + L | Load state |
+| Menu + R2 | Fast forward |
+| Menu + X | Screenshot |
+| Menu + Up / Down | Volume |
+| Menu + Left / Right | Brightness |
+
+From the menu's **Controls** item you can choose which console button each game control uses, for that game only.
+
+## In Linux games
+
+Hold **Menu** for 1 second: a menu appears over the paused game with resume, volume, brightness and exit. **B** or **Menu** resume the game.
+
+## Extra Brick Pro buttons
+
+| Button | What it does |
+|---|---|
+| HOME (side) | Back to the launcher |
+| The two bars below the screen | Save and load the game |
+| FN switch | Turns on maximum performance |
