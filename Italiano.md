@@ -11,11 +11,11 @@ Mosaik è un sistema di gioco su microSD per **TrimUI Smart Pro** e **Brick Pro*
 
 ## Emulatori
 
-| Emulatore | Sistemi | Cartella | Raccolta di ROM |
-|---|---|---|---|
-| FinalBurn Neo (core libretro) | Arcade: Neo Geo, CPS1, CPS2 e molti altri | `Arcade/Roms/FBNEO` | Raccolta FBNeo attuale |
-| MAME 2003-Plus (core libretro) | Arcade | `Arcade/Roms/MAME2003P` | Raccolta 0.78-plus |
-| Giochi Linux | Giochi nativi per ARM a 64 bit | `Arcade/Linux` | Vedi [Giochi Linux](Giochi-Linux) |
+| Emulatore | Versione | Sistemi | Cartella | Raccolta di ROM |
+|---|---|---|---|---|
+| FinalBurn Neo (core libretro) | v1.0.0.03, commit [d15071a](https://github.com/libretro/FBNeo/tree/d15071abf14191eebb4a5d7c7147398edcf237c8) | Arcade: Neo Geo, CPS1, CPS2 e molti altri | `Arcade/Roms/FBNEO` | Raccolta FBNeo attuale |
+| MAME 2003-Plus (core libretro) | Basato su MAME 0.78, commit [d41198a](https://github.com/libretro/mame2003-plus-libretro/tree/d41198a39d3325cbab613a21e8226f6c94b90059) | Arcade | `Arcade/Roms/MAME2003P` | Raccolta 0.78-plus |
+| Giochi Linux | - | Giochi nativi per ARM a 64 bit | `Arcade/Linux` | Vedi [Giochi Linux](Giochi-Linux) |
 
 I BIOS vanno in `Arcade/Bios`, per esempio `neogeo.zip` per i giochi Neo Geo. **ROM e BIOS non sono inclusi.**
 
