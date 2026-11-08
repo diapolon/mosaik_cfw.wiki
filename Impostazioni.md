@@ -51,6 +51,7 @@ Le impostazioni si aprono con **Start** e sono divise in cinque categorie.
 | Scarica immagini | Copertine e informazioni, con il Wi-Fi. |
 | Pulisci immagini | Elimina le immagini di giochi non più sulla scheda. |
 | Aggiorna sistema | Scarica la versione nuova via Wi-Fi. |
+| Canale aggiornamenti | Stabile o Sviluppo (versioni di prova). |
 | Registro diagnostico | Spento di base. Accendilo se c'è un problema da capire: scrive in `Arcade/Logs`, del tutto dal prossimo avvio. |
 | Informazioni | Spazio sulla scheda e cosa lo occupa. |
 

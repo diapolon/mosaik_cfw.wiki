@@ -13,3 +13,7 @@ Le reti restano memorizzate. Con il Wi-Fi collegato l'ora si regola da sola.
 3. Premi **A** per scaricare. Quando il download è stato controllato, premi di nuovo **A** per installare. Alla fine la console si riavvia.
 
 > ROM, salvataggi e impostazioni non vengono toccati. Ogni aggiornamento è firmato e controllato prima di essere installato, e se il sistema nuovo non parte la console torna da sola a quello precedente.
+
+## Canale degli aggiornamenti
+
+In **Impostazioni → Strumenti → Canale aggiornamenti** puoi scegliere tra **Stabile** e **Sviluppo** (dalla versione 0.9.4). Sviluppo riceve le versioni di prova, che possono avere problemi. Tornando a Stabile si resta così fino alla prossima versione stabile.

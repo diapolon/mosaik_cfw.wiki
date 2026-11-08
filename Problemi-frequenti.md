@@ -1,7 +1,7 @@
 ## Schermo nero o rosso all'avvio
 
 1. Tieni premuto il tasto di accensione per 10-20 secondi.
-2. Togli la scheda e guarda la cartella `Arcade/Logs`: `avvio.log`, `sistema.txt` e `Arcade.log` descrivono cosa è successo.
+2. Togli la scheda e guarda la cartella `Arcade/Logs`: se l'avvio si è fermato per un errore, trovi `passi.txt` e un file `dmesg` con cosa è successo.
 3. Se la scheda è danneggiata, riscrivi l'immagine. Prima copia sul computer i tuoi salvataggi.
 
 ## Un gioco non parte

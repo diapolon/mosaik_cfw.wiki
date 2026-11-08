@@ -51,6 +51,7 @@ Settings open with **Start** and are organized in five categories.
 | Download images | Covers and information, over Wi-Fi. |
 | Clean up images | Deletes images of games no longer on the card. |
 | Update system | Downloads the new version over Wi-Fi. |
+| Update channel | Stable or Development (test builds). |
 | Diagnostic log | Off by default. Turn it on to track down a problem: it writes to `Arcade/Logs`, fully from the next start. |
 | About | Space on the card and what uses it. |
 

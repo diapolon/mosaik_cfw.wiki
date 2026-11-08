@@ -35,4 +35,4 @@ Hold **Menu** for 1 second for the menu with resume, volume, brightness and exit
 
 ## If something goes wrong
 
-What the game prints goes to `Arcade/Logs/linux-games.log`.
+With the diagnostic log on, what the game prints goes to `Arcade/Logs/linux-games.log`.

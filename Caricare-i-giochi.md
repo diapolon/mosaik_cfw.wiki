@@ -11,7 +11,7 @@ Con la console spenta, collega la microSD al computer. Tutto si trova nella cart
 | `Bios` | `neogeo.zip` e gli altri BIOS |
 | `Linux` | [Giochi Linux](Giochi-Linux), uno per cartella |
 | `Media` | Immagini dei giochi |
-| `Music` | Musica di sottofondo (MP3, OGG, FLAC, MOD) |
+| `Music` | Musica di sottofondo (MP3, OGG, FLAC, WAV) |
 | `Saves` | Salvataggi |
 
 La cartella `Arcade` è uguale per i due modelli: ROM e salvataggi si possono spostare da una scheda all'altra.

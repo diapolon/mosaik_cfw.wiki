@@ -1,7 +1,7 @@
 ## Black or red screen at startup
 
 1. Hold the power button for 10-20 seconds.
-2. Remove the card and look in the `Arcade/Logs` folder: `avvio.log`, `sistema.txt` and `Arcade.log` describe what happened.
+2. Remove the card and look in the `Arcade/Logs` folder: if startup stopped with an error, `passi.txt` and a `dmesg` file describe what happened.
 3. If the card is damaged, write the image again. Copy your saves to your computer first.
 
 ## A game won't start

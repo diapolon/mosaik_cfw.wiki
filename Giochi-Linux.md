@@ -35,4 +35,4 @@ Tieni premuto **Menu** per 1 secondo per il menu con riprendi, volume, luminosit
 
 ## Se qualcosa non va
 
-Quello che il gioco scrive finisce in `Arcade/Logs/linux-games.log`.
+Con il registro diagnostico acceso, quello che il gioco scrive finisce in `Arcade/Logs/linux-games.log`.
