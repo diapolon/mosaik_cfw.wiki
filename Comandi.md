@@ -46,3 +46,5 @@ Tieni premuto **Menu** per 1 secondo: compare un menu sopra al gioco fermo con r
 | HOME (laterale) | Torna al launcher |
 | Le due barrette sotto lo schermo | Salvano e caricano la partita |
 | Interruttore FN | Attiva le prestazioni massime |
+
+Puoi scegliere cosa fanno HOME, F1 e F2 durante i giochi FBNeo e MAME in **Impostazioni → Comandi**.

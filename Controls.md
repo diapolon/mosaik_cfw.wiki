@@ -46,3 +46,5 @@ Hold **Menu** for 1 second: a menu appears over the paused game with resume, vol
 | HOME (side) | Back to the launcher |
 | The two bars below the screen | Save and load the game |
 | FN switch | Turns on maximum performance |
+
+You can choose what HOME, F1 and F2 do during FBNeo and MAME games in **Settings → Controls**.

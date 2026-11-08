@@ -31,14 +31,22 @@ Settings open with **Start** and are organized in five categories.
 | Games without ROM | Also shows catalog games you don't have. |
 | Game genres | Rename and merge genres. |
 | Performance profile | Power saving extends battery life, Performance helps heavier games. It applies in games: when idle, the launcher slows down by itself to run cooler. |
-| Controllers | Chooses whether an external controller is player 1 or 2. |
 | Resume last game | If you power off during a game, it starts again from there. |
+
+## Controls
+
+| Option | Description |
+|---|---|
+| Controllers | Chooses whether an external controller is player 1 or 2. |
+| Button test | Shows every button you press and the position of the sticks. Hold B to exit. |
+| F1, F2 and HOME buttons | Brick Pro only: what they do during FBNeo and MAME games. |
 
 ## System
 
 | Option | Description |
 |---|---|
-| Wi-Fi | Left and right turn it on and off; A shows the networks. |
+| Wi-Fi | Turns Wi-Fi on or off. |
+| Wi-Fi networks | Shows the networks to connect to. |
 | Date and time, Time zone | The time also follows daylight saving. |
 | Auto sleep | Puts the console to sleep after a period without input, in the launcher. The power button wakes it. |
 | Auto power off | Powers off after a period without input, in the launcher. |

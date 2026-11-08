@@ -31,14 +31,22 @@ Le impostazioni si aprono con **Start** e sono divise in cinque categorie.
 | Giochi senza ROM | Mostra anche i giochi del catalogo che non hai. |
 | Generi dei giochi | Rinomina e accorpa i generi. |
 | Profilo prestazioni | Risparmio allunga la batteria, Prestazioni aiuta i giochi più pesanti. Vale nei giochi: il launcher da fermo rallenta da solo per scaldare meno. |
-| Controller | Sceglie se un controller esterno è il giocatore 1 o il 2. |
 | Riprendi l'ultimo gioco | Se spegni durante una partita, alla riaccensione riparte da lì. |
+
+## Comandi
+
+| Voce | Descrizione |
+|---|---|
+| Controller | Sceglie se un controller esterno è il giocatore 1 o il 2. |
+| Prova dei comandi | Mostra ogni tasto premuto e la posizione delle levette. Tieni premuto B per uscire. |
+| Tasti F1, F2 e HOME | Solo Brick Pro: cosa fanno durante i giochi FBNeo e MAME. |
 
 ## Sistema
 
 | Voce | Descrizione |
 |---|---|
-| Wi-Fi | Sinistra e destra accendono e spengono; A mostra le reti. |
+| Wi-Fi | Accende o spegne il Wi-Fi. |
+| Reti Wi-Fi | Mostra le reti a cui collegarsi. |
 | Data e ora, Fuso orario | L'ora segue anche l'ora legale. |
 | Sospensione automatica | Mette in sospensione dopo un periodo senza usare i tasti, nel launcher. Il tasto di accensione la risveglia. |
 | Spegnimento automatico | Spegne dopo un periodo senza usare i tasti, nel launcher. |
