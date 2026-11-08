@@ -7,7 +7,7 @@ Mosaik is a gaming system on microSD for the **TrimUI Smart Pro** and **Brick Pr
 | Console | Status |
 |---|---|
 | TrimUI Smart Pro | Tested |
-| TrimUI Brick Pro | Not tested |
+| TrimUI Brick Pro | Tested |
 
 ## Emulators
 
