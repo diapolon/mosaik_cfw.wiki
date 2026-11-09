@@ -51,13 +51,18 @@ Settings open with **Start** and are organized in five categories.
 | Auto sleep | Puts the console to sleep after a period without input, in the launcher. The power button wakes it. |
 | Auto power off | Powers off after a period without input, in the launcher. |
 
-## Tools
+## Games and images
 
 | Option | Description |
 |---|---|
 | Verify ROMs | Checks that every zip contains the right files. |
 | Download images | Covers and information, over Wi-Fi. |
 | Clean up images | Deletes images of games no longer on the card. |
+
+## Updates and system
+
+| Option | Description |
+|---|---|
 | Update system | Downloads the new version over Wi-Fi. |
 | Update channel | Stable or Development (test builds). |
 | Update notice | Once a day, when Wi-Fi is connected, checks for a new version and shows a notice on the home screen. It doesn't download anything. |
@@ -67,3 +72,5 @@ Settings open with **Start** and are organized in five categories.
 ## Per-game settings
 
 From the in-game menu you can change aspect ratio, filter, bezel, rotation, CPU profile, options and controls for that game only. With the CPU profile on Automatic the game uses the general profile; Minimum and Power saving use less power, but heavy games may slow down.
+
+To bring a game back to how it was the first time, open its details page, press **X** and choose **Reset game**. It clears that game's settings, DIP switches and high scores. Save states are deleted only if you confirm it separately.

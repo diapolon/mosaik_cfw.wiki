@@ -27,11 +27,11 @@ Ogni emulatore vuole la sua raccolta, e le ROM vanno tenute compresse in `.zip`,
 
 ## Controllare le ROM
 
-Un gioco non parte? In **Impostazioni → Strumenti → Verifica ROM** la console controlla che ogni zip contenga i file giusti per il suo emulatore. La scheda del gioco (tasto **X**) mostra poi il risultato, compreso un eventuale BIOS mancante.
+Un gioco non parte? In **Impostazioni → Giochi e immagini → Verifica ROM** la console controlla che ogni zip contenga i file giusti per il suo emulatore. La scheda del gioco (tasto **X**) mostra poi il risultato, compreso un eventuale BIOS mancante.
 
 ## Copertine e informazioni
 
-Con il Wi-Fi collegato, **Impostazioni → Strumenti → Scarica immagini** prende schermate, titoli, marquee, genere e storia dei giochi da ArcadeDB e dalle miniature libretro.
+Con il Wi-Fi collegato, **Impostazioni → Giochi e immagini → Scarica immagini** prende schermate, titoli, marquee, genere e storia dei giochi da ArcadeDB e dalle miniature libretro.
 
 Puoi anche copiare le immagini dal computer: `Media/snap/`, `Media/title/` o `Media/marquee/`, in PNG, con lo stesso nome della ROM (`nomerom.png`).
 

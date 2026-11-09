@@ -34,4 +34,4 @@ Controlla che il Wi-Fi sia collegato e che data e ora siano giuste. Alcuni gioch
 
 ## Serve più dettaglio
 
-Il registro è spento di base. Accendilo in **Impostazioni → Strumenti → Registro diagnostico**, riavvia la console, riproduci il problema e guarda i file in `Arcade/Logs`.
+Il registro è spento di base. Accendilo in **Impostazioni → Aggiornamenti e sistema → Registro diagnostico**, riavvia la console, riproduci il problema e guarda i file in `Arcade/Logs`.

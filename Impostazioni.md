@@ -51,13 +51,18 @@ Le impostazioni si aprono con **Start** e sono divise in cinque categorie.
 | Sospensione automatica | Mette in sospensione dopo un periodo senza usare i tasti, nel launcher. Il tasto di accensione la risveglia. |
 | Spegnimento automatico | Spegne dopo un periodo senza usare i tasti, nel launcher. |
 
-## Strumenti
+## Giochi e immagini
 
 | Voce | Descrizione |
 |---|---|
 | Verifica ROM | Controlla che ogni zip contenga i file giusti. |
 | Scarica immagini | Copertine e informazioni, con il Wi-Fi. |
 | Pulisci immagini | Elimina le immagini di giochi non più sulla scheda. |
+
+## Aggiornamenti e sistema
+
+| Voce | Descrizione |
+|---|---|
 | Aggiorna sistema | Scarica la versione nuova via Wi-Fi. |
 | Canale aggiornamenti | Stabile o Sviluppo (versioni di prova). |
 | Avviso aggiornamenti | Una volta al giorno, con il Wi-Fi collegato, controlla se c'è una versione nuova e lo segnala nella home. Non scarica nulla. |
@@ -67,3 +72,5 @@ Le impostazioni si aprono con **Start** e sono divise in cinque categorie.
 ## Impostazioni del singolo gioco
 
 Dal menu in gioco puoi cambiare proporzioni, filtro, cornice, rotazione, profilo CPU, opzioni e comandi solo per quel gioco. Con il profilo CPU su Automatico il gioco usa il profilo generale; Minimo e Risparmio consumano meno, ma i giochi pesanti possono rallentare.
+
+Per riportare un gioco com'era la prima volta, apri la sua scheda, premi **X** e scegli **Reimposta il gioco**. Cancella impostazioni, DIP switch e punteggi di quel gioco. Gli stati salvati si cancellano solo se lo confermi a parte.

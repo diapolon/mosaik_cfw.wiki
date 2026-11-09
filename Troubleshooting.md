@@ -34,4 +34,4 @@ Check that Wi-Fi is connected and that the date and time are right. Some lesser-
 
 ## Need more detail
 
-Logs are off by default. Turn them on in **Settings → Tools → Diagnostic log**, restart the console, reproduce the problem and look at the files in `Arcade/Logs`.
+Logs are off by default. Turn them on in **Settings → Updates and system → Diagnostic log**, restart the console, reproduce the problem and look at the files in `Arcade/Logs`.

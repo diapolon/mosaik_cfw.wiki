@@ -27,11 +27,11 @@ Each emulator needs its own set. Keep ROMs zipped as `.zip` and don't rename the
 
 ## Checking your ROMs
 
-Game won't start? **Settings → Tools → Verify ROMs** checks that every zip contains the right files for its emulator. The game's details page (**X**) then shows the result, including any missing BIOS.
+Game won't start? **Settings → Games and images → Verify ROMs** checks that every zip contains the right files for its emulator. The game's details page (**X**) then shows the result, including any missing BIOS.
 
 ## Covers and information
 
-With Wi-Fi connected, **Settings → Tools → Download images** fetches screenshots, titles, marquees, genre and game history from ArcadeDB and the libretro thumbnails.
+With Wi-Fi connected, **Settings → Games and images → Download images** fetches screenshots, titles, marquees, genre and game history from ArcadeDB and the libretro thumbnails.
 
 You can also copy images from your computer: `Media/snap/`, `Media/title/` or `Media/marquee/`, as PNG, named after the ROM (`romname.png`).
 
