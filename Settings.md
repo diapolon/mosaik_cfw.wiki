@@ -30,6 +30,7 @@ Settings open with **Start** and are organized in five categories.
 | Duplicate games | If a game is in both emulators, show both or only one. |
 | Games without ROM | Also shows catalog games you don't have. |
 | Game genres | Rename and merge genres. |
+| Collections | Rename or delete your collections. |
 | Performance profile | Power saving extends battery life, Performance helps heavier games. It applies in games: when idle, the launcher slows down by itself to run cooler. |
 | Resume last game | If you power off during a game, it starts again from there. |
 
@@ -74,3 +75,5 @@ Settings open with **Start** and are organized in five categories.
 From the in-game menu you can change aspect ratio, filter, bezel, rotation, CPU profile, options and controls for that game only. With the CPU profile on Automatic the game uses the general profile; Minimum and Power saving use less power, but heavy games may slow down.
 
 To bring a game back to how it was the first time, open its details page, press **X** and choose **Reset game**. It clears that game's settings, DIP switches and high scores. Save states are deleted only if you confirm it separately.
+
+**Saves** in the in-game menu has three slots with preview and date, plus the automatic save and its previous copy: A loads, X saves. When you load a slot, the current game stays in the automatic save.

@@ -30,6 +30,7 @@ Le impostazioni si aprono con **Start** e sono divise in cinque categorie.
 | Giochi doppi | Se un gioco è in entrambi gli emulatori, mostra entrambi o uno solo. |
 | Giochi senza ROM | Mostra anche i giochi del catalogo che non hai. |
 | Generi dei giochi | Rinomina e accorpa i generi. |
+| Collezioni | Rinomina o elimina le collezioni. |
 | Profilo prestazioni | Risparmio allunga la batteria, Prestazioni aiuta i giochi più pesanti. Vale nei giochi: il launcher da fermo rallenta da solo per scaldare meno. |
 | Riprendi l'ultimo gioco | Se spegni durante una partita, alla riaccensione riparte da lì. |
 
@@ -74,3 +75,5 @@ Le impostazioni si aprono con **Start** e sono divise in cinque categorie.
 Dal menu in gioco puoi cambiare proporzioni, filtro, cornice, rotazione, profilo CPU, opzioni e comandi solo per quel gioco. Con il profilo CPU su Automatico il gioco usa il profilo generale; Minimo e Risparmio consumano meno, ma i giochi pesanti possono rallentare.
 
 Per riportare un gioco com'era la prima volta, apri la sua scheda, premi **X** e scegli **Reimposta il gioco**. Cancella impostazioni, DIP switch e punteggi di quel gioco. Gli stati salvati si cancellano solo se lo confermi a parte.
+
+**Salvataggi** nel menu del gioco ha tre slot con anteprima e data, più il salvataggio automatico e la sua copia precedente: A carica, X salva. Quando carichi uno slot, la partita in corso resta nel salvataggio automatico.
