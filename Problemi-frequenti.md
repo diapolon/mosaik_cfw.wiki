@@ -23,7 +23,7 @@ Controlla di aver scritto l'immagine del tuo modello: `smartpro` o `brickpro` ne
 
 ## Brick Pro: si blocca e si riavvia mentre parte il Wi-Fi
 
-Pochi secondi dopo l'accensione del Wi-Fi una Brick Pro poteva bloccarsi e riavviarsi da sola. La causa è nel firmware TrimUI ([dettagli](https://github.com/diapolon/mosaik_cfw/issues/1)). **Risolto nella 0.9.17:** mentre il Wi-Fi parte i tasti non rispondono per 2-3 secondi, poi tutto funziona come sempre. Con le versioni precedenti, spegnere il Wi-Fi in **Impostazioni → Sistema** evita il blocco; accendilo solo per aggiornare e, se la console si blocca, riprova.
+Pochi secondi dopo l'accensione del Wi-Fi una Brick Pro poteva bloccarsi e riavviarsi da sola. La causa è nel firmware TrimUI ([dettagli](https://github.com/diapolon/mosaik_cfw/issues/1)). **Risolto nella 0.9.17:** mentre il Wi-Fi parte i tasti non rispondono per 2-3 secondi, poi tutto funziona come sempre. Con le versioni precedenti, aggiorna alla 0.9.17; fino ad allora, spegnere il Wi-Fi in **Impostazioni → Sistema** evita il blocco.
 
 ## Schermo nero dopo Riavvia o Spegni in carica
 

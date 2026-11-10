@@ -23,7 +23,7 @@ Check that you wrote the image for your model: `smartpro` or `brickpro` in the f
 
 ## Brick Pro: freezes and restarts while Wi-Fi starts
 
-A few seconds after Wi-Fi turns on, a Brick Pro could freeze and restart by itself. The cause is in the TrimUI firmware ([details](https://github.com/diapolon/mosaik_cfw/issues/1)). **Fixed in 0.9.17:** while Wi-Fi starts the buttons don't respond for 2–3 seconds, then everything works as usual. With older versions, turning Wi-Fi off in **Settings → System** avoids the freeze; turn it on only to update, and if the console freezes, simply try again.
+A few seconds after Wi-Fi turns on, a Brick Pro could freeze and restart by itself. The cause is in the TrimUI firmware ([details](https://github.com/diapolon/mosaik_cfw/issues/1)). **Fixed in 0.9.17:** while Wi-Fi starts the buttons don't respond for 2–3 seconds, then everything works as usual. With older versions, update to 0.9.17; until then, turning Wi-Fi off in **Settings → System** avoids the freeze.
 
 ## Black screen after Restart or Power off while charging
 
