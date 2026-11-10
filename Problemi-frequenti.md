@@ -25,6 +25,10 @@ Controlla di aver scritto l'immagine del tuo modello: `smartpro` o `brickpro` ne
 
 Pochi secondi dopo l'accensione del Wi-Fi una Brick Pro poteva bloccarsi e riavviarsi da sola. La causa è nel firmware TrimUI ([dettagli](https://github.com/diapolon/mosaik_cfw/issues/1)). Il canale Sviluppo ha una correzione: mentre il Wi-Fi parte i tasti non rispondono per 2-3 secondi, poi tutto funziona come sempre. Con la versione stabile, spegnere il Wi-Fi in **Impostazioni → Sistema** evita il blocco.
 
+## Schermo nero dopo Riavvia in carica
+
+Col caricatore collegato, un riavvio faceva fermare il programma di avvio di TrimUI nella sua modalità di sola carica: schermo nero, serve il reset forzato ([#2](https://github.com/diapolon/mosaik_cfw/issues/2)). Dalla build 0.9.16 20261110.2108 del canale Sviluppo la console si spegne invece di riavviarsi, e la riaccendi con il tasto. Con le versioni precedenti stacca il caricatore prima di riavviare.
+
 ## Il computer chiede di formattare la scheda
 
 Rispondi di no. La scheda contiene partizioni di avvio che il computer non sa leggere: è normale. Quella con i tuoi file si chiama `MOSAIK` (`ARCADE` sulle schede installate prima della 0.9.6).

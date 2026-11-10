@@ -12,7 +12,7 @@ Le reti restano memorizzate. Con il Wi-Fi collegato l'ora si regola da sola. Dop
 2. Apri **Impostazioni → Aggiornamenti → Aggiorna sistema**.
 3. Premi **A** per scaricare. Quando il download è stato controllato, premi di nuovo **A** per installare. Alla fine la console si riavvia.
 
-**Batteria** (per ora nel canale Sviluppo): si scarica con qualsiasi carica, ma sotto il 30% l'aggiornamento si installa solo col caricatore collegato, perché un calo di corrente mentre si sostituiscono i file è il momento a rischio. Una volta una Smart Pro che si riavviava dopo un aggiornamento col caricatore ancora collegato è rimasta nera e ha avuto bisogno di un reset forzato: finché non è chiarito, **stacca il caricatore prima che la console si riavvii**.
+**Batteria** (per ora nel canale Sviluppo): si scarica con qualsiasi carica, ma sotto il 30% l'aggiornamento si installa solo col caricatore collegato, perché un calo di corrente mentre si sostituiscono i file è il momento a rischio. Col caricatore collegato, alla fine la console si spegne invece di riavviarsi: riaccendila con il tasto di accensione. Riavviandosi in carica, il programma di avvio di TrimUI si ferma con lo schermo nero ([#2](https://github.com/diapolon/mosaik_cfw/issues/2)).
 
 > ROM, salvataggi e impostazioni non vengono toccati. Ogni aggiornamento è firmato e controllato prima di essere installato, e se un sistema nuovo non parte la console prova a tornare da sola a quello precedente. Non copre ogni guasto: nel caso peggiore, riscrivi l'immagine sulla scheda.
 

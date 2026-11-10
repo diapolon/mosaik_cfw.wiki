@@ -12,7 +12,7 @@ Networks are remembered. With Wi-Fi connected the time sets itself. After power-
 2. Open **Settings → Updates → Update system**.
 3. Press **A** to download. When the download has been checked, press **A** again to install. The console restarts when it's done.
 
-**Battery** (Development channel for now): the download works at any charge, but below 30% the update installs only with the charger connected, because a power cut while files are being replaced is the risky moment. Once, a Smart Pro restarting after an update with the charger still connected stayed black and needed a forced reset: until this is understood, **unplug the charger before the console restarts**.
+**Battery** (Development channel for now): the download works at any charge, but below 30% the update installs only with the charger connected, because a power cut while files are being replaced is the risky moment. With the charger connected the console powers off at the end instead of restarting: turn it back on with the power button. Restarting while charging makes the TrimUI boot loader stop with a black screen ([#2](https://github.com/diapolon/mosaik_cfw/issues/2)).
 
 > ROMs, saves and settings are left untouched. Every update is signed and checked before it is installed, and if a new system fails to start, the console tries to go back to the previous one by itself. This does not cover every failure: in the worst case, write the image to the card again.
 

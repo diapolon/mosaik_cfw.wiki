@@ -25,6 +25,10 @@ Check that you wrote the image for your model: `smartpro` or `brickpro` in the f
 
 A few seconds after Wi-Fi turns on, a Brick Pro could freeze and restart by itself. The cause is in the TrimUI firmware ([details](https://github.com/diapolon/mosaik_cfw/issues/1)). The Development channel has a fix: while Wi-Fi starts the buttons don't respond for 2–3 seconds, then everything works as usual. With the stable version, turning Wi-Fi off in **Settings → System** avoids the freeze.
 
+## Black screen after Restart while charging
+
+With the charger connected, a restart made the TrimUI boot loader stop in its charging-only mode: black screen, forced reset needed ([#2](https://github.com/diapolon/mosaik_cfw/issues/2)). From build 0.9.16 20261110.2108 in the Development channel the console powers off instead and you turn it on with the power button. With older versions, unplug the charger before restarting.
+
 ## The computer asks to format the card
 
 Say no. The card contains boot partitions your computer can't read: that's normal. The one with your files is called `MOSAIK` (`ARCADE` on cards installed before 0.9.6).
