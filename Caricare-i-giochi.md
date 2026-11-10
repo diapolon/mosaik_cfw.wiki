@@ -8,15 +8,16 @@ Con la console spenta, collega la microSD al computer. Tutto si trova nella cart
 |---|---|
 | `Roms/FBNEO` | ROM per FinalBurn Neo, anche in sottocartelle (`neogeo/`, `cps2/`…) |
 | `Roms/MAME2003P` | ROM per MAME 2003-Plus |
-| `Roms/NES`, `Roms/SNES`, `Roms/MD` | Giochi NES, Super Nintendo e Mega Drive ¹ |
-| `Roms/GB`, `Roms/GBC`, `Roms/GBA` | Giochi Game Boy, Game Boy Color e Game Boy Advance ¹ |
-| `Bios` | `neogeo.zip` e gli altri BIOS |
+| `Roms/NES`, `Roms/SNES`, `Roms/MD` | Giochi NES, Super Nintendo e Mega Drive |
+| `Roms/SMS`, `Roms/GG`, `Roms/PCE` | Giochi Master System, Game Gear e PC Engine (HuCard) |
+| `Roms/GB`, `Roms/GBC`, `Roms/GBA`, `Roms/NGP` | Giochi Game Boy, Game Boy Color, Game Boy Advance e Neo Geo Pocket |
+| `Bios` | `neogeo.zip` e gli altri BIOS (`gba_bios.bin` per il GBA è facoltativo) |
 | `Linux` | [Giochi Linux](Giochi-Linux), uno per cartella |
 | `Media` | Immagini dei giochi |
 | `Music` | Musica di sottofondo (MP3, OGG, FLAC, WAV) |
 | `Saves` | Salvataggi, una cartella per emulatore |
 
-¹ I giochi per console per ora sono nel canale Sviluppo e arrivano a tutti con la prossima versione. Le loro cartelle si creano al primo avvio dopo l'aggiornamento.
+Se hai aggiornato da una versione precedente, le cartelle delle console si creano al primo avvio dopo l'aggiornamento.
 
 La cartella `Arcade` è uguale per i due modelli: ROM e salvataggi si possono spostare da una scheda all'altra.
 
@@ -29,11 +30,11 @@ La cartella `Arcade` è uguale per i due modelli: ROM e salvataggi si possono sp
 | FinalBurn Neo | Raccolta FBNeo attuale |
 | MAME 2003-Plus | Raccolta 0.78-plus |
 
-**Console:** copie No-Intro o GoodTools, come file semplici (`.nes`, `.sfc`, `.md`, `.gb`, `.gbc`, `.gba`…) o zippate, un gioco per zip. Le note GoodTools come `[!]` non compaiono nel titolo.
+**Console:** copie No-Intro o GoodTools, come file semplici (`.nes`, `.sfc`, `.md`, `.sms`, `.gg`, `.pce`, `.gb`, `.gbc`, `.gba`, `.ngp`, `.ngc`…) o zippate, un gioco per zip. Le note GoodTools come `[!]` non compaiono nel titolo.
 
 ## Salvataggi a batteria
 
-I giochi per console che salvano sulla cartuccia (Zelda, Pokémon, Phantasy Star…) tengono il salvataggio in `Saves/<emulatore>/`, in un file `.srm` scritto quando cambia e ogni volta che esci dal gioco, sospendi o spegni. L'orologio di Pokémon Oro, Argento e Cristallo va in un file `.rtc` accanto. **Reimposta il gioco** li cancella solo insieme agli stati salvati, dopo averlo chiesto.
+I giochi per console che salvano sulla cartuccia (Zelda, Pokémon, Phantasy Star…) tengono il salvataggio in `Saves/<emulatore>/`, in un file `.srm` scritto quando cambia e ogni volta che esci dal gioco, sospendi o spegni. L'orologio di Pokémon Oro, Argento e Cristallo va in un file `.rtc` accanto; i giochi Neo Geo Pocket usano un file `.flash`, scritto quando esci dal gioco. **Reimposta il gioco** li cancella solo insieme agli stati salvati, dopo averlo chiesto.
 
 ## Controllare le ROM
 
@@ -41,9 +42,12 @@ Un gioco non parte? In **Impostazioni → Strumenti → Verifica ROM** la consol
 
 ## Copertine e informazioni
 
-Con il Wi-Fi collegato, **Impostazioni → Strumenti → Scarica immagini** prende schermate, titoli, marquee, genere e storia dei giochi da ArcadeDB e dalle miniature libretro. I giochi per console prendono le immagini dalle miniature libretro della loro console.
+Con il Wi-Fi collegato, **Impostazioni → Strumenti → Scarica immagini** prende immagini e informazioni dei tuoi giochi:
 
-Puoi anche copiare le immagini dal computer: `Media/snap/`, `Media/title/` o `Media/marquee/`, in PNG, con lo stesso nome della ROM (`nomerom.png`).
+- **Arcade:** schermate, titoli, marquee, genere e storia dei giochi da ArcadeDB e dalle miniature libretro.
+- **Console:** il gioco si riconosce dalla ROM stessa, anche se il file ha un altro nome: titolo, anno, editore, genere e numero di giocatori dal database libretro, più scatola, schermata e titolo dalle miniature libretro. La scatola fa da copertina; per vedere la schermata, spegni **Impostazioni → Aspetto → Scatola come copertina**.
+
+Puoi anche copiare le immagini dal computer: `Media/snap/`, `Media/title/`, `Media/marquee/` o `Media/box/`, in PNG, con lo stesso nome della ROM (`nomerom.png`).
 
 Se cancelli dei giochi, **Pulisci immagini** elimina le immagini che non servono più.
 

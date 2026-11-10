@@ -2,8 +2,6 @@ Settings open with **Start** and are organized in eight sections. How they look 
 
 ![The Mosaik settings, organized in categories](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/settings.png)
 
-Options marked ¹ are in the Development channel for now and come to everyone with the next version.
-
 ## Display and sound
 
 | Option | Description |
@@ -22,6 +20,7 @@ Options marked ¹ are in the Development channel for now and come to everyone wi
 | Language | Italian, English, German, Spanish, French and Portuguese. |
 | Thumbnails per row | How many covers each library row shows. |
 | Home covers | Size of the covers, in carousel themes. |
+| Box art as cover | For console games, shows the box as the cover, once it has been downloaded, instead of the screenshot. On by default. |
 | Screensaver | Your games' screenshots or a blank screen, after 2 or 5 minutes. |
 
 ## Games
@@ -36,7 +35,7 @@ Options marked ¹ are in the Development channel for now and come to everyone wi
 | Collections | Rename or delete your collections. |
 | Performance profile | Power saving extends battery life, Performance helps heavier games. It applies in games: when idle, the launcher slows down by itself to run cooler. |
 | Resume last game at power on | If you power off during a game, it starts again from there. |
-| Save when leaving a game ¹ | Off by default. When on, leaving a game to the menu puts it in the automatic save, and you pick it up from the home screen with “Resume”. |
+| Save when leaving a game | Off by default. When on, leaving a game to the menu puts it in the automatic save, and you pick it up from the home screen with “Resume”. |
 
 ## Controls
 
@@ -62,7 +61,7 @@ Options marked ¹ are in the Development channel for now and come to everyone wi
 | Option | Description |
 |---|---|
 | Verify ROMs | Checks that every arcade zip contains the right files. |
-| Download images | Covers and information, over Wi-Fi. |
+| Download images | Covers and information, over Wi-Fi: for arcade games from ArcadeDB, for console games found from the ROM itself (box, year, publisher, genre, players). See [Loading games](Loading-games#covers-and-information). |
 | Clean up images | Deletes images of games no longer on the card. |
 
 ## Updates

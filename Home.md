@@ -17,18 +17,18 @@ All are libretro cores, loaded by Mosaik's own frontend.
 |---|---|---|---|---|
 | FinalBurn Neo | v1.0.0.03, commit [d15071a](https://github.com/libretro/FBNeo/tree/d15071abf14191eebb4a5d7c7147398edcf237c8) | Arcade: Neo Geo, CPS1, CPS2 and many others | `Arcade/Roms/FBNEO` | Current FBNeo set |
 | MAME 2003-Plus | Based on MAME 0.78, commit [d41198a](https://github.com/libretro/mame2003-plus-libretro/tree/d41198a39d3325cbab613a21e8226f6c94b90059) | Arcade | `Arcade/Roms/MAME2003P` | 0.78-plus set |
-| FCEUmm ¹ | commit [e0f3086](https://github.com/libretro/libretro-fceumm/tree/e0f3086a8104f8fbbe49a2615b10401504a9533f) | NES, Famicom | `Arcade/Roms/NES` | No-Intro or GoodTools, zipped or not |
-| Snes9x ¹ | commit [fae2fea](https://github.com/libretro/snes9x/tree/fae2fea08f74180759ef540ee94259213f503480) | Super Nintendo | `Arcade/Roms/SNES` | No-Intro or GoodTools, zipped or not |
-| Genesis Plus GX ¹ | commit [b9c2316](https://github.com/libretro/Genesis-Plus-GX/tree/b9c2316441978d4015ba30e9a95d9b0e6f8ee981) | Mega Drive, Genesis | `Arcade/Roms/MD` | No-Intro or GoodTools, zipped or not |
-| Gambatte ¹ | commit [77f2567](https://github.com/libretro/gambatte-libretro/tree/77f2567d718b8973d02caa2daa8dce4953faf811) | Game Boy, Game Boy Color | `Arcade/Roms/GB`, `Arcade/Roms/GBC` | No-Intro or GoodTools, zipped or not |
-| mGBA ¹ | commit [7a12d6d](https://github.com/libretro/mgba/tree/7a12d6d4b9acb14c0ae62c9166b6a2f3d08007f6) | Game Boy Advance | `Arcade/Roms/GBA` | No-Intro or GoodTools, zipped or not |
+| FCEUmm | commit [e0f3086](https://github.com/libretro/libretro-fceumm/tree/e0f3086a8104f8fbbe49a2615b10401504a9533f) | NES, Famicom | `Arcade/Roms/NES` | No-Intro or GoodTools, zipped or not |
+| Snes9x | commit [fae2fea](https://github.com/libretro/snes9x/tree/fae2fea08f74180759ef540ee94259213f503480) | Super Nintendo | `Arcade/Roms/SNES` | No-Intro or GoodTools, zipped or not |
+| Genesis Plus GX | commit [b9c2316](https://github.com/libretro/Genesis-Plus-GX/tree/b9c2316441978d4015ba30e9a95d9b0e6f8ee981) | Mega Drive, Genesis, Master System, Game Gear | `Arcade/Roms/MD`, `Arcade/Roms/SMS`, `Arcade/Roms/GG` | No-Intro or GoodTools, zipped or not |
+| Beetle PCE Fast | commit [2de1ce1](https://github.com/libretro/beetle-pce-fast-libretro/tree/2de1ce1c3f237b161c126c54ba407990bb86d1e9) | PC Engine, TurboGrafx-16 (HuCard) | `Arcade/Roms/PCE` | No-Intro or GoodTools, zipped or not |
+| Gambatte | commit [77f2567](https://github.com/libretro/gambatte-libretro/tree/77f2567d718b8973d02caa2daa8dce4953faf811) | Game Boy, Game Boy Color | `Arcade/Roms/GB`, `Arcade/Roms/GBC` | No-Intro or GoodTools, zipped or not |
+| mGBA | commit [7a12d6d](https://github.com/libretro/mgba/tree/7a12d6d4b9acb14c0ae62c9166b6a2f3d08007f6) | Game Boy Advance | `Arcade/Roms/GBA` | No-Intro or GoodTools, zipped or not |
+| Beetle NeoPop | commit [a50d5ac](https://github.com/libretro/beetle-ngp-libretro/tree/a50d5ac288a81f2104ddf43195a4efdd15c72227) | Neo Geo Pocket, Neo Geo Pocket Color | `Arcade/Roms/NGP` | No-Intro or GoodTools, zipped or not |
 | Linux games | - | Native 64-bit ARM games | `Arcade/Linux` | See [Linux games](Linux-games) |
-
-¹ For now in the Development channel (**Settings → Updates → Update channel**). They come to everyone with the next version.
 
 BIOS files go in `Arcade/Bios`, for example `neogeo.zip` for Neo Geo games. The GBA works without a BIOS; `gba_bios.bin` is used if present. **ROMs and BIOS files are not included.**
 
-On the Platforms screen, consoles planned for later are shown in grey as "Coming soon": PlayStation, Master System, Game Gear, PC Engine, Neo Geo Pocket and Dreamcast.
+On the Platforms screen, consoles planned for later are shown in grey as "Coming soon": PlayStation and Dreamcast.
 
 The stock TrimUI emulators and RetroArch are not included.
 

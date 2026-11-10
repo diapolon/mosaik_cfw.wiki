@@ -2,8 +2,6 @@ Le impostazioni si aprono con **Start** e sono divise in otto sezioni. L'aspetto
 
 ![Le impostazioni di Mosaik, divise in categorie](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/settings.png)
 
-Le voci segnate con ¹ per ora sono nel canale Sviluppo e arrivano a tutti con la prossima versione.
-
 ## Schermo e suono
 
 | Voce | Descrizione |
@@ -22,6 +20,7 @@ Le voci segnate con ¹ per ora sono nel canale Sviluppo e arrivano a tutti con l
 | Lingua | Italiano, inglese, tedesco, spagnolo, francese e portoghese. |
 | Miniature per riga | Quante copertine mostrare in ogni riga della libreria. |
 | Copertine in home | Grandezza delle copertine, nei temi a carosello. |
+| Scatola come copertina | Per i giochi per console mostra come copertina la scatola, se è stata scaricata, invece della schermata. Accesa di base. |
 | Salvaschermo | Le schermate dei tuoi giochi oppure lo schermo spento, dopo 2 o 5 minuti. |
 
 ## Giochi
@@ -36,7 +35,7 @@ Le voci segnate con ¹ per ora sono nel canale Sviluppo e arrivano a tutti con l
 | Collezioni | Rinomina o elimina le collezioni. |
 | Profilo prestazioni | Risparmio allunga la batteria, Prestazioni aiuta i giochi più pesanti. Vale nei giochi: il launcher da fermo rallenta da solo per scaldare meno. |
 | Riprendi l'ultimo gioco all'accensione | Se spegni durante una partita, alla riaccensione riparte da lì. |
-| Salva uscendo dal gioco ¹ | Spenta di base. Se è accesa, uscendo al menu la partita va nel salvataggio automatico, e la riprendi dalla schermata iniziale con «Riprendi». |
+| Salva uscendo dal gioco | Spenta di base. Se è accesa, uscendo al menu la partita va nel salvataggio automatico, e la riprendi dalla schermata iniziale con «Riprendi». |
 
 ## Comandi
 
@@ -62,7 +61,7 @@ Le voci segnate con ¹ per ora sono nel canale Sviluppo e arrivano a tutti con l
 | Voce | Descrizione |
 |---|---|
 | Verifica ROM | Controlla che ogni zip arcade contenga i file giusti. |
-| Scarica immagini | Copertine e informazioni, con il Wi-Fi. |
+| Scarica immagini | Copertine e informazioni, con il Wi-Fi: per gli arcade da ArcadeDB, per le console riconoscendo la ROM stessa (scatola, anno, editore, genere, giocatori). Vedi [Caricare i giochi](Caricare-i-giochi#copertine-e-informazioni). |
 | Pulisci immagini | Elimina le immagini di giochi non più sulla scheda. |
 
 ## Aggiornamenti

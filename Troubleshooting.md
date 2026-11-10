@@ -23,11 +23,11 @@ Check that you wrote the image for your model: `smartpro` or `brickpro` in the f
 
 ## Brick Pro: freezes and restarts while Wi-Fi starts
 
-A few seconds after Wi-Fi turns on, a Brick Pro could freeze and restart by itself. The cause is in the TrimUI firmware ([details](https://github.com/diapolon/mosaik_cfw/issues/1)). The Development channel has a fix: while Wi-Fi starts the buttons don't respond for 2–3 seconds, then everything works as usual. With the stable version, turning Wi-Fi off in **Settings → System** avoids the freeze.
+A few seconds after Wi-Fi turns on, a Brick Pro could freeze and restart by itself. The cause is in the TrimUI firmware ([details](https://github.com/diapolon/mosaik_cfw/issues/1)). **Fixed in 0.9.17:** while Wi-Fi starts the buttons don't respond for 2–3 seconds, then everything works as usual. With older versions, turning Wi-Fi off in **Settings → System** avoids the freeze; turn it on only to update, and if the console freezes, simply try again.
 
 ## Black screen after Restart or Power off while charging
 
-With the charger connected, the power chip switched the console back on right after a restart or a power off, and the TrimUI boot loader stopped with a black screen: the power button did nothing, only volume down + power, then power, brought it back ([#2](https://github.com/diapolon/mosaik_cfw/issues/2)). From build 0.9.16 20261110.2211 in the Development channel the console powers off through the chip and turns on normally with the power button; a restart with the charger connected becomes a power off. With older versions, unplug the charger before restarting or powering off.
+With the charger connected, the console could stay on a black screen after a restart or a power off: the power button did nothing, only volume down + power, then power, brought it back ([details](https://github.com/diapolon/mosaik_cfw/issues/2)). **Fixed in 0.9.17:** with the charger connected the console powers off properly and turns on normally with the power button; **Restart** becomes a power off, with a message. With older versions, unplug the charger before restarting or powering off.
 
 ## The computer asks to format the card
 
@@ -44,7 +44,7 @@ Cheap cards and readers can damage files without reporting errors. Try another r
 
 ## Covers won't download
 
-Check that Wi-Fi is connected and that the date and time are right. Some lesser-known games may have no images.
+Check that Wi-Fi is connected and that the date and time are right. Some lesser-known games may have no images. Console games are recognised from the ROM itself: hacks, translations and modified ROMs are often not in the database.
 
 ## Need more detail
 

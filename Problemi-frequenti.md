@@ -23,11 +23,11 @@ Controlla di aver scritto l'immagine del tuo modello: `smartpro` o `brickpro` ne
 
 ## Brick Pro: si blocca e si riavvia mentre parte il Wi-Fi
 
-Pochi secondi dopo l'accensione del Wi-Fi una Brick Pro poteva bloccarsi e riavviarsi da sola. La causa è nel firmware TrimUI ([dettagli](https://github.com/diapolon/mosaik_cfw/issues/1)). Il canale Sviluppo ha una correzione: mentre il Wi-Fi parte i tasti non rispondono per 2-3 secondi, poi tutto funziona come sempre. Con la versione stabile, spegnere il Wi-Fi in **Impostazioni → Sistema** evita il blocco.
+Pochi secondi dopo l'accensione del Wi-Fi una Brick Pro poteva bloccarsi e riavviarsi da sola. La causa è nel firmware TrimUI ([dettagli](https://github.com/diapolon/mosaik_cfw/issues/1)). **Risolto nella 0.9.17:** mentre il Wi-Fi parte i tasti non rispondono per 2-3 secondi, poi tutto funziona come sempre. Con le versioni precedenti, spegnere il Wi-Fi in **Impostazioni → Sistema** evita il blocco; accendilo solo per aggiornare e, se la console si blocca, riprova.
 
 ## Schermo nero dopo Riavvia o Spegni in carica
 
-Col caricatore collegato, il chip di alimentazione riaccendeva la console subito dopo un riavvio o uno spegnimento, e il programma di avvio di TrimUI si fermava con lo schermo nero: il tasto di accensione non faceva nulla, serviva volume giù + accensione e poi accensione ([#2](https://github.com/diapolon/mosaik_cfw/issues/2)). Dalla build 0.9.16 20261110.2211 del canale Sviluppo la console si spegne tramite il chip e si riaccende normalmente con il tasto; un riavvio col caricatore diventa uno spegnimento. Con le versioni precedenti stacca il caricatore prima di riavviare o spegnere.
+Col caricatore collegato, dopo un riavvio o uno spegnimento la console poteva restare con lo schermo nero: il tasto di accensione non faceva nulla, serviva volume giù + accensione e poi accensione ([dettagli](https://github.com/diapolon/mosaik_cfw/issues/2)). **Risolto nella 0.9.17:** col caricatore collegato la console si spegne davvero e si riaccende normalmente con il tasto; **Riavvia** diventa uno spegnimento, con un messaggio. Con le versioni precedenti stacca il caricatore prima di riavviare o spegnere.
 
 ## Il computer chiede di formattare la scheda
 
@@ -44,7 +44,7 @@ Schede e lettori economici possono rovinare i file senza dare errori. Prova un a
 
 ## Le copertine non si scaricano
 
-Controlla che il Wi-Fi sia collegato e che data e ora siano giuste. Alcuni giochi poco noti possono non avere immagini.
+Controlla che il Wi-Fi sia collegato e che data e ora siano giuste. Alcuni giochi poco noti possono non avere immagini. I giochi per console si riconoscono dalla ROM stessa: hack, traduzioni e ROM modificate spesso non sono nel database.
 
 ## Serve più dettaglio
 
