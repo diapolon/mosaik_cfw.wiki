@@ -1,6 +1,8 @@
-Settings open with **Start** and are organized in five categories.
+Settings open with **Start** and are organized in eight sections. How they look depends on the theme: cards in Tessera, a numbered menu in Cabinato, buttons at the top in Onda (L/R switch section).
 
 ![The Mosaik settings, organized in categories](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/settings.png)
+
+Options marked ¹ are in the Development channel for now and come to everyone with the next version.
 
 ## Display and sound
 
@@ -8,14 +10,15 @@ Settings open with **Start** and are organized in five categories.
 |---|---|
 | Brightness, Volume | Also apply in games. |
 | Music | Background music from the files in the `Music` folder. A skips to the next track. |
-| LEDs | Light effect: off, steady, breathing or pulse. On low battery they blink red. |
+| LEDs | Light effect: off, steady, breathing or pulse. On low battery they blink red. While charging the light is orange, and green when full. |
 | LED colour and brightness | “Theme” uses the main colour of the chosen theme. |
 
 ## Appearance
 
 | Option | Description |
 |---|---|
-| Theme, Variant | Tessera, Cabinato and Onda, with their color schemes. |
+| Theme | Tessera, Cabinato or Onda. Each one changes the home screen, the library, the game page and the settings. |
+| Theme variant | The color scheme. Tessera: Coral, Sage, Night and more; Cabinato: Phosphor, Cobalt, Ruby and more. |
 | Language | Italian, English, German, Spanish, French and Portuguese. |
 | Thumbnails per row | How many covers each library row shows. |
 | Home covers | Size of the covers, in carousel themes. |
@@ -25,14 +28,15 @@ Settings open with **Start** and are organized in five categories.
 
 | Option | Description |
 |---|---|
-| Aspect ratio | Original, Integer pixels (sharp image) or Full screen. |
-| Video filter, Bezels | Picture effects and a frame around the game. |
-| Duplicate games | If a game is in both emulators, show both or only one. |
-| Games without ROM | Also shows catalog games you don't have. |
+| Game aspect ratio | Original, Integer pixels (sharp image) or Full screen. |
+| Video filter, Game bezels | Picture effects and a frame around the game. |
+| Duplicate games | If an arcade game is in both FinalBurn Neo and MAME, show both or only one. |
+| Games without ROM | Also shows arcade catalog games you don't have. |
 | Game genres | Rename and merge genres. |
 | Collections | Rename or delete your collections. |
 | Performance profile | Power saving extends battery life, Performance helps heavier games. It applies in games: when idle, the launcher slows down by itself to run cooler. |
-| Resume last game | If you power off during a game, it starts again from there. |
+| Resume last game at power on | If you power off during a game, it starts again from there. |
+| Save when leaving a game ¹ | Off by default. When on, leaving a game to the menu puts it in the automatic save, and you pick it up from the home screen with “Resume”. |
 
 ## Controls
 
@@ -40,40 +44,45 @@ Settings open with **Start** and are organized in five categories.
 |---|---|
 | Controllers | Chooses whether an external controller is player 1 or 2. |
 | Button test | Shows every button you press and the position of the sticks. Hold B to exit. |
-| F1, F2 and HOME buttons | Brick Pro only: what they do during FBNeo and MAME games. |
+| Calibrate sticks | For a stick that doesn't return to the centre or doesn't reach the edge: keep the sticks still, rotate them to the edges, save. If you cancel nothing changes, and you can go back to the default values at any time. |
+| F1, F2 and HOME buttons | Brick Pro only: what they do during arcade and console games. |
 
 ## System
 
 | Option | Description |
 |---|---|
-| Wi-Fi | Turns Wi-Fi on or off. |
+| Wi-Fi | Turns Wi-Fi on or off. When it is on, the console connects about 15 seconds after power-on. |
 | Wi-Fi networks | Shows the networks to connect to. |
 | Date and time, Time zone | The time also follows daylight saving. |
 | Auto sleep | Puts the console to sleep after a period without input, in the launcher. The power button wakes it. |
 | Auto power off | Powers off after a period without input, in the launcher. |
 
-## Games and images
+## Tools
 
 | Option | Description |
 |---|---|
-| Verify ROMs | Checks that every zip contains the right files. |
+| Verify ROMs | Checks that every arcade zip contains the right files. |
 | Download images | Covers and information, over Wi-Fi. |
 | Clean up images | Deletes images of games no longer on the card. |
 
-## Updates and system
+## Updates
 
 | Option | Description |
 |---|---|
-| Update system | Downloads the new version over Wi-Fi. |
+| Update system | Downloads and installs the new version over Wi-Fi: see [Wi-Fi and updates](Wi-Fi-and-updates). |
 | Update channel | Stable or Development (test builds). |
 | Update notice | Once a day, when Wi-Fi is connected, checks for a new version and shows a notice on the home screen. It doesn't download anything. |
 | Diagnostic log | Off by default. Turn it on to track down a problem: it writes to `Arcade/Logs`, fully from the next start. |
 | About | Space on the card and what uses it. |
 
+## Power
+
+**Sleep**, **Restart** (asks first) and **Power off the console**.
+
 ## Per-game settings
 
-From the in-game menu you can change aspect ratio, filter, bezel, rotation, CPU profile, options and controls for that game only. With the CPU profile on Automatic the game uses the general profile; Minimum and Power saving use less power, but heavy games may slow down.
+From the in-game menu you can change aspect ratio, filter, bezel, rotation, CPU profile, options and controls for that game only. With the CPU profile on Automatic the game uses the general profile; Minimum and Power saving use less power, but heavy games may slow down. When a game has its own profile, a short message says so when it starts.
 
-To bring a game back to how it was the first time, open its details page, press **X** and choose **Reset game**. It clears that game's settings, DIP switches and high scores. Save states are deleted only if you confirm it separately.
+To bring a game back to how it was the first time, open its details page, press **X** and choose **Reset game**. It clears that game's settings, DIP switches and high scores. Save states and battery saves are deleted only if you confirm it separately.
 
-**Saves** in the in-game menu has three slots with preview and date, plus the automatic save and its previous copy: A loads, X saves. When you load a slot, the current game stays in the automatic save.
+**Saves** in the in-game menu is a page with three slots, each with a preview and the time it was saved, plus the automatic save and its previous copy: A loads, X saves. When you load a slot, the current game stays in the automatic save. The game page shows which slots are used.

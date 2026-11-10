@@ -13,16 +13,26 @@ Controlla di aver scritto l'immagine del tuo modello: `smartpro` o `brickpro` ne
 - Dalla 0.9.7 te lo dice la console: quando un gioco non parte, la **Diagnosi del gioco** spiega cosa manca e dove copiarlo. Puoi aprirla anche dalla scheda del gioco: premi X e scegli **Diagnosi del gioco**.
 - Esegui **Verifica ROM** e apri la scheda del gioco: indica cosa manca, compreso un BIOS.
 - I giochi Neo Geo hanno bisogno di `neogeo.zip` in `Arcade/Bios`.
+- Giochi per console: controlla che il file sia nella cartella giusta (`Roms/SNES` per il Super Nintendo, `Roms/GBA` per il GBA…) e, se è zippato, che lo zip contenga un solo gioco.
 
 ## Un gioco è lento o l'audio gracchia
 
 - Prova il profilo **Prestazioni** in Impostazioni → Giochi.
 - Alcuni arcade 3D sono troppo pesanti per queste console o non sono supportati dagli emulatori inclusi.
-- Prova la stessa ROM con l'altro emulatore, se c'è in entrambi.
+- Prova la stessa ROM arcade con l'altro emulatore, se c'è in entrambi.
+
+## Brick Pro: si blocca e si riavvia mentre parte il Wi-Fi
+
+Pochi secondi dopo l'accensione del Wi-Fi una Brick Pro poteva bloccarsi e riavviarsi da sola. La causa è nel firmware TrimUI ([dettagli](https://github.com/diapolon/mosaik_cfw/issues/1)). Il canale Sviluppo ha una correzione: mentre il Wi-Fi parte i tasti non rispondono per 2-3 secondi, poi tutto funziona come sempre. Con la versione stabile, spegnere il Wi-Fi in **Impostazioni → Sistema** evita il blocco.
 
 ## Il computer chiede di formattare la scheda
 
 Rispondi di no. La scheda contiene partizioni di avvio che il computer non sa leggere: è normale. Quella con i tuoi file si chiama `MOSAIK` (`ARCADE` sulle schede installate prima della 0.9.6).
+
+## File `FSCK0000.000` o `FSCK0000.REC` sulla scheda
+
+- **File o cartelle `FSCK0000.000` dentro le tue cartelle:** macOS a volte dà lo stesso nome corto (8.3) a due file della stessa cartella, e dopo uno spegnimento forzato il controllo della scheda ne rinominava uno. Dalla 0.9.16 la console trova e corregge questi nomi all'avvio. Se ne trovi ancora, copia di nuovo dal computer il gioco o i file interessati.
+- **File `FSCK0000.REC` nella cartella principale della scheda:** pezzi di dati recuperati dal controllo della scheda dopo uno spegnimento forzato, che non fanno parte di nessun gioco. Puoi cancellarli.
 
 ## File rovinati o errori strani dopo la copia
 
@@ -34,4 +44,4 @@ Controlla che il Wi-Fi sia collegato e che data e ora siano giuste. Alcuni gioch
 
 ## Serve più dettaglio
 
-Il registro è spento di base. Accendilo in **Impostazioni → Aggiornamenti e sistema → Registro diagnostico**, riavvia la console, riproduci il problema e guarda i file in `Arcade/Logs`.
+Il registro è spento di base. Accendilo in **Impostazioni → Aggiornamenti → Registro diagnostico**, riavvia la console, riproduci il problema e guarda i file in `Arcade/Logs`.

@@ -3,7 +3,7 @@
 | Button | What it does |
 |---|---|
 | Power, short press | Asks whether to sleep (from version 0.9.3; before that it sleeps right away), even during a game: confirm with A or by pressing again. One more press wakes the console and the game continues where it was. |
-| Power, held | After a couple of seconds it asks whether to power off. During a game it saves and powers off. |
+| Power, held | After a couple of seconds it asks whether to power off or restart. During a game it saves and powers off. |
 | Volume + / − | Change the volume, with an on-screen bar even in games. |
 
 ## In the launcher
@@ -18,7 +18,9 @@
 | Select | Filters and sorting (in the library) |
 | L / R | Switch tabs in the library |
 
-## In arcade games
+The first button on the home screen opens **Platforms**: one picture per emulator, plus Linux, favorites and collections. A opens the library, B in the library comes back to Platforms. Consoles in grey are planned for later and can't be opened yet.
+
+## In arcade and console games
 
 Press **Menu** to open the game menu: resume, save and load state, aspect ratio, video filter, bezel, screen rotation, CPU profile, game options, controls, restart, exit. To leave the game choose **Exit to menu**.
 
@@ -47,4 +49,4 @@ Hold **Menu** for 1 second: a menu appears over the paused game with resume, vol
 | The two bars below the screen | Save and load the game |
 | FN switch | Turns on maximum performance |
 
-You can choose what HOME, F1 and F2 do during FBNeo and MAME games in **Settings → Controls**.
+You can choose what HOME, F1 and F2 do during arcade and console games in **Settings → Controls**.

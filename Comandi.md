@@ -3,7 +3,7 @@
 | Tasto | Cosa fa |
 |---|---|
 | Accensione, breve | Chiede se sospendere (dalla versione 0.9.3; prima sospende subito), anche durante un gioco: conferma con A o premendo di nuovo. Un'altra pressione risveglia la console e il gioco riprende da dove era. |
-| Accensione, tenuto | Dopo un paio di secondi chiede se spegnere. Durante un gioco salva la partita e spegne. |
+| Accensione, tenuto | Dopo un paio di secondi chiede se spegnere o riavviare. Durante un gioco salva la partita e spegne. |
 | Volume + / − | Regolano il volume, con una barra a schermo anche in gioco. |
 
 ## Nel launcher
@@ -18,7 +18,9 @@
 | Select | Filtri e ordinamento (in libreria) |
 | L / R | Cambiano scheda in libreria |
 
-## Nei giochi arcade
+Il primo pulsante della schermata iniziale apre **Piattaforme**: un disegno per ogni emulatore, più Linux, preferiti e collezioni. A apre la libreria, B dalla libreria torna a Piattaforme. Le console in grigio sono previste più avanti e non si possono ancora aprire.
+
+## Nei giochi arcade e per console
 
 Premi **Menu** per aprire il menu del gioco: riprendi, salva e carica stato, proporzioni, filtro video, cornice, rotazione dello schermo, profilo CPU, opzioni del gioco, comandi, ricomincia, esci. Per uscire dal gioco scegli **Esci al menu**.
 
@@ -47,4 +49,4 @@ Tieni premuto **Menu** per 1 secondo: compare un menu sopra al gioco fermo con r
 | Le due barrette sotto lo schermo | Salvano e caricano la partita |
 | Interruttore FN | Attiva le prestazioni massime |
 
-Puoi scegliere cosa fanno HOME, F1 e F2 durante i giochi FBNeo e MAME in **Impostazioni → Comandi**.
+Puoi scegliere cosa fanno HOME, F1 e F2 durante i giochi arcade e per console in **Impostazioni → Comandi**.
