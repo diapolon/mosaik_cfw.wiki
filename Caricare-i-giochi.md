@@ -30,7 +30,7 @@ La cartella `Arcade` è uguale per i due modelli: ROM e salvataggi si possono sp
 | FinalBurn Neo | Raccolta FBNeo attuale |
 | MAME 2003-Plus | Raccolta 0.78-plus |
 
-**Console:** copie No-Intro o GoodTools, come file semplici (`.nes`, `.sfc`, `.md`, `.sms`, `.gg`, `.pce`, `.gb`, `.gbc`, `.gba`, `.ngp`, `.ngc`…) o zippate, un gioco per zip. Le note GoodTools come `[!]` non compaiono nel titolo.
+**Console:** copie No-Intro o GoodTools, come file semplici (`.nes`, `.sfc`, `.md`, `.sms`, `.gg`, `.pce`, `.gb`, `.gbc`, `.gba`, `.ngp`, `.ngc`…) o zippate, un gioco per zip: se uno zip contiene più ROM parte solo la prima, e lo scaricamento delle immagini non ne cerca i dati per non attribuirgli quelli di un altro gioco. Le note GoodTools come `[!]` non compaiono nel titolo.
 
 ## Salvataggi a batteria
 

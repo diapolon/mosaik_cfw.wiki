@@ -30,7 +30,7 @@ The `Arcade` folder is the same on both models: ROMs and saves can move from one
 | FinalBurn Neo | Current FBNeo set |
 | MAME 2003-Plus | 0.78-plus set |
 
-**Consoles:** No-Intro or GoodTools dumps, as plain files (`.nes`, `.sfc`, `.md`, `.sms`, `.gg`, `.pce`, `.gb`, `.gbc`, `.gba`, `.ngp`, `.ngc`…) or zipped, one game per zip. GoodTools tags like `[!]` are hidden from the title.
+**Consoles:** No-Intro or GoodTools dumps, as plain files (`.nes`, `.sfc`, `.md`, `.sms`, `.gg`, `.pce`, `.gb`, `.gbc`, `.gba`, `.ngp`, `.ngc`…) or zipped, one game per zip: if a zip holds several ROMs only the first one starts, and the image download skips its game data so it never gets another game's. GoodTools tags like `[!]` are hidden from the title.
 
 ## Battery saves
 
