@@ -2,7 +2,16 @@ Mosaik vive tutto sulla microSD. La memoria interna della console non viene tocc
 
 ## 1. Scrivi l'immagine
 
-1. [Scarica l'immagine](https://github.com/diapolon/mosaik_cfw/releases) del tuo modello. Non serve decomprimerla. **Controlla il nome del file: con l'immagine dell'altro modello la console non parte.** Non si rovina nulla: basta scrivere quella giusta.
+1. Apri l'[ultima versione](https://github.com/diapolon/mosaik_cfw/releases/latest) e, sotto **Assets**, scarica **solo** l'immagine della tua console. Non serve decomprimerla.
+
+   | Console | File da scaricare |
+   |---|---|
+   | TrimUI Smart Pro | `mosaik-<versione>-smartpro.img.gz` |
+   | TrimUI Brick Pro | `mosaik-<versione>-brickpro.img.gz` |
+
+   **Controlla il nome del file: con l'immagine dell'altro modello la console non parte.** Non si rovina nulla: basta scrivere quella giusta.
+
+   > **Ignora tutti gli altri file** della release. `file-0`, `file-1`… e `update.txt`, `update.sig` servono all'aggiornamento Wi-Fi della console, che li scarica da sola. Gli archivi `.tar.gz` e `.tar.bz2` sono codice sorgente, pubblicato per le licenze open source.
 2. Apri [balenaEtcher](https://etcher.balena.io/), scegli il file e la microSD, poi avvia la scrittura. Etcher controlla da solo che la copia sia corretta.
 
 > **Tutto ciò che c'è sulla scheda viene cancellato.** Se il computer alla fine chiede di formattare una parte della scheda, rispondi di no.
