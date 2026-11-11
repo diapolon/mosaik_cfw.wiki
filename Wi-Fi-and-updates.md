@@ -8,8 +8,6 @@ Networks are remembered. With Wi-Fi connected the time sets itself. After power-
 
 ## Transferring files over Wi-Fi
 
-> For now in the **Development** channel (Settings → Updates → Update channel).
-
 You can copy files to and from the card without taking it out of the console.
 
 ![The Transfer files window on the console](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/transfer.png)

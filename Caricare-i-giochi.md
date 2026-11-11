@@ -13,6 +13,7 @@ Puoi copiare i file anche senza togliere la scheda: vedi [Trasferire file via Wi
 | `Roms/NES`, `Roms/SNES`, `Roms/MD` | Giochi NES, Super Nintendo e Mega Drive |
 | `Roms/SMS`, `Roms/GG`, `Roms/PCE` | Giochi Master System, Game Gear e PC Engine (HuCard) |
 | `Roms/GB`, `Roms/GBC`, `Roms/GBA`, `Roms/NGP` | Giochi Game Boy, Game Boy Color, Game Boy Advance e Neo Geo Pocket |
+| `Roms/PS` | Giochi PlayStation |
 | `Bios` | `neogeo.zip` e gli altri BIOS (`gba_bios.bin` per il GBA è facoltativo) |
 | `Linux` | [Giochi Linux](Giochi-Linux), uno per cartella |
 | `Media` | Immagini dei giochi |
@@ -33,6 +34,8 @@ La cartella `Arcade` è uguale per i due modelli: ROM e salvataggi si possono sp
 | MAME 2003-Plus | Raccolta 0.78-plus |
 
 **Console:** copie No-Intro o GoodTools, come file semplici (`.nes`, `.sfc`, `.md`, `.sms`, `.gg`, `.pce`, `.gb`, `.gbc`, `.gba`, `.ngp`, `.ngc`…) o zippate, un gioco per zip: se uno zip contiene più ROM parte solo la prima, e lo scaricamento delle immagini non ne cerca i dati per non attribuirgli quelli di un altro gioco. Le note GoodTools come `[!]` non compaiono nel titolo.
+
+**PlayStation:** dischi in `.chd` (consigliato: un file per disco, più piccolo), `.cue` con i suoi `.bin`, oppure `.pbp`. Per un gioco su più dischi, scrivi nella stessa cartella un file `.m3u` con il nome di ogni disco su una riga: in elenco compare solo il `.m3u`, e **Disco** nel menu di gioco cambia disco. Un BIOS PlayStation (`scph5501.bin`, `scph1001.bin`…) in `Bios` è facoltativo: senza, l'emulatore usa il suo, che fa partire la maggior parte dei giochi. Le levette analogiche non arrivano ancora ai giochi.
 
 ## Salvataggi a batteria
 

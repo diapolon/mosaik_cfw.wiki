@@ -8,8 +8,6 @@ Le reti restano memorizzate. Con il Wi-Fi collegato l'ora si regola da sola. Dop
 
 ## Trasferire file via Wi-Fi
 
-> Per ora nel canale **Sviluppo** (Impostazioni → Aggiornamenti → Canale aggiornamenti).
-
 Puoi copiare file sulla scheda e dalla scheda senza toglierla dalla console.
 
 ![La finestra Trasferisci file sulla console](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/transfer.png)

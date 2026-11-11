@@ -7,6 +7,7 @@ Settings open with **Start** and are organized in eight sections. How they look 
 | Option | Description |
 |---|---|
 | Brightness, Volume | Also apply in games. |
+| Speaker at rest | Brick Pro: against the faint hiss at idle, switches the speaker amplifier off after 4 seconds without sound and back on at the next sound. Off (A) and Off (B) are two ways of doing it: tell us which one pops less. Default: always on. |
 | Music | Background music from the files in the `Music` folder. A skips to the next track. |
 | LEDs | Light effect: off, steady, breathing or pulse. On low battery they blink red. While charging the light is orange, and green when full. |
 | LED colour and brightness | “Theme” uses the main colour of the chosen theme. |
@@ -63,7 +64,7 @@ Settings open with **Start** and are organized in eight sections. How they look 
 | Verify ROMs | Checks that every arcade zip contains the right files. |
 | Download images | Covers and information, over Wi-Fi: for arcade games from ArcadeDB, for console games found from the ROM itself (box, year, publisher, genre, players). See [Loading games](Loading-games#covers-and-information). |
 | Clean up images | Deletes images of games no longer on the card. |
-| Transfer files | Manage the card's files from a computer or phone over Wi-Fi (for now in the Development channel). See [Wi-Fi and updates](Wi-Fi-and-updates#transferring-files-over-wi-fi). |
+| Transfer files | Manage the card's files from a computer or phone over Wi-Fi. See [Wi-Fi and updates](Wi-Fi-and-updates#transferring-files-over-wi-fi). |
 
 ## Updates
 

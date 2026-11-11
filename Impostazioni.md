@@ -7,6 +7,7 @@ Le impostazioni si aprono con **Start** e sono divise in otto sezioni. L'aspetto
 | Voce | Descrizione |
 |---|---|
 | Luminosità, Volume | Valgono anche nei giochi. |
+| Altoparlante a riposo | Brick Pro: contro il leggero fruscio a riposo, spegne l'amplificatore dell'altoparlante dopo 4 secondi senza suoni e lo riaccende al primo suono. Spento (A) e Spento (B) sono due modi di farlo: dicci quale schiocca meno. Normalmente: sempre acceso. |
 | Musica | Musica di sottofondo dai file nella cartella `Music`. A passa al brano successivo. |
 | LED | Effetto delle luci: spente, fisse, respiro o pulsazione. A batteria scarica lampeggiano in rosso. In carica la luce è arancione, verde a carica completa. |
 | Colore e luminosità dei LED | «Tema» usa il colore principale del tema scelto. |
@@ -63,7 +64,7 @@ Le impostazioni si aprono con **Start** e sono divise in otto sezioni. L'aspetto
 | Verifica ROM | Controlla che ogni zip arcade contenga i file giusti. |
 | Scarica immagini | Copertine e informazioni, con il Wi-Fi: per gli arcade da ArcadeDB, per le console riconoscendo la ROM stessa (scatola, anno, editore, genere, giocatori). Vedi [Caricare i giochi](Caricare-i-giochi#copertine-e-informazioni). |
 | Pulisci immagini | Elimina le immagini di giochi non più sulla scheda. |
-| Trasferisci file | Gestisci i file della scheda da un computer o da un telefono via Wi-Fi (per ora nel canale Sviluppo). Vedi [Wi-Fi e aggiornamenti](Wi-Fi-e-aggiornamenti#trasferire-file-via-wi-fi). |
+| Trasferisci file | Gestisci i file della scheda da un computer o da un telefono via Wi-Fi. Vedi [Wi-Fi e aggiornamenti](Wi-Fi-e-aggiornamenti#trasferire-file-via-wi-fi). |
 
 ## Aggiornamenti
 

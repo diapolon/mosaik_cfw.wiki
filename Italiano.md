@@ -24,11 +24,12 @@ Sono tutti core libretro, caricati dal programma di Mosaik.
 | Gambatte | commit [77f2567](https://github.com/libretro/gambatte-libretro/tree/77f2567d718b8973d02caa2daa8dce4953faf811) | Game Boy, Game Boy Color | `Arcade/Roms/GB`, `Arcade/Roms/GBC` | No-Intro o GoodTools, zippate o no |
 | mGBA | commit [7a12d6d](https://github.com/libretro/mgba/tree/7a12d6d4b9acb14c0ae62c9166b6a2f3d08007f6) | Game Boy Advance | `Arcade/Roms/GBA` | No-Intro o GoodTools, zippate o no |
 | Beetle NeoPop | commit [a50d5ac](https://github.com/libretro/beetle-ngp-libretro/tree/a50d5ac288a81f2104ddf43195a4efdd15c72227) | Neo Geo Pocket, Neo Geo Pocket Color | `Arcade/Roms/NGP` | No-Intro o GoodTools, zippate o no |
+| PCSX ReARMed | commit [7b0e8f8](https://github.com/libretro/pcsx_rearmed/tree/7b0e8f8fadfbce3d170d195b9d9eecaabfa08c8e) | PlayStation | `Arcade/Roms/PS` | `.chd` (consigliato), `.cue` con i `.bin`, `.pbp`; `.m3u` per più dischi |
 | Giochi Linux | - | Giochi nativi per ARM a 64 bit | `Arcade/Linux` | Vedi [Giochi Linux](Giochi-Linux) |
 
 I BIOS vanno in `Arcade/Bios`, per esempio `neogeo.zip` per i giochi Neo Geo. Il GBA funziona senza BIOS; se c'è `gba_bios.bin`, si usa. **ROM e BIOS non sono inclusi.**
 
-Nella schermata Piattaforme le console previste più avanti compaiono in grigio, con «In arrivo»: PlayStation e Dreamcast.
+Nella schermata Piattaforme le console previste più avanti compaiono in grigio, con «In arrivo»: il Dreamcast.
 
 Gli emulatori originali TrimUI e RetroArch non sono inclusi.
 

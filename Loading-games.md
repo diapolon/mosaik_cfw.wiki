@@ -13,6 +13,7 @@ You can also copy files without taking the card out: see [Transferring files ove
 | `Roms/NES`, `Roms/SNES`, `Roms/MD` | NES, Super Nintendo and Mega Drive games |
 | `Roms/SMS`, `Roms/GG`, `Roms/PCE` | Master System, Game Gear and PC Engine (HuCard) games |
 | `Roms/GB`, `Roms/GBC`, `Roms/GBA`, `Roms/NGP` | Game Boy, Game Boy Color, Game Boy Advance and Neo Geo Pocket games |
+| `Roms/PS` | PlayStation games |
 | `Bios` | `neogeo.zip` and other BIOS files (`gba_bios.bin` for the GBA is optional) |
 | `Linux` | [Linux games](Linux-games), one per folder |
 | `Media` | Game images |
@@ -33,6 +34,8 @@ The `Arcade` folder is the same on both models: ROMs and saves can move from one
 | MAME 2003-Plus | 0.78-plus set |
 
 **Consoles:** No-Intro or GoodTools dumps, as plain files (`.nes`, `.sfc`, `.md`, `.sms`, `.gg`, `.pce`, `.gb`, `.gbc`, `.gba`, `.ngp`, `.ngc`…) or zipped, one game per zip: if a zip holds several ROMs only the first one starts, and the image download skips its game data so it never gets another game's. GoodTools tags like `[!]` are hidden from the title.
+
+**PlayStation:** discs as `.chd` (recommended: one file per disc, smaller), `.cue` with its `.bin` files, or `.pbp`. For a game on several discs, write a `.m3u` file in the same folder with the name of each disc on its own line: only the `.m3u` shows in the list, and **Disc** in the game menu changes disc. A PlayStation BIOS (`scph5501.bin`, `scph1001.bin`…) in `Bios` is optional: without it the emulator uses its own, which runs most games. Analog sticks are not passed to games yet.
 
 ## Battery saves
 
