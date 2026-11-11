@@ -72,7 +72,7 @@ Le impostazioni si aprono con **Start** e sono divise in otto sezioni. L'aspetto
 | Canale aggiornamenti | Stabile o Sviluppo (versioni di prova). |
 | Avviso aggiornamenti | Una volta al giorno, con il Wi-Fi collegato, controlla se c'è una versione nuova e lo segnala nella home. Non scarica nulla. |
 | Registro diagnostico | Spento di base. Accendilo se c'è un problema da capire: scrive in `Arcade/Logs`, del tutto dal prossimo avvio. |
-| Informazioni | Spazio sulla scheda e cosa lo occupa. |
+| Informazioni | Spazio sulla scheda e cosa lo occupa; in fondo la versione e la generazione dell'area di avvio, con un avviso se alcune correzioni richiedono di [riscrivere la scheda](Installazione#riscrivere-la-scheda-senza-perdere-niente). |
 
 ## Spegnimento
 

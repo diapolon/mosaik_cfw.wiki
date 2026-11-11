@@ -34,7 +34,7 @@ The `Arcade` folder is the same on both models: ROMs and saves can move from one
 
 ## Battery saves
 
-Console games that save on the cartridge (Zelda, Pokémon, Phantasy Star…) keep their save in `Saves/<emulator>/` as a `.srm` file, written when it changes and whenever you leave the game, sleep or power off. The clock of Pokémon Gold, Silver and Crystal goes in a `.rtc` file next to it; Neo Geo Pocket games use a `.flash` file, written when you leave the game. **Reset game** deletes them only together with the save states, after asking.
+Console games that save on the cartridge (Zelda, Pokémon, Phantasy Star…) keep their save in `Saves/<console>/` (for example `Saves/gb`, `Saves/md`) as a `.srm` file, written every 10 seconds when it changes and whenever you leave the game, sleep or power off; Neo Geo Pocket games too. The clock of Pokémon Gold, Silver and Crystal goes in a `.rtc` file next to it. Two games with the same name for the same console (in different subfolders, or one zipped next to the other) have separate saves: in the list the second one shows as `name [subfolder]` or `name [zip]`. **Reset game** deletes them only together with the save states, after asking.
 
 ## Checking your ROMs
 

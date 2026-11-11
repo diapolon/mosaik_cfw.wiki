@@ -34,7 +34,7 @@ Turn the console off and connect the card to your computer: a drive called `MOSA
 
 ## Writing the card again without losing anything
 
-Some fixes live in the part of the card the console starts from and only arrive by writing a new image. In **Settings → Updates → Information** the bottom line shows the **boot area** generation; when it is old, an orange notice appears.
+Some fixes live in the part of the card the console starts from and only arrive by writing a new image. In **Settings → Updates → About** the bottom line shows the **boot area** generation; when it is old, an orange notice appears.
 
 1. Power off the console and connect the card to the computer.
 2. From the `Arcade` folder copy to the computer: `Roms`, `Bios`, `Saves`, `Media`, `Music`, from `Dats` the file `arcadedb.tsv` and the `history` folder, and from `System` the files `settings.json`, `wifi.conf`, `favorites.txt`, `recent.txt`, `hidden.txt`, `stats.tsv`, `core-options.txt` and the `collections` folder (whichever are there).

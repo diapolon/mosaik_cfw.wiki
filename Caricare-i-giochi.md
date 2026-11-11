@@ -34,7 +34,7 @@ La cartella `Arcade` è uguale per i due modelli: ROM e salvataggi si possono sp
 
 ## Salvataggi a batteria
 
-I giochi per console che salvano sulla cartuccia (Zelda, Pokémon, Phantasy Star…) tengono il salvataggio in `Saves/<emulatore>/`, in un file `.srm` scritto quando cambia e ogni volta che esci dal gioco, sospendi o spegni. L'orologio di Pokémon Oro, Argento e Cristallo va in un file `.rtc` accanto; i giochi Neo Geo Pocket usano un file `.flash`, scritto quando esci dal gioco. **Reimposta il gioco** li cancella solo insieme agli stati salvati, dopo averlo chiesto.
+I giochi per console che salvano sulla cartuccia (Zelda, Pokémon, Phantasy Star…) tengono il salvataggio in `Saves/<console>/` (per esempio `Saves/gb`, `Saves/md`), in un file `.srm` scritto ogni 10 secondi quando cambia e ogni volta che esci dal gioco, sospendi o spegni; anche i giochi Neo Geo Pocket. L'orologio di Pokémon Oro, Argento e Cristallo va in un file `.rtc` accanto. Due giochi con lo stesso nome per la stessa console (in sottocartelle diverse, o uno zippato accanto all'altro) hanno salvataggi separati: in elenco il secondo si vede come `nome [sottocartella]` o `nome [zip]`. **Reimposta il gioco** li cancella solo insieme agli stati salvati, dopo averlo chiesto.
 
 ## Controllare le ROM
 

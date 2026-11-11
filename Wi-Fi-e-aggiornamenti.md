@@ -10,7 +10,7 @@ Le reti restano memorizzate. Con il Wi-Fi collegato l'ora si regola da sola. Dop
 
 1. Collega la console al Wi-Fi.
 2. Apri **Impostazioni → Aggiornamenti → Aggiorna sistema**.
-3. Premi **A** per scaricare. Quando il download è stato controllato, premi di nuovo **A** per installare. Alla fine la console si riavvia.
+3. Scegli **Scarica**. Quando il download è stato controllato, scegli **Installa**. Alla fine la console si riavvia.
 
 **Batteria:** si scarica con qualsiasi carica, ma sotto il 30% l'aggiornamento si installa solo col caricatore collegato, perché un calo di corrente mentre si sostituiscono i file è il momento a rischio.
 
@@ -18,7 +18,7 @@ Le reti restano memorizzate. Con il Wi-Fi collegato l'ora si regola da sola. Dop
 
 **Riscrivere la scheda:** alcune novità, nella parte della scheda da cui la console si avvia, non possono arrivare via Wi-Fi. Quando ne vale la pena, la finestra dell'aggiornamento lo dice e le note della versione spiegano di cosa si tratta: [come riscrivere la scheda senza perdere niente](Installazione#riscrivere-la-scheda-senza-perdere-niente).
 
-> ROM, salvataggi e impostazioni non vengono toccati. Ogni aggiornamento è firmato e controllato prima di essere installato, e se un sistema nuovo non parte la console prova a tornare da sola a quello precedente. Non copre ogni guasto: nel caso peggiore, riscrivi l'immagine sulla scheda.
+> ROM, salvataggi e impostazioni non vengono toccati. Ogni aggiornamento è firmato e controllato prima di essere installato. I file sostituiti restano finché il sistema nuovo non arriva al menu: se la corrente salta durante l'installazione, o il sistema nuovo non parte per tre volte, la console torna alla versione precedente con tutti i suoi file. Non copre ogni guasto: nel caso peggiore, riscrivi l'immagine sulla scheda.
 
 ## Canale degli aggiornamenti
 

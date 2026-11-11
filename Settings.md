@@ -72,7 +72,7 @@ Settings open with **Start** and are organized in eight sections. How they look 
 | Update channel | Stable or Development (test builds). |
 | Update notice | Once a day, when Wi-Fi is connected, checks for a new version and shows a notice on the home screen. It doesn't download anything. |
 | Diagnostic log | Off by default. Turn it on to track down a problem: it writes to `Arcade/Logs`, fully from the next start. |
-| About | Space on the card and what uses it. |
+| About | Space on the card and what uses it; at the bottom the version and the boot area generation, with a notice when some fixes need [writing the card again](Installation#writing-the-card-again-without-losing-anything). |
 
 ## Power
 
