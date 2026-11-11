@@ -6,6 +6,29 @@
 
 Networks are remembered. With Wi-Fi connected the time sets itself. After power-on the console connects in about 15 seconds: the Wi-Fi icon pulses until then.
 
+## Transferring files over Wi-Fi
+
+> For now in the **Development** channel (Settings → Updates → Update channel).
+
+You can copy files to and from the card without taking it out of the console.
+
+![The Transfer files window on the console](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/transfer.png)
+
+1. Connect the console to Wi-Fi and open **Settings → Tools → Transfer files**. The window shows a QR code, an address and a PIN.
+2. **From a phone:** scan the QR code with the camera. The page opens and you are already in.
+3. **From a computer** on the same Wi-Fi network: open **http://mosaik.local** in the browser (write the `http://`) and type the PIN. If `mosaik.local` doesn't open, use the address with numbers shown just below it. Tick **Remember this browser** to skip the PIN next time.
+
+![The transfer page in a browser](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/transfer-page.png)
+
+From the page you can:
+- **upload** ROMs, BIOS files, images, music and Linux games, as single files or whole folders, also by dragging them onto the page (folders only from a computer);
+- **download** any file, or a whole folder as a zip, for example all your saves or the logs;
+- **create folders, rename and delete**.
+
+You can write only in `Roms`, `Bios`, `Saves`, `Media`, `Music`, `Linux` and `Bezels`. The rest of the system can only be downloaded, and the Wi-Fi passwords are never shown. A file appears on the card only when it has arrived complete: if the power goes off during an upload, the half-copied file is removed the next time you open the window. When you close the window, new games and images show up in the library right away.
+
+The transfer stays on only while the window is open, and the PIN changes every time. **Forget browsers**, in the window, removes all remembered browsers.
+
 ## Updating the system
 
 1. Connect the console to Wi-Fi.

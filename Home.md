@@ -38,6 +38,6 @@ The stock TrimUI emulators and RetroArch are not included.
 - [Loading games](Loading-games): Where to put ROMs, BIOS files, images and music, for arcade and consoles.
 - [Controls](Controls): Buttons in the launcher, in games and in menus.
 - [Settings](Settings): What each option does, category by category.
-- [Wi-Fi and updates](Wi-Fi-and-updates): Connect the console and update the system.
+- [Wi-Fi and updates](Wi-Fi-and-updates): Connect the console, transfer files and update the system.
 - [Linux games](Linux-games): Add native games with launch.sh and game.json.
 - [Troubleshooting](Troubleshooting): Black screen, games that won't start, slowdowns.

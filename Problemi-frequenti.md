@@ -42,6 +42,10 @@ Rispondi di no. La scheda contiene partizioni di avvio che il computer non sa le
 
 Schede e lettori economici possono rovinare i file senza dare errori. Prova un altro lettore e, se il problema resta, un'altra microSD.
 
+## mosaik.local non si apre
+
+Il nome funziona solo mentre **Trasferisci file** è aperto sulla console. Scrivilo con `http://` (`http://mosaik.local`) e usa un computer sulla stessa rete Wi-Fi. Alcuni telefoni Android non conoscono i nomi `.local`: inquadra il codice QR o usa l'indirizzo con i numeri che compare nella finestra.
+
 ## Le copertine non si scaricano
 
 Controlla che il Wi-Fi sia collegato e che data e ora siano giuste. Alcuni giochi poco noti possono non avere immagini. I giochi per console si riconoscono dalla ROM stessa: hack, traduzioni e ROM modificate spesso non sono nel database.

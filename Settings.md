@@ -63,6 +63,7 @@ Settings open with **Start** and are organized in eight sections. How they look 
 | Verify ROMs | Checks that every arcade zip contains the right files. |
 | Download images | Covers and information, over Wi-Fi: for arcade games from ArcadeDB, for console games found from the ROM itself (box, year, publisher, genre, players). See [Loading games](Loading-games#covers-and-information). |
 | Clean up images | Deletes images of games no longer on the card. |
+| Transfer files | Manage the card's files from a computer or phone over Wi-Fi (for now in the Development channel). See [Wi-Fi and updates](Wi-Fi-and-updates#transferring-files-over-wi-fi). |
 
 ## Updates
 

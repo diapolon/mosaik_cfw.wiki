@@ -42,6 +42,10 @@ Say no. The card contains boot partitions your computer can't read: that's norma
 
 Cheap cards and readers can damage files without reporting errors. Try another reader and, if the problem persists, another microSD.
 
+## mosaik.local won't open
+
+The name works only while **Transfer files** is open on the console. Write it with `http://` (`http://mosaik.local`), and use a computer on the same Wi-Fi network. Some Android phones don't know `.local` names: scan the QR code or use the address with numbers shown in the window.
+
 ## Covers won't download
 
 Check that Wi-Fi is connected and that the date and time are right. Some lesser-known games may have no images. Console games are recognised from the ROM itself: hacks, translations and modified ROMs are often not in the database.

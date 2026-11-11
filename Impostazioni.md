@@ -63,6 +63,7 @@ Le impostazioni si aprono con **Start** e sono divise in otto sezioni. L'aspetto
 | Verifica ROM | Controlla che ogni zip arcade contenga i file giusti. |
 | Scarica immagini | Copertine e informazioni, con il Wi-Fi: per gli arcade da ArcadeDB, per le console riconoscendo la ROM stessa (scatola, anno, editore, genere, giocatori). Vedi [Caricare i giochi](Caricare-i-giochi#copertine-e-informazioni). |
 | Pulisci immagini | Elimina le immagini di giochi non più sulla scheda. |
+| Trasferisci file | Gestisci i file della scheda da un computer o da un telefono via Wi-Fi (per ora nel canale Sviluppo). Vedi [Wi-Fi e aggiornamenti](Wi-Fi-e-aggiornamenti#trasferire-file-via-wi-fi). |
 
 ## Aggiornamenti
 

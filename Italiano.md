@@ -38,6 +38,6 @@ Gli emulatori originali TrimUI e RetroArch non sono inclusi.
 - [Caricare i giochi](Caricare-i-giochi): Dove mettere ROM, BIOS, immagini e musica, per arcade e console.
 - [Comandi](Comandi): I tasti nel launcher, nei giochi e nei menu.
 - [Impostazioni](Impostazioni): Cosa fa ogni voce, categoria per categoria.
-- [Wi-Fi e aggiornamenti](Wi-Fi-e-aggiornamenti): Collegare la console e aggiornare il sistema.
+- [Wi-Fi e aggiornamenti](Wi-Fi-e-aggiornamenti): Collegare la console, trasferire file e aggiornare il sistema.
 - [Giochi Linux](Giochi-Linux): Aggiungere giochi nativi con launch.sh e game.json.
 - [Problemi frequenti](Problemi-frequenti): Schermo nero, giochi che non partono, rallentamenti.

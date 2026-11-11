@@ -2,6 +2,8 @@ Con la console spenta, collega la microSD al computer. Tutto si trova nella cart
 
 > **ROM e BIOS non sono inclusi.** Usa solo copie di giochi di cui hai diritto.
 
+Puoi copiare i file anche senza togliere la scheda: vedi [Trasferire file via Wi-Fi](Wi-Fi-e-aggiornamenti#trasferire-file-via-wi-fi).
+
 ## Le cartelle
 
 | Cartella | Cosa contiene |

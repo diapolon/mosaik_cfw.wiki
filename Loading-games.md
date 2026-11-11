@@ -2,6 +2,8 @@ With the console off, connect the microSD to your computer. Everything is in the
 
 > **ROMs and BIOS files are not included.** Only use copies of games you have the right to use.
 
+You can also copy files without taking the card out: see [Transferring files over Wi-Fi](Wi-Fi-and-updates#transferring-files-over-wi-fi).
+
 ## The folders
 
 | Folder | What goes in it |
