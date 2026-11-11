@@ -32,6 +32,15 @@ Mosaik vive tutto sulla microSD. La memoria interna della console non viene tocc
 
 Spegni la console e collega la scheda al computer: compare un'unità chiamata `MOSAIK` (`ARCADE` sulle schede installate prima della 0.9.6). La guida [Caricare i giochi](Caricare-i-giochi) spiega dove mettere i file.
 
+## Riscrivere la scheda senza perdere niente
+
+Alcune correzioni stanno nella parte della scheda da cui la console si avvia e arrivano solo scrivendo un'immagine nuova. In **Impostazioni → Aggiornamenti → Informazioni** la riga in fondo dice la generazione dell'**area di avvio**; se è vecchia compare un avviso arancione.
+
+1. Spegni la console e collega la scheda al computer.
+2. Dalla cartella `Arcade` copia sul computer: `Roms`, `Bios`, `Saves`, `Media`, `Music`, da `Dats` il file `arcadedb.tsv` e la cartella `history`, e da `System` i file `settings.json`, `wifi.conf`, `favorites.txt`, `recent.txt`, `hidden.txt`, `stats.tsv`, `core-options.txt` e la cartella `collections` (copia quelli che ci sono).
+3. Scrivi l'immagine nuova come al punto 1, accendi la console fino al menu e spegnila.
+4. Ricopia sulla scheda, in `Arcade`, le cartelle e i file salvati, sostituendo quelli presenti. Non ricopiare il resto di `System`: è il sistema nuovo.
+
 ## Tornare al sistema originale
 
 Spegni la console e togli la scheda: alla riaccensione parte il sistema TrimUI, come prima.

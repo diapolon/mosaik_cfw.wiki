@@ -32,6 +32,15 @@ Mosaik lives entirely on the microSD. The console's internal storage is left alo
 
 Turn the console off and connect the card to your computer: a drive called `MOSAIK` (`ARCADE` on cards installed before 0.9.6) appears. The [Loading games](Loading-games) guide explains where the files go.
 
+## Writing the card again without losing anything
+
+Some fixes live in the part of the card the console starts from and only arrive by writing a new image. In **Settings → Updates → Information** the bottom line shows the **boot area** generation; when it is old, an orange notice appears.
+
+1. Power off the console and connect the card to the computer.
+2. From the `Arcade` folder copy to the computer: `Roms`, `Bios`, `Saves`, `Media`, `Music`, from `Dats` the file `arcadedb.tsv` and the `history` folder, and from `System` the files `settings.json`, `wifi.conf`, `favorites.txt`, `recent.txt`, `hidden.txt`, `stats.tsv`, `core-options.txt` and the `collections` folder (whichever are there).
+3. Write the new image as in step 1, turn the console on until the menu appears and power it off.
+4. Copy the saved folders and files back into `Arcade` on the card, replacing what is there. Don't copy back the rest of `System`: that is the new system.
+
 ## Going back to the original system
 
 Turn the console off and remove the card: the TrimUI system starts at the next power on, as before.

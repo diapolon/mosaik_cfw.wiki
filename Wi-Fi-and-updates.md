@@ -16,7 +16,7 @@ Networks are remembered. With Wi-Fi connected the time sets itself. After power-
 
 **Charger:** with the charger connected the console powers off at the end instead of restarting: turn it back on with the power button.
 
-**Writing the card again:** a few changes, in the part of the card the console starts from, can't arrive over Wi-Fi. When one is worth having, the update window says so and the release notes explain what it is: copy your saves to the computer and write the new image.
+**Writing the card again:** a few changes, in the part of the card the console starts from, can't arrive over Wi-Fi. When one is worth having, the update window says so and the release notes explain what it is: [how to write the card again without losing anything](Installation#writing-the-card-again-without-losing-anything).
 
 > ROMs, saves and settings are left untouched. Every update is signed and checked before it is installed, and if a new system fails to start, the console tries to go back to the previous one by itself. This does not cover every failure: in the worst case, write the image to the card again.
 
