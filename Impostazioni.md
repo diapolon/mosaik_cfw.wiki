@@ -53,7 +53,7 @@ Le impostazioni si aprono con **Start** e sono divise in otto sezioni. L'aspetto
 |---|---|
 | Wi-Fi | Accende o spegne il Wi-Fi. Se è acceso, dopo l'accensione della console si collega in circa 15 secondi. |
 | Reti Wi-Fi | Mostra le reti a cui collegarsi. |
-| Data e ora, Fuso orario | L'ora segue anche l'ora legale. |
+| Data e ora, Fuso orario | L'ora segue anche l'ora legale. Dalla 0.9.39 ci sono tutti i fusi: **A** su Fuso orario apre le regioni, poi le città con lo scostamento da UTC. |
 | Sospensione automatica | Mette in sospensione dopo un periodo senza usare i tasti, nel launcher. Il tasto di accensione la risveglia. |
 | Spegnimento automatico | Spegne dopo un periodo senza usare i tasti, nel launcher. |
 
