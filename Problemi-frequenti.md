@@ -8,9 +8,13 @@ Controlla di aver scritto l'immagine del tuo modello: `smartpro` o `brickpro` ne
 2. Togli la scheda e guarda la cartella `Arcade/Logs`: se l'avvio si è fermato per un errore, trovi `passi.txt` e un file `dmesg` con cosa è successo.
 3. Se la scheda è danneggiata, riscrivi l'immagine. Prima copia sul computer i tuoi salvataggi.
 
+## Una console non ha giochi, o manca l'emulatore
+
+Dalla 0.9.20 gli emulatori si installano dallo [Store](Lo-Store). Una scheda nuova non ne ha: apri lo Store dalla schermata iniziale. Un emulatore archiviato torna con **Scarica di nuovo**, insieme ai suoi giochi e salvataggi.
+
 ## Un gioco non parte
 
-- Dalla 0.9.7 te lo dice la console: quando un gioco non parte, la **Diagnosi del gioco** spiega cosa manca e dove copiarlo. Puoi aprirla anche dalla scheda del gioco: premi X e scegli **Diagnosi del gioco**.
+- Te lo dice la console: quando un gioco non parte, la **Diagnosi del gioco** spiega cosa manca e dove copiarlo. Puoi aprirla anche dalla scheda del gioco: premi X e scegli **Diagnosi del gioco**.
 - Esegui **Verifica ROM** e apri la scheda del gioco: indica cosa manca, compreso un BIOS.
 - I giochi Neo Geo hanno bisogno di `neogeo.zip` in `Arcade/Bios`.
 - Giochi per console: controlla che il file sia nella cartella giusta (`Roms/SNES` per il Super Nintendo, `Roms/GBA` per il GBA…) e, se è zippato, che lo zip contenga un solo gioco.
@@ -23,7 +27,7 @@ Controlla di aver scritto l'immagine del tuo modello: `smartpro` o `brickpro` ne
 
 ## Brick Pro: si blocca e si riavvia mentre parte il Wi-Fi
 
-Pochi secondi dopo l'accensione del Wi-Fi una Brick Pro poteva bloccarsi e riavviarsi da sola. La causa è nel firmware TrimUI ([dettagli](https://github.com/diapolon/mosaik_cfw/issues/1)). **Risolto nella 0.9.17:** mentre il Wi-Fi parte i tasti non rispondono per 2-3 secondi, poi tutto funziona come sempre. Con le versioni precedenti, aggiorna alla 0.9.17; fino ad allora, spegnere il Wi-Fi in **Impostazioni → Sistema** evita il blocco.
+Pochi secondi dopo l'accensione del Wi-Fi una Brick Pro poteva bloccarsi e riavviarsi da sola. La causa è nel firmware TrimUI ([dettagli](https://github.com/diapolon/mosaik_cfw/issues/1)). **Risolto nella 0.9.17:** mentre il Wi-Fi parte i tasti si fermano un momento, poi tutto funziona come sempre. Dalla 0.9.20 un avviso in alto, **Wi-Fi in avvio: tasti in pausa**, mostra la pausa, e i tasti tornano appena finisce la prima ricerca delle reti (provato con 500 accensioni del Wi-Fi, nessun blocco). Con le versioni precedenti, aggiorna alla 0.9.17; fino ad allora, spegnere il Wi-Fi in **Impostazioni → Sistema** evita il blocco.
 
 ## Schermo nero dopo Riavvia o Spegni in carica
 
@@ -49,6 +53,10 @@ Il nome funziona solo mentre **Trasferisci file** è aperto sulla console. Scriv
 ## Le copertine non si scaricano
 
 Controlla che il Wi-Fi sia collegato e che data e ora siano giuste. Alcuni giochi poco noti possono non avere immagini. I giochi per console si riconoscono dalla ROM stessa: hack, traduzioni e ROM modificate spesso non sono nel database.
+
+## Dreamcast: salvataggi persi o il gioco non si chiude
+
+Esci sempre da un gioco Dreamcast dal menu di Deadcast (**Menu**, poi esci): solo così i salvataggi della memory card vengono scritti. Mentre Deadcast è aperto il menu di gioco di Mosaik non c'è; tenendo premuto l'accensione la console si spegne.
 
 ## Serve più dettaglio
 

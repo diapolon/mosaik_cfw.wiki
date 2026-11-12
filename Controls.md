@@ -18,7 +18,7 @@
 | Select | Filters and sorting (in the library) |
 | L / R | Switch tabs in the library |
 
-The first button on the home screen opens **Platforms**: one picture per emulator, plus Linux, favorites and collections. A opens the library, B in the library comes back to Platforms. Consoles in grey are planned for later and can't be opened yet.
+The first button on the home screen opens **Platforms**: one picture per emulator, plus Linux, favorites and collections. A opens the library, B in the library comes back to Platforms. Emulators come from the [Store](Store): its button is on the home screen too.
 
 ## In arcade and console games
 
@@ -36,6 +36,14 @@ Press **Menu** to open the game menu: resume, save and load state, aspect ratio,
 | Menu + Left / Right | Brightness |
 
 From the menu's **Controls** item you can choose which console button each game control uses, for that game only.
+
+## In Dreamcast games
+
+**Menu** opens Deadcast's own menu: save states, options and quit. Always quit from there, so the memory-card saves are written. A short press of power sleeps, holding it powers off.
+
+## Analog sticks
+
+The sticks of every player reach the emulators; PlayStation games get a DualShock. In a game that reads the sticks the left stick no longer works as the D-pad; in the others (arcade, NES, Mega Drive…) it still does.
 
 ## In Linux games
 

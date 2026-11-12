@@ -33,6 +33,19 @@ Arcade/Linux/MyGame/
 
 Hold **Menu** for 1 second for the menu with resume, volume, brightness and exit. Sleep with the power button works here too.
 
+## Apps
+
+Programs that aren't games (tools, players, viewers) go in `Arcade/Apps`, one folder per app, prepared like a Linux game:
+
+```
+Arcade/Apps/MyApp/
+    launch.sh      required: starts the app
+    app.json       optional: title, description, author, env, keys
+    icon.png       optional: icon
+```
+
+When there is at least one app, the home screen gets an **Apps** entry with the list. Apps start like Linux games (hold **Menu** to quit) and don't go into the library, recent games or play time. You can copy them with Transfer files; they go into the backup with the games, and Erase everything removes them.
+
 ## If something goes wrong
 
 With the diagnostic log on, what the game prints goes to `Arcade/Logs/linux-games.log`.

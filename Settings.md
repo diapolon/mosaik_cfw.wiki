@@ -57,14 +57,22 @@ Settings open with **Start** and are organized in eight sections. How they look 
 | Auto sleep | Puts the console to sleep after a period without input, in the launcher. The power button wakes it. |
 | Auto power off | Powers off after a period without input, in the launcher. |
 
-## Tools
+## ROMs and images
 
 | Option | Description |
 |---|---|
-| Verify ROMs | Checks that every arcade zip contains the right files. |
+| Verify ROMs | **Quick** checks that every arcade zip contains the right files; **Full** also reads all the data and finds damaged files, for console games too. |
 | Download images | Covers and information, over Wi-Fi: for arcade games from ArcadeDB, for console games found from the ROM itself (box, year, publisher, genre, players). See [Loading games](Loading-games#covers-and-information). |
 | Clean up images | Deletes images of games no longer on the card. |
-| Transfer files | Manage the card's files from a computer or phone over Wi-Fi. See [Wi-Fi and updates](Wi-Fi-and-updates#transferring-files-over-wi-fi). |
+
+## Card and data
+
+| Option | Description |
+|---|---|
+| Store | Install, update, archive and delete the emulators. See [Store](Store). |
+| Transfer files | Manage the card's files from a computer or phone over Wi-Fi, and make or restore a backup. See [Wi-Fi and updates](Wi-Fi-and-updates#transferring-files-over-wi-fi). |
+| Reset settings | Settings, lists, collections and Wi-Fi networks back to new; games, saves and play time stay. Asks twice, then restarts with the first-run screens. |
+| Erase everything | Also erases ROMs, BIOS files, saves, images, music, Linux games and apps, like a freshly written card; the system, emulators, themes and stick calibration stay. Asks three times: the last time hold A for 3 seconds. |
 
 ## Updates
 
@@ -76,9 +84,7 @@ Settings open with **Start** and are organized in eight sections. How they look 
 | Diagnostic log | Off by default. Turn it on to track down a problem: it writes to `Arcade/Logs`, fully from the next start. |
 | About | Space on the card and what uses it; at the bottom the version and the boot area generation, with a notice when some fixes need [writing the card again](Installation#writing-the-card-again-without-losing-anything). |
 
-## Power
-
-**Sleep**, **Restart** (asks first) and **Power off the console**.
+Sleep, restart and power off are on the home screen.
 
 ## Per-game settings
 

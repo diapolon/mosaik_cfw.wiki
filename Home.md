@@ -11,12 +11,13 @@ Mosaik is a gaming system on microSD for the **TrimUI Smart Pro** and **Brick Pr
 
 ## Emulators
 
-All are libretro cores, loaded by Mosaik's own frontend.
+Every emulator is a package you install from the [Store](Store) (from version 0.9.20). All but Deadcast are libretro cores, loaded by Mosaik's own frontend.
 
 | Emulator | Version | Systems | Folder | ROMs |
 |---|---|---|---|---|
 | FinalBurn Neo | v1.0.0.03, commit [d15071a](https://github.com/libretro/FBNeo/tree/d15071abf14191eebb4a5d7c7147398edcf237c8) | Arcade: Neo Geo, CPS1, CPS2 and many others | `Arcade/Roms/FBNEO` | Current FBNeo set |
 | MAME 2003-Plus | Based on MAME 0.78, commit [d41198a](https://github.com/libretro/mame2003-plus-libretro/tree/d41198a39d3325cbab613a21e8226f6c94b90059) | Arcade | `Arcade/Roms/MAME2003P` | 0.78-plus set |
+| MAME 2010 | Based on MAME 0.139, commit [dff8aad](https://github.com/libretro/mame2010-libretro/tree/dff8aadd1c3f38215af3955746d6e19abe0ddcea) | Arcade, for the games the other two don't run | `Arcade/Roms/MAME2010` | 0.139 set |
 | FCEUmm | commit [e0f3086](https://github.com/libretro/libretro-fceumm/tree/e0f3086a8104f8fbbe49a2615b10401504a9533f) | NES, Famicom | `Arcade/Roms/NES` | No-Intro or GoodTools, zipped or not |
 | Snes9x | commit [fae2fea](https://github.com/libretro/snes9x/tree/fae2fea08f74180759ef540ee94259213f503480) | Super Nintendo | `Arcade/Roms/SNES` | No-Intro or GoodTools, zipped or not |
 | Genesis Plus GX | commit [b9c2316](https://github.com/libretro/Genesis-Plus-GX/tree/b9c2316441978d4015ba30e9a95d9b0e6f8ee981) | Mega Drive, Genesis, Master System, Game Gear | `Arcade/Roms/MD`, `Arcade/Roms/SMS`, `Arcade/Roms/GG` | No-Intro or GoodTools, zipped or not |
@@ -25,20 +26,20 @@ All are libretro cores, loaded by Mosaik's own frontend.
 | mGBA | commit [7a12d6d](https://github.com/libretro/mgba/tree/7a12d6d4b9acb14c0ae62c9166b6a2f3d08007f6) | Game Boy Advance | `Arcade/Roms/GBA` | No-Intro or GoodTools, zipped or not |
 | Beetle NeoPop | commit [a50d5ac](https://github.com/libretro/beetle-ngp-libretro/tree/a50d5ac288a81f2104ddf43195a4efdd15c72227) | Neo Geo Pocket, Neo Geo Pocket Color | `Arcade/Roms/NGP` | No-Intro or GoodTools, zipped or not |
 | PCSX ReARMed | commit [7b0e8f8](https://github.com/libretro/pcsx_rearmed/tree/7b0e8f8fadfbce3d170d195b9d9eecaabfa08c8e) | PlayStation | `Arcade/Roms/PS` | `.chd` (recommended), `.cue` with `.bin`, `.pbp`; `.m3u` for several discs |
+| [Deadcast](https://github.com/tyrannotorus/emulator-dreamcast-deadcast) | 1.2.5, based on Flycast | Dreamcast (tested on the Brick Pro) | `Arcade/Roms/DC` | `.chd` (recommended), `.gdi`, `.cdi`; `.m3u` for several discs |
 | Linux games | - | Native 64-bit ARM games | `Arcade/Linux` | See [Linux games](Linux-games) |
 
 BIOS files go in `Arcade/Bios`, for example `neogeo.zip` for Neo Geo games. The GBA works without a BIOS; `gba_bios.bin` is used if present. **ROMs and BIOS files are not included.**
-
-On the Platforms screen, consoles planned for later are shown in grey as "Coming soon": Dreamcast.
 
 The stock TrimUI emulators and RetroArch are not included.
 
 ## Guides
 
 - [Installation](Installation): Write the image to the microSD and boot for the first time.
+- [Store](Store): Install, update, archive and delete the emulators.
 - [Loading games](Loading-games): Where to put ROMs, BIOS files, images and music, for arcade and consoles.
 - [Controls](Controls): Buttons in the launcher, in games and in menus.
 - [Settings](Settings): What each option does, category by category.
-- [Wi-Fi and updates](Wi-Fi-and-updates): Connect the console, transfer files and update the system.
-- [Linux games](Linux-games): Add native games with launch.sh and game.json.
+- [Wi-Fi and updates](Wi-Fi-and-updates): Connect the console, transfer files, back up and restore, update the system.
+- [Linux games and apps](Linux-games): Add native games and apps with launch.sh.
 - [Troubleshooting](Troubleshooting): Black screen, games that won't start, slowdowns.

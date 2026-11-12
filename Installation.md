@@ -11,7 +11,7 @@ Mosaik lives entirely on the microSD. The console's internal storage is left alo
 
    **Check the file name: with the image of the other model the console won't start.** Nothing gets damaged: just write the right one.
 
-   > **Ignore all the other files** in the release. `file-0`, `file-1`… and `update.txt`, `update.sig` are for the console's Wi-Fi updater, which downloads them by itself. The `.tar.gz` and `.tar.bz2` archives are source code, published for the open-source licenses.
+   > **Ignore all the other files** in the release. `file-0`, `file-1`…, `update.txt`, `update.sig`, `store.json` and `store.sig` are for the console's Wi-Fi updater and Store, which download them by themselves. The `store-….zip` files are the emulators, only for a console without Wi-Fi (step 4). The `.tar.gz` and `.tar.bz2` archives are source code, published for the open-source licenses.
 2. Open [balenaEtcher](https://etcher.balena.io/), choose the file and the microSD, then start writing. Etcher checks the copy by itself.
 
 > **Everything on the card is erased.** If your computer asks to format part of the card afterwards, say no.
@@ -28,11 +28,19 @@ Mosaik lives entirely on the microSD. The console's internal storage is left alo
 - Language is under Appearance; date, time and time zone are under System.
 - With Wi-Fi connected the time sets itself: see [Wi-Fi and updates](Wi-Fi-and-updates).
 
-## 4. Copy your games
+## 4. Install the emulators
+
+A new card has no emulators. Connect the Wi-Fi (**Settings → System → Wi-Fi**): the console offers to open the **Store**, where you choose the emulators you need. See [Store](Store).
+
+Without Wi-Fi, download from the release the `store-….zip` files of the emulators you want and copy them to the main folder of the card: at the next start the console offers to install them.
+
+## 5. Copy your games
 
 Turn the console off and connect the card to your computer: a drive called `MOSAIK` (`ARCADE` on cards installed before 0.9.6) appears. The [Loading games](Loading-games) guide explains where the files go.
 
 ## Writing the card again without losing anything
+
+The quickest way: before writing, download a backup from the **Transfer files** page ([Backup and restore](Wi-Fi-and-updates#backup-and-restore)), with the games too if they fit; after writing, copy the backup zip to the main folder of the new card and the console offers to restore it at the first start. Then reinstall the emulators from the [Store](Store). By hand:
 
 Some fixes live in the part of the card the console starts from and only arrive by writing a new image. In **Settings → Updates → About** the bottom line shows the **boot area** generation; when it is old, an orange notice appears.
 
@@ -40,6 +48,7 @@ Some fixes live in the part of the card the console starts from and only arrive 
 2. From the `Arcade` folder copy to the computer: `Roms`, `Bios`, `Saves`, `Media`, `Music`, from `Dats` the file `arcadedb.tsv` and the `history` folder, and from `System` the files `settings.json`, `wifi.conf`, `favorites.txt`, `recent.txt`, `hidden.txt`, `stats.tsv`, `core-options.txt` and the `collections` folder (whichever are there).
 3. Write the new image as in step 1, turn the console on until the menu appears and power it off.
 4. Copy the saved folders and files back into `Arcade` on the card, replacing what is there. Don't copy back the rest of `System`: that is the new system.
+5. Install the emulators again from the [Store](Store).
 
 ## Going back to the original system
 

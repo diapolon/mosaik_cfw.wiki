@@ -12,20 +12,29 @@ You can copy files to and from the card without taking it out of the console.
 
 ![The Transfer files window on the console](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/transfer.png)
 
-1. Connect the console to Wi-Fi and open **Settings → Tools → Transfer files**. The window shows a QR code, an address and a PIN.
+1. Connect the console to Wi-Fi and open **Settings → Card and data → Transfer files**. The window shows a QR code, an address and a PIN.
 2. **From a phone:** scan the QR code with the camera. The page opens and you are already in.
 3. **From a computer** on the same Wi-Fi network: open **http://mosaik.local** in the browser (write the `http://`) and type the PIN. If `mosaik.local` doesn't open, use the address with numbers shown just below it. Tick **Remember this browser** to skip the PIN next time.
 
 ![The transfer page in a browser](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/transfer-page.png)
 
 From the page you can:
-- **upload** ROMs, BIOS files, images, music and Linux games, as single files or whole folders, also by dragging them onto the page (folders only from a computer);
+- **upload** ROMs, BIOS files, images, music, Linux games and apps, as single files or whole folders, also by dragging them onto the page (folders only from a computer);
 - **download** any file, or a whole folder as a zip, for example all your saves or the logs;
 - **create folders, rename and delete**.
 
-You can write only in `Roms`, `Bios`, `Saves`, `Media`, `Music`, `Linux` and `Bezels`. The rest of the system can only be downloaded, and the Wi-Fi passwords are never shown. A file appears on the card only when it has arrived complete: if the power goes off during an upload, the half-copied file is removed the next time you open the window. When you close the window, new games and images show up in the library right away.
+You can write only in `Roms`, `Bios`, `Saves`, `Media`, `Music`, `Linux`, `Apps` and `Bezels`. The rest of the system can only be downloaded, and the Wi-Fi passwords are never shown. A file appears on the card only when it has arrived complete: if the power goes off during an upload, the half-copied file is removed the next time you open the window. When you close the window, new games and images show up in the library right away.
 
 The transfer stays on only while the window is open, and the PIN changes every time. **Forget browsers**, in the window, removes all remembered browsers.
+
+## Backup and restore
+
+On the transfer page, the **Backup** box in the main folder:
+
+- **Download backup** saves one zip (`mosaik-backup-….zip`) with your saves, settings, favorites, collections, play time and BIOS files. Tick the boxes to add the Wi-Fi networks (with their passwords: keep the zip private), the images and **Also the games** (ROMs, Linux games and apps, with their size shown; only up to about 3.5 GB).
+- **Restore backup** uploads a backup zip. The console lists its parts (saves, settings and lists, BIOS files, Wi-Fi networks, images, games) with the number of files, all ticked: untick what you don't want, for example to bring back only the saves. It then writes the files and restarts with the backup's settings.
+
+A backup moves from a Smart Pro to a Brick Pro and back; the stick calibration stays with each console. You can also copy a backup zip to the main folder of the card, for example after writing a new one: at the next start (on a new card, right after choosing the language) the console asks whether to import it, once per file. Emulators are not in the backup: install them again from the [Store](Store). A backup without games reminds you to copy the ROMs again.
 
 ## Updating the system
 
@@ -39,7 +48,7 @@ The transfer stays on only while the window is open, and the PIN changes every t
 
 **Writing the card again:** a few changes, in the part of the card the console starts from, can't arrive over Wi-Fi. When one is worth having, the update window says so and the release notes explain what it is: [how to write the card again without losing anything](Installation#writing-the-card-again-without-losing-anything).
 
-> ROMs, saves and settings are left untouched. Every update is signed and checked before it is installed. The replaced files are kept until the new system reaches the menu: if the power goes off while installing, or the new system fails to start three times, the console goes back to the previous version with all its files. This does not cover every failure: in the worst case, write the image to the card again.
+> ROMs, saves, settings and the emulators you installed are left untouched (emulators update from the [Store](Store)). Every update is signed and checked before it is installed. The replaced files are kept until the new system reaches the menu: if the power goes off while installing, or the new system fails to start three times, the console goes back to the previous version with all its files. This does not cover every failure: in the worst case, write the image to the card again.
 
 ## Update channel
 

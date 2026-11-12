@@ -10,17 +10,20 @@ Puoi copiare i file anche senza togliere la scheda: vedi [Trasferire file via Wi
 |---|---|
 | `Roms/FBNEO` | ROM per FinalBurn Neo, anche in sottocartelle (`neogeo/`, `cps2/`…) |
 | `Roms/MAME2003P` | ROM per MAME 2003-Plus |
+| `Roms/MAME2010` | ROM per MAME 2010, con `neogeo.zip` nella stessa cartella per i giochi Neo Geo |
 | `Roms/NES`, `Roms/SNES`, `Roms/MD` | Giochi NES, Super Nintendo e Mega Drive |
 | `Roms/SMS`, `Roms/GG`, `Roms/PCE` | Giochi Master System, Game Gear e PC Engine (HuCard) |
 | `Roms/GB`, `Roms/GBC`, `Roms/GBA`, `Roms/NGP` | Giochi Game Boy, Game Boy Color, Game Boy Advance e Neo Geo Pocket |
 | `Roms/PS` | Giochi PlayStation |
-| `Bios` | `neogeo.zip` e gli altri BIOS (`gba_bios.bin` per il GBA è facoltativo) |
+| `Roms/DC` | Giochi Dreamcast |
+| `Bios` | `neogeo.zip` e gli altri BIOS (`gba_bios.bin` per il GBA è facoltativo; `dc/dc_boot.bin` per il Dreamcast) |
 | `Linux` | [Giochi Linux](Giochi-Linux), uno per cartella |
+| `Apps` | [App](Giochi-Linux#app): programmi che non sono giochi, uno per cartella |
 | `Media` | Immagini dei giochi |
 | `Music` | Musica di sottofondo (MP3, OGG, FLAC, WAV) |
 | `Saves` | Salvataggi, una cartella per emulatore |
 
-Se hai aggiornato da una versione precedente, le cartelle delle console si creano al primo avvio dopo l'aggiornamento.
+Ogni cartella dei giochi funziona quando il suo emulatore è installato dallo [Store](Lo-Store); se la cartella manca la crea la console.
 
 La cartella `Arcade` è uguale per i due modelli: ROM e salvataggi si possono spostare da una scheda all'altra.
 
@@ -32,10 +35,13 @@ La cartella `Arcade` è uguale per i due modelli: ROM e salvataggi si possono sp
 |---|---|
 | FinalBurn Neo | Raccolta FBNeo attuale |
 | MAME 2003-Plus | Raccolta 0.78-plus |
+| MAME 2010 | Raccolta 0.139 |
 
 **Console:** copie No-Intro o GoodTools, come file semplici (`.nes`, `.sfc`, `.md`, `.sms`, `.gg`, `.pce`, `.gb`, `.gbc`, `.gba`, `.ngp`, `.ngc`…) o zippate, un gioco per zip: se uno zip contiene più ROM parte solo la prima, e lo scaricamento delle immagini non ne cerca i dati per non attribuirgli quelli di un altro gioco. Le note GoodTools come `[!]` non compaiono nel titolo.
 
-**PlayStation:** dischi in `.chd` (consigliato: un file per disco, più piccolo), `.cue` con i suoi `.bin`, oppure `.pbp`. Per un gioco su più dischi, scrivi nella stessa cartella un file `.m3u` con il nome di ogni disco su una riga: in elenco compare solo il `.m3u`, e **Disco** nel menu di gioco cambia disco. Un BIOS PlayStation (`scph5501.bin`, `scph1001.bin`…) in `Bios` è facoltativo: senza, l'emulatore usa il suo, che fa partire la maggior parte dei giochi. Le levette analogiche non arrivano ancora ai giochi.
+**PlayStation:** dischi in `.chd` (consigliato: un file per disco, più piccolo), `.cue` con i suoi `.bin`, oppure `.pbp`. Per un gioco su più dischi, scrivi nella stessa cartella un file `.m3u` con il nome di ogni disco su una riga: in elenco compare solo il `.m3u`, e **Disco** nel menu di gioco cambia disco. Un BIOS PlayStation (`scph5501.bin`, `scph1001.bin`…) in `Bios` è facoltativo: senza, l'emulatore usa il suo, che fa partire la maggior parte dei giochi. I giochi ricevono un DualShock, così quelli che usano le levette analogiche le leggono.
+
+**Dreamcast:** dischi in `.chd` (consigliato), `.gdi` con i file delle tracce, `.cdi`, oppure un `.m3u` per più dischi; il BIOS `dc_boot.bin` va in `Bios/dc`. Il Dreamcast gira con Deadcast, che ha un menu suo: si apre con **Menu**, ed è da lì che si esce sempre dal gioco, così i salvataggi della memory card vengono scritti. Impostazioni, memory card e stati salvati stanno in `Saves/dc`. Una pressione breve dell'accensione sospende, tenerlo premuto spegne. Provato sulla Brick Pro; sulla Smart Pro l'immagine potrebbe non essere ancora giusta.
 
 ## Salvataggi a batteria
 
@@ -43,11 +49,11 @@ I giochi per console che salvano sulla cartuccia (Zelda, Pokémon, Phantasy Star
 
 ## Controllare le ROM
 
-Un gioco non parte? In **Impostazioni → Strumenti → Verifica ROM** la console controlla che ogni zip arcade contenga i file giusti per il suo emulatore. La scheda del gioco (tasto **X**) mostra poi il risultato, compreso un eventuale BIOS mancante.
+Un gioco non parte? In **Impostazioni → ROM e immagini → Verifica ROM** la console controlla che ogni zip arcade contenga i file giusti per il suo emulatore. **Rapida** controlla l'elenco dei file di ogni zip; **Completa** legge anche tutti i dati e trova i file rovinati, anche per i giochi delle console: un gioco rovinato mostra **Rovinata** con il file da copiare di nuovo. La scheda del gioco (tasto **X**) mostra poi il risultato, compreso un eventuale BIOS mancante.
 
 ## Copertine e informazioni
 
-Con il Wi-Fi collegato, **Impostazioni → Strumenti → Scarica immagini** prende immagini e informazioni dei tuoi giochi:
+Con il Wi-Fi collegato, **Impostazioni → ROM e immagini → Scarica immagini** prende immagini e informazioni dei tuoi giochi:
 
 - **Arcade:** schermate, titoli, marquee, genere e storia dei giochi da ArcadeDB e dalle miniature libretro.
 - **Console:** il gioco si riconosce dalla ROM stessa, anche se il file ha un altro nome: titolo, anno, editore, genere e numero di giocatori dal database libretro, più scatola, schermata e titolo dalle miniature libretro. La scatola fa da copertina; per vedere la schermata, spegni **Impostazioni → Aspetto → Scatola come copertina**.

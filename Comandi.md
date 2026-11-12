@@ -18,7 +18,7 @@
 | Select | Filtri e ordinamento (in libreria) |
 | L / R | Cambiano scheda in libreria |
 
-Il primo pulsante della schermata iniziale apre **Piattaforme**: un disegno per ogni emulatore, più Linux, preferiti e collezioni. A apre la libreria, B dalla libreria torna a Piattaforme. Le console in grigio sono previste più avanti e non si possono ancora aprire.
+Il primo pulsante della schermata iniziale apre **Piattaforme**: un disegno per ogni emulatore, più Linux, preferiti e collezioni. A apre la libreria, B dalla libreria torna a Piattaforme. Gli emulatori arrivano dallo [Store](Lo-Store): il suo pulsante è anche nella schermata iniziale.
 
 ## Nei giochi arcade e per console
 
@@ -36,6 +36,14 @@ Premi **Menu** per aprire il menu del gioco: riprendi, salva e carica stato, pro
 | Menu + Sinistra / Destra | Luminosità |
 
 Dalla voce **Comandi** del menu puoi scegliere quale tasto della console usa ogni comando del gioco, solo per quel gioco.
+
+## Nei giochi Dreamcast
+
+**Menu** apre il menu di Deadcast: stati salvati, opzioni e uscita. Esci sempre da lì, così i salvataggi della memory card vengono scritti. Una pressione breve dell'accensione sospende, tenerlo premuto spegne.
+
+## Levette analogiche
+
+Le levette di ogni giocatore arrivano agli emulatori; i giochi PlayStation ricevono un DualShock. In un gioco che legge le levette la sinistra non fa più da croce; negli altri (arcade, NES, Mega Drive…) sì.
 
 ## Nei giochi Linux
 

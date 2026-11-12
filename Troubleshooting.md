@@ -8,9 +8,13 @@ Check that you wrote the image for your model: `smartpro` or `brickpro` in the f
 2. Remove the card and look in the `Arcade/Logs` folder: if startup stopped with an error, `passi.txt` and a `dmesg` file describe what happened.
 3. If the card is damaged, write the image again. Copy your saves to your computer first.
 
+## A console has no games, or the emulator is missing
+
+Since 0.9.20 emulators are installed from the [Store](Store). A new card has none: open the Store from the home screen. An archived emulator comes back with **Download again**, with its games and saves.
+
 ## A game won't start
 
-- Since 0.9.7 the console tells you itself: when a game can't start, **Game diagnosis** says what's missing and where to copy it. You can also open it from the game details: press X, then choose **Game diagnosis**.
+- The console tells you itself: when a game can't start, **Game diagnosis** says what's missing and where to copy it. You can also open it from the game details: press X, then choose **Game diagnosis**.
 - Run **Verify ROMs** and open the game's details page: it shows what's missing, including a BIOS.
 - Neo Geo games need `neogeo.zip` in `Arcade/Bios`.
 - Console games: check that the file is in the right folder (`Roms/SNES` for Super Nintendo, `Roms/GBA` for GBA…) and, if zipped, that the zip contains one game.
@@ -23,7 +27,7 @@ Check that you wrote the image for your model: `smartpro` or `brickpro` in the f
 
 ## Brick Pro: freezes and restarts while Wi-Fi starts
 
-A few seconds after Wi-Fi turns on, a Brick Pro could freeze and restart by itself. The cause is in the TrimUI firmware ([details](https://github.com/diapolon/mosaik_cfw/issues/1)). **Fixed in 0.9.17:** while Wi-Fi starts the buttons don't respond for 2–3 seconds, then everything works as usual. With older versions, update to 0.9.17; until then, turning Wi-Fi off in **Settings → System** avoids the freeze.
+A few seconds after Wi-Fi turns on, a Brick Pro could freeze and restart by itself. The cause is in the TrimUI firmware ([details](https://github.com/diapolon/mosaik_cfw/issues/1)). **Fixed in 0.9.17:** while Wi-Fi starts the buttons pause for a moment, then everything works as usual. Since 0.9.20 a notice at the top of the screen, **Wi-Fi starting: buttons paused**, shows the pause, and the buttons come back as soon as the first network scan ends (tested with 500 Wi-Fi starts, no freeze). With older versions, update to 0.9.17; until then, turning Wi-Fi off in **Settings → System** avoids the freeze.
 
 ## Black screen after Restart or Power off while charging
 
@@ -49,6 +53,10 @@ The name works only while **Transfer files** is open on the console. Write it wi
 ## Covers won't download
 
 Check that Wi-Fi is connected and that the date and time are right. Some lesser-known games may have no images. Console games are recognised from the ROM itself: hacks, translations and modified ROMs are often not in the database.
+
+## Dreamcast: saves lost or the game won't close
+
+Always leave a Dreamcast game from Deadcast's own menu (**Menu**, then quit): the memory-card saves are written only then. Mosaik's game menu is not available while Deadcast runs; holding power powers off.
 
 ## Need more detail
 

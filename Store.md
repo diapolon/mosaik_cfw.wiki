@@ -1,0 +1,58 @@
+From version 0.9.20 the emulators are not part of the system: you install only the ones you use, from the **Store**. The system stays small, and each emulator is updated on its own.
+
+## Opening the Store
+
+- On the home screen, choose the **Store** button (the bag), or open **Settings → Card and data → Store**.
+- On a new card, with no emulators yet, the console offers to open it after you connect the Wi-Fi.
+
+The Store opens on four folders: **Arcade**, **Consoles**, **Apps** and **Linux games**. Apps and Linux games are marked *Soon*: packages will arrive with the next updates. A number on a folder tells how many of its emulators have an update.
+
+Inside a folder every emulator has the picture of its console:
+
+| Looks like | Means |
+|---|---|
+| In colour | Installed and up to date |
+| In colour, with **Update** | A newer version is available |
+| In grey | Not installed |
+| In grey, with **Archived** | Archived: the emulator is gone, its games and saves are still on the card |
+
+## Installing, updating, archiving, deleting
+
+Press **A** on an emulator for its details: the consoles it plays, version, download size and space on the card. The buttons depend on its state:
+
+- **Install** / **Update**: downloads the package and installs it. Press **B** to stop a download.
+- **Archive**: removes only the emulator. Games, saves and images stay, like archiving a game on the Switch: **Download again** brings it back with everything as before.
+- **Delete**: removes the emulator **and** the games, saves and images of its consoles. BIOS files are never deleted.
+
+Before archiving or deleting, the console shows what is removed and what is kept, with the number of games and their size, saves and images. **Delete** then asks for a last confirmation: hold **A** on Delete for 3 seconds. Deleted games and saves can't be recovered: [make a backup](Wi-Fi-and-updates#backup-and-restore) first if in doubt.
+
+## The emulators
+
+| Folder | Emulator | Consoles |
+|---|---|---|
+| Arcade | FinalBurn Neo | Neo Geo, CPS1, CPS2 and many others |
+| Arcade | MAME 2003-Plus | Arcade (0.78-plus set) |
+| Arcade | MAME 2010 | Arcade (0.139 set), for the games the other two don't run; heavier |
+| Consoles | FCEUmm | NES |
+| Consoles | Snes9x | Super Nintendo |
+| Consoles | Genesis Plus GX | Mega Drive, Master System, Game Gear |
+| Consoles | Beetle PCE Fast | PC Engine |
+| Consoles | Gambatte | Game Boy, Game Boy Color |
+| Consoles | mGBA | Game Boy Advance |
+| Consoles | Beetle NeoPop | Neo Geo Pocket |
+| Consoles | PCSX ReARMed | PlayStation |
+| Consoles | Deadcast | Dreamcast (tested on the Brick Pro) |
+
+Where to put the games of each one: [Loading games](Loading-games).
+
+## Without Wi-Fi
+
+Every emulator is also a file in the [latest release](https://github.com/diapolon/mosaik_cfw/releases/latest): `store-<emulator>-<version>.zip` (for example `store-snes9x-….zip`). Copy the ones you want to the main folder of the card, or to `Arcade`. At the next start the console offers to install each one, once per file.
+
+## Safety
+
+The list of emulators is signed with the same key as system updates, and every package is checked against its fingerprint before anything is written. Files are written next to the old ones and replace them only when all of them have arrived; an emulator that doesn't load on the console is removed again, with a message.
+
+## Updating from an older version
+
+Cards updated from 0.9.19 or earlier keep all their emulators. The Store shows them with **Update**: updating them is optional, and brings each one to the version of the Store.

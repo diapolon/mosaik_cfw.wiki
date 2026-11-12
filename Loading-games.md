@@ -10,17 +10,20 @@ You can also copy files without taking the card out: see [Transferring files ove
 |---|---|
 | `Roms/FBNEO` | ROMs for FinalBurn Neo, subfolders allowed (`neogeo/`, `cps2/`…) |
 | `Roms/MAME2003P` | ROMs for MAME 2003-Plus |
+| `Roms/MAME2010` | ROMs for MAME 2010, with `neogeo.zip` in the same folder for Neo Geo games |
 | `Roms/NES`, `Roms/SNES`, `Roms/MD` | NES, Super Nintendo and Mega Drive games |
 | `Roms/SMS`, `Roms/GG`, `Roms/PCE` | Master System, Game Gear and PC Engine (HuCard) games |
 | `Roms/GB`, `Roms/GBC`, `Roms/GBA`, `Roms/NGP` | Game Boy, Game Boy Color, Game Boy Advance and Neo Geo Pocket games |
 | `Roms/PS` | PlayStation games |
-| `Bios` | `neogeo.zip` and other BIOS files (`gba_bios.bin` for the GBA is optional) |
+| `Roms/DC` | Dreamcast games |
+| `Bios` | `neogeo.zip` and other BIOS files (`gba_bios.bin` for the GBA is optional; `dc/dc_boot.bin` for the Dreamcast) |
 | `Linux` | [Linux games](Linux-games), one per folder |
+| `Apps` | [Apps](Linux-games#apps): programs that aren't games, one per folder |
 | `Media` | Game images |
 | `Music` | Background music (MP3, OGG, FLAC, WAV) |
 | `Saves` | Saves, one folder per emulator |
 
-If you updated from an older version, the console folders are created at the first start after the update.
+Each game folder works once its emulator is installed from the [Store](Store); the console creates the folder if it is missing.
 
 The `Arcade` folder is the same on both models: ROMs and saves can move from one card to the other.
 
@@ -32,10 +35,13 @@ The `Arcade` folder is the same on both models: ROMs and saves can move from one
 |---|---|
 | FinalBurn Neo | Current FBNeo set |
 | MAME 2003-Plus | 0.78-plus set |
+| MAME 2010 | 0.139 set |
 
 **Consoles:** No-Intro or GoodTools dumps, as plain files (`.nes`, `.sfc`, `.md`, `.sms`, `.gg`, `.pce`, `.gb`, `.gbc`, `.gba`, `.ngp`, `.ngc`…) or zipped, one game per zip: if a zip holds several ROMs only the first one starts, and the image download skips its game data so it never gets another game's. GoodTools tags like `[!]` are hidden from the title.
 
-**PlayStation:** discs as `.chd` (recommended: one file per disc, smaller), `.cue` with its `.bin` files, or `.pbp`. For a game on several discs, write a `.m3u` file in the same folder with the name of each disc on its own line: only the `.m3u` shows in the list, and **Disc** in the game menu changes disc. A PlayStation BIOS (`scph5501.bin`, `scph1001.bin`…) in `Bios` is optional: without it the emulator uses its own, which runs most games. Analog sticks are not passed to games yet.
+**PlayStation:** discs as `.chd` (recommended: one file per disc, smaller), `.cue` with its `.bin` files, or `.pbp`. For a game on several discs, write a `.m3u` file in the same folder with the name of each disc on its own line: only the `.m3u` shows in the list, and **Disc** in the game menu changes disc. A PlayStation BIOS (`scph5501.bin`, `scph1001.bin`…) in `Bios` is optional: without it the emulator uses its own, which runs most games. Games get a DualShock, so the ones that use the analog sticks can read them.
+
+**Dreamcast:** discs as `.chd` (recommended), `.gdi` with its track files, `.cdi`, or a `.m3u` for several discs; the BIOS `dc_boot.bin` goes in `Bios/dc`. The Dreamcast runs with Deadcast, which has its own menu: open it with **Menu** and always quit the game from there, so the memory-card saves are written. Settings, memory cards and save states are in `Saves/dc`. A short press of power sleeps, holding it powers off. Tested on the Brick Pro; on the Smart Pro the picture may not be right yet.
 
 ## Battery saves
 
@@ -43,11 +49,11 @@ Console games that save on the cartridge (Zelda, Pokémon, Phantasy Star…) kee
 
 ## Checking your ROMs
 
-Game won't start? **Settings → Tools → Verify ROMs** checks that every arcade zip contains the right files for its emulator. The game's details page (**X**) then shows the result, including any missing BIOS.
+Game won't start? **Settings → ROMs and images → Verify ROMs** checks that every arcade zip contains the right files for its emulator. **Quick** checks the list of files in each zip; **Full** also reads all the data and finds damaged files, for console games too: a damaged game shows **Damaged** with the file to copy again. The game's details page (**X**) then shows the result, including any missing BIOS.
 
 ## Covers and information
 
-With Wi-Fi connected, **Settings → Tools → Download images** fetches the pictures and information of your games:
+With Wi-Fi connected, **Settings → ROMs and images → Download images** fetches the pictures and information of your games:
 
 - **Arcade:** screenshots, titles, marquees, genre and game history from ArcadeDB and the libretro thumbnails.
 - **Consoles:** the game is recognised from the ROM itself, even if the file name is different: title, year, publisher, genre and number of players from the libretro database, plus box, screenshot and title screen from the libretro thumbnails. The box is used as the cover; to see the screenshot instead, turn off **Settings → Appearance → Box art as cover**.

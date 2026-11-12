@@ -33,6 +33,19 @@ Arcade/Linux/MioGioco/
 
 Tieni premuto **Menu** per 1 secondo per il menu con riprendi, volume, luminosità ed esci. La sospensione con il tasto di accensione funziona anche qui.
 
+## App
+
+I programmi che non sono giochi (strumenti, lettori, visualizzatori) vanno in `Arcade/Apps`, uno per cartella, preparati come un gioco Linux:
+
+```
+Arcade/Apps/MiaApp/
+    launch.sh      obbligatorio: avvia l'app
+    app.json       facoltativo: title, description, author, env, keys
+    icon.png       facoltativo: icona
+```
+
+Quando c'è almeno un'app, la schermata iniziale mostra la voce **App** con l'elenco. Le app partono come i giochi Linux (tieni premuto **Menu** per uscire) e non finiscono nella libreria, tra i giochi recenti o nel tempo di gioco. Si copiano con Trasferisci file, vanno nel backup insieme ai giochi, e Cancella tutto le toglie.
+
 ## Se qualcosa non va
 
 Con il registro diagnostico acceso, quello che il gioco scrive finisce in `Arcade/Logs/linux-games.log`.

@@ -11,7 +11,7 @@ Mosaik vive tutto sulla microSD. La memoria interna della console non viene tocc
 
    **Controlla il nome del file: con l'immagine dell'altro modello la console non parte.** Non si rovina nulla: basta scrivere quella giusta.
 
-   > **Ignora tutti gli altri file** della release. `file-0`, `file-1`… e `update.txt`, `update.sig` servono all'aggiornamento Wi-Fi della console, che li scarica da sola. Gli archivi `.tar.gz` e `.tar.bz2` sono codice sorgente, pubblicato per le licenze open source.
+   > **Ignora tutti gli altri file** della release. `file-0`, `file-1`…, `update.txt`, `update.sig`, `store.json` e `store.sig` servono all'aggiornamento Wi-Fi e allo Store della console, che li scaricano da soli. I file `store-….zip` sono gli emulatori, solo per una console senza Wi-Fi (punto 4). Gli archivi `.tar.gz` e `.tar.bz2` sono codice sorgente, pubblicato per le licenze open source.
 2. Apri [balenaEtcher](https://etcher.balena.io/), scegli il file e la microSD, poi avvia la scrittura. Etcher controlla da solo che la copia sia corretta.
 
 > **Tutto ciò che c'è sulla scheda viene cancellato.** Se il computer alla fine chiede di formattare una parte della scheda, rispondi di no.
@@ -28,11 +28,19 @@ Mosaik vive tutto sulla microSD. La memoria interna della console non viene tocc
 - La lingua si trova in Aspetto, data, ora e fuso orario in Sistema.
 - Se colleghi il Wi-Fi l'ora si regola da sola: vedi [Wi-Fi e aggiornamenti](Wi-Fi-e-aggiornamenti).
 
-## 4. Copia i giochi
+## 4. Installa gli emulatori
+
+Una scheda nuova non ha emulatori. Collega il Wi-Fi (**Impostazioni → Sistema → Wi-Fi**): la console propone di aprire lo **Store**, dove scegli gli emulatori che ti servono. Vedi [Lo Store](Lo-Store).
+
+Senza Wi-Fi, scarica dalla release i file `store-….zip` degli emulatori che vuoi e copiali nella cartella principale della scheda: al prossimo avvio la console propone di installarli.
+
+## 5. Copia i giochi
 
 Spegni la console e collega la scheda al computer: compare un'unità chiamata `MOSAIK` (`ARCADE` sulle schede installate prima della 0.9.6). La guida [Caricare i giochi](Caricare-i-giochi) spiega dove mettere i file.
 
 ## Riscrivere la scheda senza perdere niente
+
+La via più veloce: prima di scrivere, scarica un backup dalla pagina **Trasferisci file** ([Backup e ripristino](Wi-Fi-e-aggiornamenti#backup-e-ripristino)), con anche i giochi se ci stanno; dopo aver scritto, copia lo zip del backup nella cartella principale della scheda nuova e al primo avvio la console propone di ripristinarlo. Poi reinstalla gli emulatori dallo [Store](Lo-Store). A mano:
 
 Alcune correzioni stanno nella parte della scheda da cui la console si avvia e arrivano solo scrivendo un'immagine nuova. In **Impostazioni → Aggiornamenti → Informazioni** la riga in fondo dice la generazione dell'**area di avvio**; se è vecchia compare un avviso arancione.
 
@@ -40,6 +48,7 @@ Alcune correzioni stanno nella parte della scheda da cui la console si avvia e a
 2. Dalla cartella `Arcade` copia sul computer: `Roms`, `Bios`, `Saves`, `Media`, `Music`, da `Dats` il file `arcadedb.tsv` e la cartella `history`, e da `System` i file `settings.json`, `wifi.conf`, `favorites.txt`, `recent.txt`, `hidden.txt`, `stats.tsv`, `core-options.txt` e la cartella `collections` (copia quelli che ci sono).
 3. Scrivi l'immagine nuova come al punto 1, accendi la console fino al menu e spegnila.
 4. Ricopia sulla scheda, in `Arcade`, le cartelle e i file salvati, sostituendo quelli presenti. Non ricopiare il resto di `System`: è il sistema nuovo.
+5. Reinstalla gli emulatori dallo [Store](Lo-Store).
 
 ## Tornare al sistema originale
 

@@ -57,14 +57,22 @@ Le impostazioni si aprono con **Start** e sono divise in otto sezioni. L'aspetto
 | Sospensione automatica | Mette in sospensione dopo un periodo senza usare i tasti, nel launcher. Il tasto di accensione la risveglia. |
 | Spegnimento automatico | Spegne dopo un periodo senza usare i tasti, nel launcher. |
 
-## Strumenti
+## ROM e immagini
 
 | Voce | Descrizione |
 |---|---|
-| Verifica ROM | Controlla che ogni zip arcade contenga i file giusti. |
+| Verifica ROM | **Rapida** controlla che ogni zip arcade contenga i file giusti; **Completa** legge anche tutti i dati e trova i file rovinati, anche per i giochi delle console. |
 | Scarica immagini | Copertine e informazioni, con il Wi-Fi: per gli arcade da ArcadeDB, per le console riconoscendo la ROM stessa (scatola, anno, editore, genere, giocatori). Vedi [Caricare i giochi](Caricare-i-giochi#copertine-e-informazioni). |
 | Pulisci immagini | Elimina le immagini di giochi non più sulla scheda. |
-| Trasferisci file | Gestisci i file della scheda da un computer o da un telefono via Wi-Fi. Vedi [Wi-Fi e aggiornamenti](Wi-Fi-e-aggiornamenti#trasferire-file-via-wi-fi). |
+
+## Scheda e dati
+
+| Voce | Descrizione |
+|---|---|
+| Store | Installa, aggiorna, archivia ed elimina gli emulatori. Vedi [Lo Store](Lo-Store). |
+| Trasferisci file | Gestisci i file della scheda da un computer o da un telefono via Wi-Fi, e fai o ripristina un backup. Vedi [Wi-Fi e aggiornamenti](Wi-Fi-e-aggiornamenti#trasferire-file-via-wi-fi). |
+| Reimposta impostazioni | Impostazioni, liste, collezioni e reti Wi-Fi tornano come nuove; giochi, salvataggi e tempo di gioco restano. Chiede due volte, poi riavvia con le schermate del primo avvio. |
+| Cancella tutto | Cancella anche ROM, BIOS, salvataggi, immagini, musica, giochi Linux e app, come una scheda appena scritta; sistema, emulatori, temi e calibrazione delle levette restano. Chiede tre volte: l'ultima tieni premuto A per 3 secondi. |
 
 ## Aggiornamenti
 
@@ -76,9 +84,7 @@ Le impostazioni si aprono con **Start** e sono divise in otto sezioni. L'aspetto
 | Registro diagnostico | Spento di base. Accendilo se c'è un problema da capire: scrive in `Arcade/Logs`, del tutto dal prossimo avvio. |
 | Informazioni | Spazio sulla scheda e cosa lo occupa; in fondo la versione e la generazione dell'area di avvio, con un avviso se alcune correzioni richiedono di [riscrivere la scheda](Installazione#riscrivere-la-scheda-senza-perdere-niente). |
 
-## Spegnimento
-
-**Sospendi**, **Riavvia** (chiede conferma) e **Spegni la console**.
+Sospensione, riavvio e spegnimento sono nella schermata iniziale.
 
 ## Impostazioni del singolo gioco
 

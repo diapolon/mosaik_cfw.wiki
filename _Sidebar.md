@@ -1,19 +1,21 @@
 **[English](Home)**
 
 - [Installation](Installation)
+- [Store](Store)
 - [Loading games](Loading-games)
 - [Controls](Controls)
 - [Settings](Settings)
 - [Wi-Fi and updates](Wi-Fi-and-updates)
-- [Linux games](Linux-games)
+- [Linux games and apps](Linux-games)
 - [Troubleshooting](Troubleshooting)
 
 **[Italiano](Italiano)**
 
 - [Installazione](Installazione)
+- [Lo Store](Lo-Store)
 - [Caricare i giochi](Caricare-i-giochi)
 - [Comandi](Comandi)
 - [Impostazioni](Impostazioni)
 - [Wi-Fi e aggiornamenti](Wi-Fi-e-aggiornamenti)
-- [Giochi Linux](Giochi-Linux)
+- [Giochi Linux e app](Giochi-Linux)
 - [Problemi frequenti](Problemi-frequenti)
