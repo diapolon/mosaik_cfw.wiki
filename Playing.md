@@ -75,13 +75,21 @@ If a game slows down or the sound crackles, try **Performance**. On the Brick Pr
 
 ## Bezels
 
-A bezel is a picture around the game, in the empty sides of the screen. Turn it on for all games in **Settings → Games → Game bezels**, or for one game from the menu. Mosaik looks for a PNG in this order:
+A bezel is a picture around the game, in the empty sides of the screen. Turn it on for all games in **Settings → Games → Game bezels**, or for one game from the menu.
+
+From 0.9.37 the [Store](Store) has a **Bezels** folder with ready-made sets, drawn for Mosaik on both screens: **Handhelds** (the game inside a handheld for Game Boy, GBA, Game Gear, Neo Geo Pocket, Lynx, WonderSwan, Pokémon mini), **Television** (an old TV set for the home consoles) and **Arcade** (the sides of a cabinet, also for vertical games). Install them, then turn the bezels on.
+
+![The bezel sets](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/bezels.png)
+
+You can also use your own pictures. Mosaik looks for a PNG in this order:
 
 1. `Arcade/Bezels/<emulator>/<game>.png`, for example `Arcade/Bezels/fbneo/sf2.png`;
 2. `Arcade/Bezels/<game>.png`;
-3. `Arcade/Bezels/_default.png` for horizontal games, `_default_vertical.png` for vertical ones.
+3. `Arcade/Bezels/<console>/_default.png` (from 0.9.37), the bezel of every game of that console, for example `Arcade/Bezels/snes/_default.png`;
+4. `Arcade/Bezels/<console>/_mosaik.png`, the one installed from the Store;
+5. `Arcade/Bezels/_default.png` for horizontal games, `_default_vertical.png` for vertical ones.
 
-`<game>` is the ROM name without the extension. The PNG should be the size of the screen (1280×720 on the Smart Pro, 1024×768 on the Brick Pro) with a transparent window where the game goes: Mosaik finds the window by itself. To place it exactly, add a `.json` with the same name containing `{"viewport": [x, y, width, height]}`. You can copy bezels with the card in a computer or over Wi-Fi with **Transfer files** (the `Bezels` folder is writable).
+`<game>` is the ROM name without the extension; `<console>` is the folder name used in `Saves` (`gb`, `snes`, `md`, `fbneo`…). Your own pictures always come before the Store ones, and the Store never writes over them. The PNG should be the size of the screen (1280×720 on the Smart Pro, 1024×768 on the Brick Pro) with a transparent window where the game goes: Mosaik finds the window by itself. From 0.9.37 a name ending in `-1024x768`, for example `_default-1024x768.png`, is used only on that screen, so one card can hold a bezel for each model. To place it exactly, add a `.json` with the same name containing `{"viewport": [x, y, width, height]}`. You can copy bezels with the card in a computer or over Wi-Fi with **Transfer files** (the `Bezels` folder is writable).
 
 ## Controls
 

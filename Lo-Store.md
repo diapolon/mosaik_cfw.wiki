@@ -5,7 +5,7 @@ Dalla versione 0.9.20 gli emulatori non fanno parte del sistema: installi solo q
 - Nella home scegli il pulsante **Store** (la borsa), oppure apri **Impostazioni → Scheda e dati → Store**.
 - Su una scheda nuova, ancora senza emulatori, la console propone di aprirlo dopo che hai collegato il Wi-Fi.
 
-Lo Store si apre sulle sue cartelle: **Arcade**, **Console**, **Computer** (dalla 0.9.37; prima ScummVM sta in Console), **App**, **Temi** e **Giochi Linux**. Una cartella segnata *Presto* non ha ancora pacchetti: arriveranno con i prossimi aggiornamenti (le prime app sono in prova sul canale Sviluppo). Un numero su una cartella dice quanti dei suoi pacchetti hanno un aggiornamento.
+Lo Store si apre sulle sue cartelle: **Arcade**, **Console**, **Computer** (dalla 0.9.37; prima ScummVM sta in Console), **App**, **Temi**, **Cornici** (dalla 0.9.37) e **Giochi Linux**. Una cartella segnata *Presto* non ha ancora pacchetti: arriveranno con i prossimi aggiornamenti (le prime app sono in prova sul canale Sviluppo). Un numero su una cartella dice quanti dei suoi pacchetti hanno un aggiornamento.
 
 ![Le cartelle dello Store](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/store-folders.png)
 
@@ -37,6 +37,14 @@ App e temi sono pacchetti come gli emulatori, con due differenze: non hanno gioc
 ![I temi nello Store](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/store-themes.png)
 
 Puoi anche creare un tema tuo: vedi [Temi](Temi).
+
+## Cornici
+
+La cartella **Cornici** (dalla 0.9.37) ha serie di cornici disegnate intorno al gioco: **Portatili**, **Televisore** e **Sala giochi**. Come i temi non hanno Archivia e si aggiornano solo quando cambia la loro versione. Una volta installate, accendile in **Impostazioni → Giochi → Cornici dei giochi**, o per un solo gioco dal menu di gioco. Aggiungono solo file che si chiamano `_mosaik` in `Arcade/Bezels/<console>`, quindi le tue cornici restano come sono e vengono prima di quelle dello Store: vedi [Giocare](Giocare#cornici).
+
+![La cartella Cornici](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/store-bezels.png)
+
+Con un sistema più vecchio della 0.9.37 le serie compaiono tra le console e nei giochi non si usano: aggiorna prima il sistema.
 
 ## Gli emulatori
 

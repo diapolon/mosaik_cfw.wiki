@@ -5,7 +5,7 @@ From version 0.9.20 the emulators are not part of the system: you install only t
 - On the home screen, choose the **Store** button (the bag), or open **Settings → Card and data → Store**.
 - On a new card, with no emulators yet, the console offers to open it after you connect the Wi-Fi.
 
-The Store opens on its folders: **Arcade**, **Consoles**, **Computers** (from 0.9.37; before, ScummVM is under Consoles), **Apps**, **Themes** and **Linux games**. A folder marked *Soon* has no packages yet: they will arrive with the next updates (the first apps are being tested on the Development channel). A number on a folder tells how many of its packages have an update.
+The Store opens on its folders: **Arcade**, **Consoles**, **Computers** (from 0.9.37; before, ScummVM is under Consoles), **Apps**, **Themes**, **Bezels** (from 0.9.37) and **Linux games**. A folder marked *Soon* has no packages yet: they will arrive with the next updates (the first apps are being tested on the Development channel). A number on a folder tells how many of its packages have an update.
 
 ![The Store folders](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/store-folders.png)
 
@@ -37,6 +37,14 @@ Apps and themes are packages like the emulators, with two differences: they have
 ![Themes in the Store](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/store-themes.png)
 
 You can also make your own theme: see [Themes](Themes).
+
+## Bezels
+
+The **Bezels** folder (from 0.9.37) has sets of frames drawn around the game: **Handhelds**, **Television** and **Arcade**. Like themes, they have no Archive and update only when their version changes. Once installed, turn them on in **Settings → Games → Game bezels**, or for one game from the in-game menu. They only add files named `_mosaik` in `Arcade/Bezels/<console>`, so your own bezels stay as they are and win over the Store ones: see [Playing](Playing#bezels).
+
+![The Bezels folder](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/store-bezels.png)
+
+On a system older than 0.9.37 the sets appear among the consoles and are not used in games: update the system first.
 
 ## The emulators
 
