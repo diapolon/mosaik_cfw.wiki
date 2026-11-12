@@ -10,6 +10,7 @@ Mosaik is free and will stay free. If you enjoy it, you can help its development
 |---|---|
 | TrimUI Smart Pro | Tested |
 | TrimUI Brick Pro | Tested |
+| R36S | Coming: a first version is being prepared, not ready to install yet |
 
 ## Emulators
 
