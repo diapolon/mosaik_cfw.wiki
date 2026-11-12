@@ -35,7 +35,7 @@ Premi **Menu** per aprire il menu del gioco: riprendi, salva e carica stato, pro
 | Menu + Su / Giù | Volume |
 | Menu + Sinistra / Destra | Luminosità |
 
-Dalla voce **Comandi** del menu puoi scegliere quale tasto della console usa ogni comando del gioco, solo per quel gioco.
+Dalla voce **Comandi** del menu puoi scegliere quale tasto della console usa ogni comando del gioco, solo per quel gioco. Ogni voce del menu è spiegata in [Giocare](Giocare).
 
 ## Nei giochi Dreamcast
 

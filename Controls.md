@@ -35,7 +35,7 @@ Press **Menu** to open the game menu: resume, save and load state, aspect ratio,
 | Menu + Up / Down | Volume |
 | Menu + Left / Right | Brightness |
 
-From the menu's **Controls** item you can choose which console button each game control uses, for that game only.
+From the menu's **Controls** item you can choose which console button each game control uses, for that game only. Every item of the menu is explained in [Playing](Playing).
 
 ## In Dreamcast games
 

@@ -45,6 +45,7 @@ Gli emulatori originali TrimUI e RetroArch non sono inclusi.
 - [Temi](Temi): Creare un tema, caricarlo, condividerlo nello Store.
 - [Caricare i giochi](Caricare-i-giochi): Dove mettere ROM, BIOS, immagini e musica, per arcade e console.
 - [Comandi](Comandi): I tasti nel launcher, nei giochi e nei menu.
+- [Giocare](Giocare): La scheda del gioco e il menu di gioco: salvataggi, profilo prestazioni, proporzioni, filtri, cornici, comandi.
 - [Impostazioni](Impostazioni): Cosa fa ogni voce, categoria per categoria.
 - [Wi-Fi e aggiornamenti](Wi-Fi-e-aggiornamenti): Collegare la console, trasferire file, fare backup e ripristino, aggiornare il sistema.
 - [Giochi Linux e app](Giochi-Linux): Aggiungere giochi nativi e app con launch.sh.
