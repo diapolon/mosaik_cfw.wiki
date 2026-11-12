@@ -5,7 +5,7 @@ From version 0.9.20 the emulators are not part of the system: you install only t
 - On the home screen, choose the **Store** button (the bag), or open **Settings → Card and data → Store**.
 - On a new card, with no emulators yet, the console offers to open it after you connect the Wi-Fi.
 
-The Store opens on its folders: **Arcade**, **Consoles**, **Computers** (from 0.9.37; before, ScummVM is under Consoles), **Apps**, **Themes**, **Bezels** (from 0.9.37) and **Linux games**. A folder marked *Soon* has no packages yet: they will arrive with the next updates (the first apps are being tested on the Development channel). A number on a folder tells how many of its packages have an update.
+The Store opens on its folders: **Arcade**, **Consoles**, **Computers** (from 0.9.37; before, ScummVM is under Consoles), **Apps**, **Themes**, **Bezels** (from 0.9.37) and **Linux games**. A folder marked *Soon* has no packages yet: they will arrive with the next updates (the **Files** app is there from 0.9.40; more apps are being tested on the Development channel). A number on a folder tells how many of its packages have an update.
 
 ![The Store folders](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/store-folders.png)
 
@@ -31,6 +31,8 @@ Press **A** on an emulator for its details: the consoles it plays, version, down
 Before archiving or deleting, the console shows what is removed and what is kept, with the number of games and their size, saves and images. **Delete** then asks for a last confirmation: hold **A** on Delete for 3 seconds. Deleted games and saves can't be recovered: [make a backup](Wi-Fi-and-updates#backup-and-restore) first if in doubt.
 
 ## Apps and themes
+
+From 0.9.40 the Apps folder has **Files**: it browses the card on the console and copies, moves, renames and deletes files and folders, creates folders and extracts `.zip` files (**A** opens, **X** marks several items, **Y** opens the actions, **B** goes back). It writes only in `Roms`, `Bios`, `Saves`, `Media`, `Music`, `Linux`, `Apps`, `Bezels` and `Themes`. After installing it, open it from the **Apps** button on the home screen.
 
 Apps and themes are packages like the emulators, with two differences: they have no games or saves, so there is no **Archive**, and **Delete** asks a single confirmation. A theme's picture is drawn in the colours of its variants; once installed you choose it in **Settings → Appearance → Theme**. If you delete the theme you are using, the console goes back to Tessera. Apps and themes show an update only when their version number changes.
 

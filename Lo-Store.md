@@ -5,7 +5,7 @@ Dalla versione 0.9.20 gli emulatori non fanno parte del sistema: installi solo q
 - Nella home scegli il pulsante **Store** (la borsa), oppure apri **Impostazioni → Scheda e dati → Store**.
 - Su una scheda nuova, ancora senza emulatori, la console propone di aprirlo dopo che hai collegato il Wi-Fi.
 
-Lo Store si apre sulle sue cartelle: **Arcade**, **Console**, **Computer** (dalla 0.9.37; prima ScummVM sta in Console), **App**, **Temi**, **Cornici** (dalla 0.9.37) e **Giochi Linux**. Una cartella segnata *Presto* non ha ancora pacchetti: arriveranno con i prossimi aggiornamenti (le prime app sono in prova sul canale Sviluppo). Un numero su una cartella dice quanti dei suoi pacchetti hanno un aggiornamento.
+Lo Store si apre sulle sue cartelle: **Arcade**, **Console**, **Computer** (dalla 0.9.37; prima ScummVM sta in Console), **App**, **Temi**, **Cornici** (dalla 0.9.37) e **Giochi Linux**. Una cartella segnata *Presto* non ha ancora pacchetti: arriveranno con i prossimi aggiornamenti (dalla 0.9.40 c'è l'app **Esplora file**; altre app sono in prova sul canale Sviluppo). Un numero su una cartella dice quanti dei suoi pacchetti hanno un aggiornamento.
 
 ![Le cartelle dello Store](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/store-folders.png)
 
@@ -31,6 +31,8 @@ Premi **A** su un emulatore per i dettagli: le console che fa giocare, versione,
 Prima di archiviare o eliminare, la console mostra cosa si toglie e cosa resta, con il numero dei giochi e la loro misura, i salvataggi e le immagini. **Elimina** chiede poi un'ultima conferma: tieni premuto **A** su Elimina per 3 secondi. Giochi e salvataggi eliminati non si possono recuperare: nel dubbio [fai prima un backup](Wi-Fi-e-aggiornamenti#backup-e-ripristino).
 
 ## App e temi
+
+Dalla 0.9.40 la cartella App ha **Esplora file**: sfoglia la scheda sulla console e copia, sposta, rinomina ed elimina file e cartelle, crea cartelle ed estrae i file `.zip` (**A** apre, **X** segna più elementi, **Y** apre le azioni, **B** torna indietro). Scrive solo in `Roms`, `Bios`, `Saves`, `Media`, `Music`, `Linux`, `Apps`, `Bezels` e `Themes`. Dopo averla installata si apre dal pulsante **App** della schermata iniziale.
 
 App e temi sono pacchetti come gli emulatori, con due differenze: non hanno giochi né salvataggi, quindi non c'è **Archivia**, ed **Elimina** chiede una sola conferma. L'immagine di un tema è disegnata nei colori delle sue varianti; una volta installato lo scegli in **Impostazioni → Aspetto → Tema**. Se elimini il tema che stai usando, la console torna a Tessera. App e temi propongono l'aggiornamento solo quando cambia il loro numero di versione.
 
