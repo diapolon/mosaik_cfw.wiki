@@ -5,7 +5,7 @@ From version 0.9.20 the emulators are not part of the system: you install only t
 - On the home screen, choose the **Store** button (the bag), or open **Settings → Card and data → Store**.
 - On a new card, with no emulators yet, the console offers to open it after you connect the Wi-Fi.
 
-The Store opens on four folders: **Arcade**, **Consoles**, **Apps** and **Linux games**. Apps and Linux games are marked *Soon*: packages will arrive with the next updates. A number on a folder tells how many of its emulators have an update.
+The Store opens on five folders: **Arcade**, **Consoles**, **Apps**, **Themes** and **Linux games**. A folder marked *Soon* has no packages yet: they will arrive with the next updates (the first apps are being tested on the Development channel). A number on a folder tells how many of its packages have an update.
 
 Inside a folder every emulator has the picture of its console:
 
@@ -25,6 +25,10 @@ Press **A** on an emulator for its details: the consoles it plays, version, down
 - **Delete**: removes the emulator **and** the games, saves and images of its consoles. BIOS files are never deleted.
 
 Before archiving or deleting, the console shows what is removed and what is kept, with the number of games and their size, saves and images. **Delete** then asks for a last confirmation: hold **A** on Delete for 3 seconds. Deleted games and saves can't be recovered: [make a backup](Wi-Fi-and-updates#backup-and-restore) first if in doubt.
+
+## Apps and themes
+
+Apps and themes are packages like the emulators, with two differences: they have no games or saves, so there is no **Archive**, and **Delete** asks a single confirmation. A theme's picture is drawn in the colours of its variants; once installed you choose it in **Settings → Appearance → Theme**. If you delete the theme you are using, the console goes back to Tessera.
 
 ## The emulators
 
@@ -47,11 +51,11 @@ Where to put the games of each one: [Loading games](Loading-games).
 
 ## Without Wi-Fi
 
-Every emulator is also a file in the [latest release](https://github.com/diapolon/mosaik_cfw/releases/latest): `store-<emulator>-<version>.zip` (for example `store-snes9x-….zip`). Copy the ones you want to the main folder of the card, or to `Arcade`. At the next start the console offers to install each one, once per file.
+Every emulator is also a file in the [latest release](https://github.com/diapolon/mosaik_cfw/releases/latest): `store-<emulator>-<version>.zip` (for example `store-snes9x-….zip`). Copy the ones you want to the main folder of the card, or to `Arcade`, together with `store.json` and `store.sig` from the same release: they prove the packages are genuine (a console that has already opened the Store with Wi-Fi doesn't need them). At the next start the console offers to install each one, once per file; a package it can't verify is refused with *Package not verified*.
 
 ## Safety
 
-The list of emulators is signed with the same key as system updates, and every package is checked against its fingerprint before anything is written. Files are written next to the old ones and replace them only when all of them have arrived; an emulator that doesn't load on the console is removed again, with a message.
+The list of emulators is signed with the same key as system updates, and every package is checked against its fingerprint before anything is written. Files are written next to the old ones and replace them only when all of them have arrived, and the old ones are kept until the end: if the power goes off halfway, the console puts the previous version back at the next start. An emulator that doesn't load on the console is not installed: the previous version stays, with a message.
 
 ## Updating from an older version
 

@@ -16,7 +16,7 @@ Settings open with **Start** and are organized in eight sections. How they look 
 
 | Option | Description |
 |---|---|
-| Theme | Tessera, Cabinato or Onda. Each one changes the home screen, the library, the game page and the settings. |
+| Theme | Tessera, Cabinato or Onda, plus the themes installed from the [Store](Store). Each one changes the home screen, the library, the game page and the settings. |
 | Theme variant | The color scheme. Tessera: Coral, Sage, Night and more; Cabinato: Phosphor, Cobalt, Ruby and more. |
 | Language | Italian, English, German, Spanish, French and Portuguese. |
 | Thumbnails per row | How many covers each library row shows. |

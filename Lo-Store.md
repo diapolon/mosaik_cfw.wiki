@@ -5,7 +5,7 @@ Dalla versione 0.9.20 gli emulatori non fanno parte del sistema: installi solo q
 - Nella home scegli il pulsante **Store** (la borsa), oppure apri **Impostazioni → Scheda e dati → Store**.
 - Su una scheda nuova, ancora senza emulatori, la console propone di aprirlo dopo che hai collegato il Wi-Fi.
 
-Lo Store si apre su quattro cartelle: **Arcade**, **Console**, **App** e **Giochi Linux**. App e Giochi Linux sono segnate *Presto*: i pacchetti arriveranno con i prossimi aggiornamenti. Un numero su una cartella dice quanti dei suoi emulatori hanno un aggiornamento.
+Lo Store si apre su cinque cartelle: **Arcade**, **Console**, **App**, **Temi** e **Giochi Linux**. Una cartella segnata *Presto* non ha ancora pacchetti: arriveranno con i prossimi aggiornamenti (le prime app sono in prova sul canale Sviluppo). Un numero su una cartella dice quanti dei suoi pacchetti hanno un aggiornamento.
 
 Dentro una cartella ogni emulatore ha l'immagine della sua console:
 
@@ -25,6 +25,10 @@ Premi **A** su un emulatore per i dettagli: le console che fa giocare, versione,
 - **Elimina**: toglie l'emulatore **e** i giochi, i salvataggi e le immagini delle sue console. I BIOS non vengono mai cancellati.
 
 Prima di archiviare o eliminare, la console mostra cosa si toglie e cosa resta, con il numero dei giochi e la loro misura, i salvataggi e le immagini. **Elimina** chiede poi un'ultima conferma: tieni premuto **A** su Elimina per 3 secondi. Giochi e salvataggi eliminati non si possono recuperare: nel dubbio [fai prima un backup](Wi-Fi-e-aggiornamenti#backup-e-ripristino).
+
+## App e temi
+
+App e temi sono pacchetti come gli emulatori, con due differenze: non hanno giochi né salvataggi, quindi non c'è **Archivia**, ed **Elimina** chiede una sola conferma. L'immagine di un tema è disegnata nei colori delle sue varianti; una volta installato lo scegli in **Impostazioni → Aspetto → Tema**. Se elimini il tema che stai usando, la console torna a Tessera.
 
 ## Gli emulatori
 
@@ -47,11 +51,11 @@ Dove mettere i giochi di ciascuno: [Caricare i giochi](Caricare-i-giochi).
 
 ## Senza Wi-Fi
 
-Ogni emulatore è anche un file nell'[ultima versione](https://github.com/diapolon/mosaik_cfw/releases/latest): `store-<emulatore>-<versione>.zip` (per esempio `store-snes9x-….zip`). Copia quelli che vuoi nella cartella principale della scheda, oppure in `Arcade`. Al prossimo avvio la console propone di installarli, una volta per ogni file.
+Ogni emulatore è anche un file nell'[ultima versione](https://github.com/diapolon/mosaik_cfw/releases/latest): `store-<emulatore>-<versione>.zip` (per esempio `store-snes9x-….zip`). Copia quelli che vuoi nella cartella principale della scheda, oppure in `Arcade`, insieme a `store.json` e `store.sig` della stessa release: dimostrano che i pacchetti sono originali (a una console che ha già aperto lo Store col Wi-Fi non servono). Al prossimo avvio la console propone di installarli, una volta per ogni file; un pacchetto che non può verificare viene rifiutato con *Pacchetto non verificato*.
 
 ## Sicurezza
 
-L'elenco degli emulatori è firmato con la stessa chiave degli aggiornamenti del sistema, e ogni pacchetto è controllato con la sua impronta prima di scrivere qualcosa. I file si scrivono accanto ai vecchi e li sostituiscono solo quando sono arrivati tutti; un emulatore che sulla console non si carica viene tolto di nuovo, con un messaggio.
+L'elenco degli emulatori è firmato con la stessa chiave degli aggiornamenti del sistema, e ogni pacchetto è controllato con la sua impronta prima di scrivere qualcosa. I file si scrivono accanto ai vecchi e li sostituiscono solo quando sono arrivati tutti, e i vecchi restano fino alla fine: se la corrente manca a metà, al riavvio la console rimette la versione di prima. Un emulatore che sulla console non si carica non viene installato: resta la versione di prima, con un messaggio.
 
 ## Aggiornando da una versione precedente
 
