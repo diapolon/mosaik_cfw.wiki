@@ -62,7 +62,7 @@ Settings open with **Start** and are organized in eight sections. How they look 
 | Option | Description |
 |---|---|
 | Verify ROMs | **Quick** checks that every arcade zip contains the right files; **Full** also reads all the data and finds damaged files, for console games too. |
-| Download images | Covers and information, over Wi-Fi: for arcade games from ArcadeDB, for console games found from the ROM itself (box, year, publisher, genre, players). See [Loading games](Loading-games#covers-and-information). |
+| Download images | Covers and information, over Wi-Fi, for the emulators you tick (from 0.9.38): for arcade games from ArcadeDB, for console games found from the ROM itself (box, year, publisher, genre, players). See [Loading games](Loading-games#covers-and-information). |
 | Clean up images | Deletes images of games no longer on the card. |
 
 ## Card and data

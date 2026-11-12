@@ -58,6 +58,8 @@ Con il Wi-Fi collegato, **Impostazioni → ROM e immagini → Scarica immagini**
 - **Arcade:** schermate, titoli, marquee, genere e storia dei giochi da ArcadeDB e dalle miniature libretro.
 - **Console:** il gioco si riconosce dalla ROM stessa, anche se il file ha un altro nome: titolo, anno, editore, genere e numero di giocatori dal database libretro, più scatola, schermata e titolo dalle miniature libretro. La scatola fa da copertina; per vedere la schermata, spegni **Impostazioni → Aspetto → Scatola come copertina**.
 
+Dalla 0.9.38 scegli tu gli emulatori: la finestra li elenca con il numero dei loro giochi, spunta quelli che vuoi e premi **Scarica** (la console ricorda la scelta). Nella pagina **Piattaforme**, **X** scarica le immagini solo di quell'emulatore. Con migliaia di ROM si risparmia molto tempo. Uno scaricamento interrotto riprende da dove era: le immagini già sulla scheda e quelle già segnate come non trovate si saltano.
+
 Puoi anche copiare le immagini dal computer: `Media/snap/`, `Media/title/`, `Media/marquee/` o `Media/box/`, in PNG, con lo stesso nome della ROM (`nomerom.png`).
 
 Se cancelli dei giochi, **Pulisci immagini** elimina le immagini che non servono più.

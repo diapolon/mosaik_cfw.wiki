@@ -18,7 +18,7 @@
 | Select | Filters and sorting (in the library) |
 | L / R | Switch tabs in the library |
 
-The first button on the home screen opens **Platforms**: one picture per emulator, plus Linux, favorites and collections. A opens the library, B in the library comes back to Platforms. Emulators come from the [Store](Store): its button is on the home screen too.
+The first button on the home screen opens **Platforms**: one picture per emulator, plus Linux, favorites and collections. A opens the library, B in the library comes back to Platforms, X downloads the images of that emulator (from 0.9.38). Emulators come from the [Store](Store): its button is on the home screen too.
 
 ## In arcade and console games
 

@@ -18,7 +18,7 @@
 | Select | Filtri e ordinamento (in libreria) |
 | L / R | Cambiano scheda in libreria |
 
-Il primo pulsante della schermata iniziale apre **Piattaforme**: un disegno per ogni emulatore, più Linux, preferiti e collezioni. A apre la libreria, B dalla libreria torna a Piattaforme. Gli emulatori arrivano dallo [Store](Lo-Store): il suo pulsante è anche nella schermata iniziale.
+Il primo pulsante della schermata iniziale apre **Piattaforme**: un disegno per ogni emulatore, più Linux, preferiti e collezioni. A apre la libreria, B dalla libreria torna a Piattaforme, X scarica le immagini di quell'emulatore (dalla 0.9.38). Gli emulatori arrivano dallo [Store](Lo-Store): il suo pulsante è anche nella schermata iniziale.
 
 ## Nei giochi arcade e per console
 

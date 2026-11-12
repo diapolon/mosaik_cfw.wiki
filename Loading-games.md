@@ -58,6 +58,8 @@ With Wi-Fi connected, **Settings → ROMs and images → Download images** fetch
 - **Arcade:** screenshots, titles, marquees, genre and game history from ArcadeDB and the libretro thumbnails.
 - **Consoles:** the game is recognised from the ROM itself, even if the file name is different: title, year, publisher, genre and number of players from the libretro database, plus box, screenshot and title screen from the libretro thumbnails. The box is used as the cover; to see the screenshot instead, turn off **Settings → Appearance → Box art as cover**.
 
+From 0.9.38 you choose which emulators: the window lists them with their number of games, tick the ones you want and press **Download** (the console remembers the choice). On the **Platforms** page, **X** downloads the images of that emulator only. With thousands of ROMs this saves a lot of time. A stopped download picks up where it was: images already on the card and those already marked as not found are skipped.
+
 You can also copy images from your computer: `Media/snap/`, `Media/title/`, `Media/marquee/` or `Media/box/`, as PNG, named after the ROM (`romname.png`).
 
 If you delete games, **Clean up images** removes the images no longer needed.
