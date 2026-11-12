@@ -5,7 +5,9 @@ Dalla versione 0.9.20 gli emulatori non fanno parte del sistema: installi solo q
 - Nella home scegli il pulsante **Store** (la borsa), oppure apri **Impostazioni → Scheda e dati → Store**.
 - Su una scheda nuova, ancora senza emulatori, la console propone di aprirlo dopo che hai collegato il Wi-Fi.
 
-Lo Store si apre su cinque cartelle: **Arcade**, **Console**, **App**, **Temi** e **Giochi Linux**. Una cartella segnata *Presto* non ha ancora pacchetti: arriveranno con i prossimi aggiornamenti (le prime app sono in prova sul canale Sviluppo). Un numero su una cartella dice quanti dei suoi pacchetti hanno un aggiornamento.
+Lo Store si apre sulle sue cartelle: **Arcade**, **Console**, **Computer** (dalla 0.9.37; prima ScummVM sta in Console), **App**, **Temi** e **Giochi Linux**. Una cartella segnata *Presto* non ha ancora pacchetti: arriveranno con i prossimi aggiornamenti (le prime app sono in prova sul canale Sviluppo). Un numero su una cartella dice quanti dei suoi pacchetti hanno un aggiornamento.
+
+![Le cartelle dello Store](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/store-folders.png)
 
 Dentro una cartella ogni emulatore ha l'immagine della sua console:
 
@@ -15,6 +17,8 @@ Dentro una cartella ogni emulatore ha l'immagine della sua console:
 | A colori, con **Aggiornamento** | C'è una versione più nuova |
 | In grigio | Non installato |
 | In grigio, con **Archiviato** | Archiviato: l'emulatore non c'è più, i suoi giochi e salvataggi sono ancora sulla scheda |
+
+![Le console nello Store: installate a colori, le altre in grigio](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/store.png)
 
 ## Installare, aggiornare, archiviare, eliminare
 
@@ -28,7 +32,11 @@ Prima di archiviare o eliminare, la console mostra cosa si toglie e cosa resta, 
 
 ## App e temi
 
-App e temi sono pacchetti come gli emulatori, con due differenze: non hanno giochi né salvataggi, quindi non c'è **Archivia**, ed **Elimina** chiede una sola conferma. L'immagine di un tema è disegnata nei colori delle sue varianti; una volta installato lo scegli in **Impostazioni → Aspetto → Tema**. Se elimini il tema che stai usando, la console torna a Tessera.
+App e temi sono pacchetti come gli emulatori, con due differenze: non hanno giochi né salvataggi, quindi non c'è **Archivia**, ed **Elimina** chiede una sola conferma. L'immagine di un tema è disegnata nei colori delle sue varianti; una volta installato lo scegli in **Impostazioni → Aspetto → Tema**. Se elimini il tema che stai usando, la console torna a Tessera. App e temi propongono l'aggiornamento solo quando cambia il loro numero di versione.
+
+![I temi nello Store](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/store-themes.png)
+
+Puoi anche creare un tema tuo: vedi [Temi](Temi).
 
 ## Gli emulatori
 
@@ -46,6 +54,18 @@ App e temi sono pacchetti come gli emulatori, con due differenze: non hanno gioc
 | Console | Beetle NeoPop | Neo Geo Pocket |
 | Console | PCSX ReARMed | PlayStation |
 | Console | Deadcast | Dreamcast (provato sulla Brick Pro) |
+| Console | Genesis Plus GX | anche Sega CD / Mega-CD (BIOS `bios_CD_U.bin`, `bios_CD_E.bin` o `bios_CD_J.bin`) |
+| Console | Beetle PCE Fast | anche PC Engine CD (BIOS `syscard3.pce`) |
+| Console | Stella 2014 | Atari 2600 |
+| Console | ProSystem | Atari 7800 |
+| Console | Gearcoleco | ColecoVision (BIOS `colecovision.rom`) |
+| Console | FreeIntv | Intellivision (BIOS `exec.bin` e `grom.bin`) |
+| Console | Handy | Atari Lynx (BIOS `lynxboot.img`) |
+| Console | Beetle WonderSwan | WonderSwan, WonderSwan Color |
+| Console | PokeMini | Pokémon mini |
+| Console | Beetle VB | Virtual Boy |
+| Console | PPSSPP | PlayStation Portable (canale Sviluppo, dalla 0.9.36) |
+| Computer | ScummVM | Avventure punta e clicca: ogni gioco nella sua cartella in `Roms/SCUMMVM` |
 
 Dove mettere i giochi di ciascuno: [Caricare i giochi](Caricare-i-giochi).
 

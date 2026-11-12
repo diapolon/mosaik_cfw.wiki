@@ -29,6 +29,9 @@ Every emulator is a package you install from the [Store](Store) (from version 0.
 | Beetle NeoPop | commit [a50d5ac](https://github.com/libretro/beetle-ngp-libretro/tree/a50d5ac288a81f2104ddf43195a4efdd15c72227) | Neo Geo Pocket, Neo Geo Pocket Color | `Arcade/Roms/NGP` | No-Intro or GoodTools, zipped or not |
 | PCSX ReARMed | commit [7b0e8f8](https://github.com/libretro/pcsx_rearmed/tree/7b0e8f8fadfbce3d170d195b9d9eecaabfa08c8e) | PlayStation | `Arcade/Roms/PS` | `.chd` (recommended), `.cue` with `.bin`, `.pbp`; `.m3u` for several discs |
 | [Deadcast](https://github.com/tyrannotorus/emulator-dreamcast-deadcast) | 1.2.5, based on Flycast | Dreamcast (tested on the Brick Pro) | `Arcade/Roms/DC` | `.chd` (recommended), `.gdi`, `.cdi`; `.m3u` for several discs |
+| ScummVM | 2026.4.0 | Point-and-click adventures (Computers in the Store from 0.9.37) | `Arcade/Roms/SCUMMVM`, one folder per game | The game's original files |
+| Stella 2014, ProSystem, Gearcoleco, FreeIntv, Handy, Beetle WonderSwan, PokeMini, Beetle VB | from 0.9.34 | Atari 2600, Atari 7800, ColecoVision, Intellivision, Lynx, WonderSwan (Color), Pokémon mini, Virtual Boy | `Arcade/Roms/A2600`, `A7800`, `COLECO`, `INTV`, `LYNX`, `WS`, `WSC`, `POKEMINI`, `VB` | See the [Store](Store) for the BIOS files |
+| PPSSPP | 1.20.4 (Development channel) | PlayStation Portable | `Arcade/Roms/PSP` | `.iso`, `.cso`, `.chd`, `.pbp` |
 | Linux games | - | Native 64-bit ARM games | `Arcade/Linux` | See [Linux games](Linux-games) |
 
 BIOS files go in `Arcade/Bios`, for example `neogeo.zip` for Neo Geo games. The GBA works without a BIOS; `gba_bios.bin` is used if present. **ROMs and BIOS files are not included.**
@@ -39,6 +42,7 @@ The stock TrimUI emulators and RetroArch are not included.
 
 - [Installation](Installation): Write the image to the microSD and boot for the first time.
 - [Store](Store): Install, update, archive and delete the emulators.
+- [Themes](Themes): Make your own theme, load it, share it in the Store.
 - [Loading games](Loading-games): Where to put ROMs, BIOS files, images and music, for arcade and consoles.
 - [Controls](Controls): Buttons in the launcher, in games and in menus.
 - [Settings](Settings): What each option does, category by category.

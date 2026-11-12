@@ -5,7 +5,9 @@ From version 0.9.20 the emulators are not part of the system: you install only t
 - On the home screen, choose the **Store** button (the bag), or open **Settings → Card and data → Store**.
 - On a new card, with no emulators yet, the console offers to open it after you connect the Wi-Fi.
 
-The Store opens on five folders: **Arcade**, **Consoles**, **Apps**, **Themes** and **Linux games**. A folder marked *Soon* has no packages yet: they will arrive with the next updates (the first apps are being tested on the Development channel). A number on a folder tells how many of its packages have an update.
+The Store opens on its folders: **Arcade**, **Consoles**, **Computers** (from 0.9.37; before, ScummVM is under Consoles), **Apps**, **Themes** and **Linux games**. A folder marked *Soon* has no packages yet: they will arrive with the next updates (the first apps are being tested on the Development channel). A number on a folder tells how many of its packages have an update.
+
+![The Store folders](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/store-folders.png)
 
 Inside a folder every emulator has the picture of its console:
 
@@ -15,6 +17,8 @@ Inside a folder every emulator has the picture of its console:
 | In colour, with **Update** | A newer version is available |
 | In grey | Not installed |
 | In grey, with **Archived** | Archived: the emulator is gone, its games and saves are still on the card |
+
+![Consoles in the Store: installed in colour, the others in grey](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/store.png)
 
 ## Installing, updating, archiving, deleting
 
@@ -28,7 +32,11 @@ Before archiving or deleting, the console shows what is removed and what is kept
 
 ## Apps and themes
 
-Apps and themes are packages like the emulators, with two differences: they have no games or saves, so there is no **Archive**, and **Delete** asks a single confirmation. A theme's picture is drawn in the colours of its variants; once installed you choose it in **Settings → Appearance → Theme**. If you delete the theme you are using, the console goes back to Tessera.
+Apps and themes are packages like the emulators, with two differences: they have no games or saves, so there is no **Archive**, and **Delete** asks a single confirmation. A theme's picture is drawn in the colours of its variants; once installed you choose it in **Settings → Appearance → Theme**. If you delete the theme you are using, the console goes back to Tessera. Apps and themes show an update only when their version number changes.
+
+![Themes in the Store](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/store-themes.png)
+
+You can also make your own theme: see [Themes](Themes).
 
 ## The emulators
 
@@ -46,6 +54,18 @@ Apps and themes are packages like the emulators, with two differences: they have
 | Consoles | Beetle NeoPop | Neo Geo Pocket |
 | Consoles | PCSX ReARMed | PlayStation |
 | Consoles | Deadcast | Dreamcast (tested on the Brick Pro) |
+| Consoles | Genesis Plus GX | also Sega CD / Mega-CD (BIOS `bios_CD_U.bin`, `bios_CD_E.bin` or `bios_CD_J.bin`) |
+| Consoles | Beetle PCE Fast | also PC Engine CD (BIOS `syscard3.pce`) |
+| Consoles | Stella 2014 | Atari 2600 |
+| Consoles | ProSystem | Atari 7800 |
+| Consoles | Gearcoleco | ColecoVision (BIOS `colecovision.rom`) |
+| Consoles | FreeIntv | Intellivision (BIOS `exec.bin` and `grom.bin`) |
+| Consoles | Handy | Atari Lynx (BIOS `lynxboot.img`) |
+| Consoles | Beetle WonderSwan | WonderSwan, WonderSwan Color |
+| Consoles | PokeMini | Pokémon mini |
+| Consoles | Beetle VB | Virtual Boy |
+| Consoles | PPSSPP | PlayStation Portable (Development channel, from 0.9.36) |
+| Computers | ScummVM | Point-and-click adventures: each game in its own folder in `Roms/SCUMMVM` |
 
 Where to put the games of each one: [Loading games](Loading-games).
 

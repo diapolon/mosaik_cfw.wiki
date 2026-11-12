@@ -2,6 +2,7 @@
 
 - [Installation](Installation)
 - [Store](Store)
+- [Themes](Themes)
 - [Loading games](Loading-games)
 - [Controls](Controls)
 - [Settings](Settings)
@@ -13,6 +14,7 @@
 
 - [Installazione](Installazione)
 - [Lo Store](Lo-Store)
+- [Temi](Temi)
 - [Caricare i giochi](Caricare-i-giochi)
 - [Comandi](Comandi)
 - [Impostazioni](Impostazioni)
