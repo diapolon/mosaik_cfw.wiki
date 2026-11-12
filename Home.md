@@ -1,6 +1,8 @@
 Mosaik is a gaming system on microSD for the **TrimUI Smart Pro** and **Brick Pro**. It runs from the card and leaves the console's internal storage alone. [Italiano](Italiano)
 
-[Download](https://github.com/diapolon/mosaik_cfw/releases) · [Source code](https://github.com/diapolon/mosaik_cfw) · [Report a bug](https://github.com/diapolon/mosaik_cfw/issues/new/choose)
+[Download](https://github.com/diapolon/mosaik_cfw/releases) · [Source code](https://github.com/diapolon/mosaik_cfw) · [Report a bug](https://github.com/diapolon/mosaik_cfw/issues/new/choose) · [Support Mosaik](https://www.paypal.me/diapolonRS)
+
+Mosaik is free and will stay free. If you enjoy it, you can help its development with a [PayPal donation](https://www.paypal.me/diapolonRS); on the console, **Settings → Updates → Support Mosaik** shows a QR code to open the same page from your phone.
 
 ## Console status
 
