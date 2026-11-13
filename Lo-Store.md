@@ -5,7 +5,7 @@ Dalla versione 0.9.20 gli emulatori non fanno parte del sistema: installi solo q
 - Nella home scegli il pulsante **Store** (la borsa). Fino alla 0.9.48 c'era anche in **Impostazioni → Scheda e dati**.
 - Su una scheda nuova, ancora senza emulatori, la console propone di aprirlo dopo che hai collegato il Wi-Fi.
 
-Lo Store si apre sulle sue cartelle: **Arcade**, **Console**, **Computer** (dalla 0.9.37; prima ScummVM sta in Console), **App**, **Temi**, **Cornici** (dalla 0.9.37) e **Giochi Linux**. Una cartella segnata *Presto* non ha ancora pacchetti: arriveranno con i prossimi aggiornamenti (dalla 0.9.40 c'è l'app **Esplora file**; altre app sono in prova sul canale Sviluppo). Un numero su una cartella dice quanti dei suoi pacchetti hanno un aggiornamento.
+Lo Store si apre sulle sue cartelle: **Arcade**, **Console**, **Computer** (dalla 0.9.37; prima ScummVM sta in Console), **App**, **Temi**, **Cornici** (dalla 0.9.37), **Filtri** (dalla 0.9.51) e **Giochi Linux**. Una cartella segnata *Presto* non ha ancora pacchetti: arriveranno con i prossimi aggiornamenti (dalla 0.9.40 c'è l'app **Esplora file**; altre app sono in prova sul canale Sviluppo). Un numero su una cartella dice quanti dei suoi pacchetti hanno un aggiornamento.
 
 ![Le cartelle dello Store](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/store-folders.png)
 
@@ -47,6 +47,8 @@ Puoi anche creare un tema tuo: vedi [Temi](Temi).
 ## Cornici
 
 La cartella **Cornici** (dalla 0.9.37) ha serie di cornici disegnate intorno al gioco: **Portatili**, **Televisore** e **Sala giochi**. Come i temi non hanno Archivia e si aggiornano solo quando cambia la loro versione. Una volta installate, accendile in **Impostazioni → Giochi → Cornici dei giochi**, o per un solo gioco dal menu di gioco. Aggiungono solo file che si chiamano `_mosaik` in `Arcade/Bezels/<console>`, quindi le tue cornici restano come sono e vengono prima di quelle dello Store: vedi [Giocare](Giocare#cornici).
+
+La cartella **Filtri** (dalla 0.9.51) ha il pacchetto **Shader**: **Pixel nitidi**, **CRT curvo** e **CRT con bagliore**, i filtri che usano la grafica della console. Nel sistema restano Nitido, Morbido, Scanline, Griglia LCD e CRT. Su una scheda aggiornata da una versione precedente gli shader ci sono già, e lo Store mostra il pacchetto da aggiornare. Togliendo il pacchetto mentre si usa uno dei suoi filtri, il filtro torna Nitido.
 
 ![La cartella Cornici](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/store-bezels.png)
 

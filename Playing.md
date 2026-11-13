@@ -32,7 +32,7 @@ During an arcade or console game press **Menu**. The game pauses; **B** goes bac
 | Save states | The page with all the slots, below |
 | Disc | Changes disc in games on more than one disc (loaded with an `.m3u` file) |
 | Aspect ratio | **Original** keeps the game's proportions; **Integer pixels** makes every pixel the same size, for the sharpest picture, with black borders; **Full screen** stretches it to fill the screen |
-| Video filter | Sharp, Smooth, Scanlines, LCD grid, CRT, Sharp pixels, Curved CRT, CRT with glow |
+| Video filter | Sharp, Smooth, Scanlines, LCD grid, CRT; with the Shaders package from the Store (Store → Filters) also Sharp pixels, Curved CRT, CRT with glow |
 | Bezel | A frame around the game, below |
 | Screen rotation | Normal, or 90° left or right to play vertical arcade games with the console turned (TATE) |
 | Performance profile | How fast the processor runs, below |

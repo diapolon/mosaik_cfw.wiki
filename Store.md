@@ -5,7 +5,7 @@ From version 0.9.20 the emulators are not part of the system: you install only t
 - On the home screen, choose the **Store** button (the bag). Up to 0.9.48 it was also in **Settings → Card and data**.
 - On a new card, with no emulators yet, the console offers to open it after you connect the Wi-Fi.
 
-The Store opens on its folders: **Arcade**, **Consoles**, **Computers** (from 0.9.37; before, ScummVM is under Consoles), **Apps**, **Themes**, **Bezels** (from 0.9.37) and **Linux games**. A folder marked *Soon* has no packages yet: they will arrive with the next updates (the **Files** app is there from 0.9.40; more apps are being tested on the Development channel). A number on a folder tells how many of its packages have an update.
+The Store opens on its folders: **Arcade**, **Consoles**, **Computers** (from 0.9.37; before, ScummVM is under Consoles), **Apps**, **Themes**, **Bezels** (from 0.9.37), **Filters** (from 0.9.51) and **Linux games**. A folder marked *Soon* has no packages yet: they will arrive with the next updates (the **Files** app is there from 0.9.40; more apps are being tested on the Development channel). A number on a folder tells how many of its packages have an update.
 
 ![The Store folders](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/store-folders.png)
 
@@ -47,6 +47,8 @@ You can also make your own theme: see [Themes](Themes).
 ## Bezels
 
 The **Bezels** folder (from 0.9.37) has sets of frames drawn around the game: **Handhelds**, **Television** and **Arcade**. Like themes, they have no Archive and update only when their version changes. Once installed, turn them on in **Settings → Games → Game bezels**, or for one game from the in-game menu. They only add files named `_mosaik` in `Arcade/Bezels/<console>`, so your own bezels stay as they are and win over the Store ones: see [Playing](Playing#bezels).
+
+The **Filters** folder (from 0.9.51) has the **Shaders** package: **Sharp pixels**, **Curved CRT** and **CRT with glow**, the filters that use the console's graphics chip. The system keeps Sharp, Smooth, Scanlines, LCD grid and CRT. On a card updated from an earlier version the shaders are already there, and the Store shows the package to update. Removing the package while one of its filters is in use sets the filter back to Sharp.
 
 ![The Bezels folder](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/store-bezels.png)
 

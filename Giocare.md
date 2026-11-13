@@ -32,7 +32,7 @@ Durante un gioco arcade o di una console premi **Menu**. Il gioco va in pausa; *
 | Salvataggi | La pagina con tutti gli slot, più sotto |
 | Disco | Cambia disco nei giochi su più dischi (caricati con un file `.m3u`) |
 | Proporzioni | **Originale** tiene le proporzioni del gioco; **Pixel interi** dà a ogni pixel la stessa misura, per l'immagine più nitida, con bordi neri; **Schermo intero** allarga il gioco a tutto lo schermo |
-| Filtro video | Nitido, Morbido, Scanline, Griglia LCD, CRT, Pixel nitidi, CRT curvo, CRT con bagliore |
+| Filtro video | Nitido, Morbido, Scanline, Griglia LCD, CRT; con il pacchetto Shader dello Store (Store → Filtri) anche Pixel nitidi, CRT curvo, CRT con bagliore |
 | Cornice | Un'immagine intorno al gioco, più sotto |
 | Rotazione schermo | Normale, oppure 90° a sinistra o a destra per giocare i giochi arcade verticali con la console girata (TATE) |
 | Profilo prestazioni | Quanto va veloce il processore, più sotto |
