@@ -79,6 +79,9 @@ Con un sistema più vecchio della 0.9.37 le serie compaiono tra le console e nei
 | Console | PPSSPP | PlayStation Portable (dalla 0.9.37) |
 | Console | Mupen64Plus | Nintendo 64, **sperimentale** (dalla 0.9.44): non ancora provato con giochi sulle console. `.z64`, `.n64`, `.v64` in `Roms/N64`; tieni premuto Menu ed esci dal menu di Mosaik, così i salvataggi vengono scritti |
 | Computer | ScummVM | Avventure punta e clicca: ogni gioco nella sua cartella in `Roms/SCUMMVM` |
+| Computer | Fuse | ZX Spectrum, **sperimentale**: `.tzx`, `.tap`, `.z80`, `.sna` e altri in `Roms/ZX`; Select apre la tastiera dell'emulatore |
+| Computer | blueMSX | MSX e MSX2, **sperimentale**: cartucce (`.rom`, `.mx1`, `.mx2`) in `Roms/MSX`, con C-BIOS, libero, già incluso. Per dischi e cassette servono i BIOS originali: dal prossimo aggiornamento del sistema, copia le cartelle `Machines` e `Databases` di blueMSX in `Bios/bluemsx` |
+| Computer | VICE | Commodore 64, **sperimentale**: `.d64`, `.t64`, `.tap`, `.prg`, `.crt` in `Roms/C64`; Select apre la tastiera dell'emulatore |
 
 Dove mettere i giochi di ciascuno: [Caricare i giochi](Caricare-i-giochi).
 

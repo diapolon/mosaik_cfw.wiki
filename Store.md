@@ -79,6 +79,9 @@ On a system older than 0.9.37 the sets appear among the consoles and are not use
 | Consoles | PPSSPP | PlayStation Portable (from 0.9.37) |
 | Consoles | Mupen64Plus | Nintendo 64, **experimental** (from 0.9.44): not tried with games on the consoles yet. `.z64`, `.n64`, `.v64` in `Roms/N64`; hold Menu and exit from the Mosaik menu so the saves are written |
 | Computers | ScummVM | Point-and-click adventures: each game in its own folder in `Roms/SCUMMVM` |
+| Computers | Fuse | ZX Spectrum, **experimental**: `.tzx`, `.tap`, `.z80`, `.sna` and more in `Roms/ZX`; Select opens the emulator's own keyboard |
+| Computers | blueMSX | MSX and MSX2, **experimental**: cartridges (`.rom`, `.mx1`, `.mx2`) in `Roms/MSX`, with the free C-BIOS included. For disks and tapes you need the original BIOS: from the next system update, copy your blueMSX `Machines` and `Databases` folders to `Bios/bluemsx` |
+| Computers | VICE | Commodore 64, **experimental**: `.d64`, `.t64`, `.tap`, `.prg`, `.crt` in `Roms/C64`; Select opens the emulator's own keyboard |
 
 Where to put the games of each one: [Loading games](Loading-games).
 
