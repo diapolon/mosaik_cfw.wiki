@@ -1,4 +1,4 @@
-Un tema cambia l'aspetto di Mosaik: disposizione della schermata iniziale, colori, caratteri, misure e sfondo. Mosaik ha tre temi di base (Tessera, Cabinato, Onda) e altri nello [Store](Lo-Store) (Copertina, Stellato). Puoi anche crearne uno tuo.
+Un tema cambia l'aspetto di Mosaik: disposizione della schermata iniziale, colori, caratteri, misure e sfondo. Mosaik ha un tema di base, Tessera; gli altri sono nello [Store](Lo-Store), cartella Temi: Cabinato, Onda (nel sistema fino alla 0.9.54), Copertina, Stellato. Puoi anche crearne uno tuo.
 
 ![Il tema Stellato](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/theme-stellato.png)
 

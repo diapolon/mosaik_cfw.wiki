@@ -73,6 +73,7 @@ Se cancelli dei giochi, **Pulisci immagini** elimina le immagini che non servono
 - In libreria, **Select** apre ricerca, genere, collezione e ordinamento.
 - **Y** aggiunge un gioco ai preferiti.
 - Nella scheda del gioco, **X** apre le collezioni e il cambio di genere.
+- Dalla 0.9.55 ci sono anche quattro collezioni che si riempiono da sole, accanto alle tue: **Da finire** (giochi con un salvataggio automatico giocati negli ultimi 30 giorni), **Partite brevi** (di solito meno di 10 minuti a partita), **Due giocatori** (dai dati di Scarica immagini) e **Mai giocati**. Compaiono solo se hanno qualche gioco.
 - **Impostazioni → Giochi → Generi dei giochi** rinomina o accorpa i generi.
 - **Giochi doppi** decide cosa mostrare se un gioco arcade è sia in FinalBurn Neo sia in MAME.
 - **Piattaforme** (il primo pulsante della schermata iniziale) mostra ogni emulatore con un disegno: A apre la sua libreria.

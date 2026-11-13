@@ -1,4 +1,4 @@
-A theme changes how Mosaik looks: layout of the home screen, colours, fonts, sizes and background. Mosaik has three built-in themes (Tessera, Cabinato, Onda) and more in the [Store](Store) (Cover, Starry). You can also make your own.
+A theme changes how Mosaik looks: layout of the home screen, colours, fonts, sizes and background. Mosaik has one built-in theme, Tessera; the others are in the [Store](Store), Themes folder: Cabinet (Cabinato), Wave (Onda) (built in up to 0.9.54), Cover, Starry. You can also make your own.
 
 ![The Cover theme](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/theme-copertina.png)
 
