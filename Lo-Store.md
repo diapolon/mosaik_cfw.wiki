@@ -20,6 +20,8 @@ Dentro una cartella ogni emulatore ha l'immagine della sua console:
 
 ![Le console nello Store: installate a colori, le altre in grigio](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/store.png)
 
+Dalla 0.9.45 lo Store è lo stesso sui canali Stabile e Sviluppo del sistema, e i pacchetti nuovi arrivano senza aggiornare il sistema. Un pacchetto con l'etichetta arancione **Sperimentale** si installa, ma non è ancora provato sulle console (oggi: Nintendo 64, PlayStation Portable e le app Immagini e fumetti, Lettore musicale e Test della SD); la sua scheda lo dice sopra il pulsante Installa. I pacchetti confermati su una console mostrano **Provato su** con il modello. Un pacchetto che chiede un sistema più nuovo risponde **Aggiorna prima il sistema**.
+
 ## Installare, aggiornare, archiviare, eliminare
 
 Premi **A** su un emulatore per i dettagli: le console che fa giocare, versione, misura da scaricare e spazio sulla scheda. I pulsanti dipendono dallo stato:

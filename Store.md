@@ -20,6 +20,8 @@ Inside a folder every emulator has the picture of its console:
 
 ![Consoles in the Store: installed in colour, the others in grey](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/store.png)
 
+From 0.9.45 the Store is the same on the Stable and Development system channels, and new packages arrive without a system update. A package with the orange **Experimental** label installs, but has not been tried on the consoles yet (today: Nintendo 64, PlayStation Portable, and the apps Images and comics, Music player and SD card test); its page says so above the Install button. Packages confirmed on a console show **Tested on** with the model. A package that needs a newer system answers **Update the system first**.
+
 ## Installing, updating, archiving, deleting
 
 Press **A** on an emulator for its details: the consoles it plays, version, download size and space on the card. The buttons depend on its state:
