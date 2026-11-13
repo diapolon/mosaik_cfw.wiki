@@ -62,7 +62,7 @@ Le impostazioni si aprono con **Start** e sono divise in otto sezioni. L'aspetto
 | Voce | Descrizione |
 |---|---|
 | Verifica ROM | **Rapida** controlla che ogni zip arcade contenga i file giusti; **Completa** legge anche tutti i dati e trova i file rovinati, anche per i giochi delle console. |
-| Scarica immagini | Copertine e informazioni, con il Wi-Fi, per gli emulatori che spunti (dalla 0.9.38): per gli arcade da ArcadeDB, per le console riconoscendo la ROM stessa (scatola, anno, editore, genere, giocatori). Vedi [Caricare i giochi](Caricare-i-giochi#copertine-e-informazioni). |
+| Scarica immagini | Copertine e informazioni, con il Wi-Fi, per gli emulatori che spunti (dalla 0.9.38): per gli arcade da ArcadeDB, per le console riconoscendo la ROM stessa (scatola, anno, editore, genere, giocatori). Dalla 0.9.48 serve l'app **Scarica immagini** dello Store. Vedi [Caricare i giochi](Caricare-i-giochi#copertine-e-informazioni). |
 | Pulisci immagini | Elimina le immagini di giochi non più sulla scheda. |
 
 ## Scheda e dati

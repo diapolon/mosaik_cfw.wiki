@@ -53,6 +53,8 @@ Game won't start? **Settings → ROMs and images → Verify ROMs** checks that e
 
 ## Covers and information
 
+From 0.9.48 this needs the **Download images** app from the Store (Store → Apps): until it is installed, the console says so.
+
 With Wi-Fi connected, **Settings → ROMs and images → Download images** fetches the pictures and information of your games:
 
 - **Arcade:** screenshots, titles, marquees, genre and game history from ArcadeDB and the libretro thumbnails.

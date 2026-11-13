@@ -53,6 +53,8 @@ Un gioco non parte? In **Impostazioni → ROM e immagini → Verifica ROM** la c
 
 ## Copertine e informazioni
 
+Dalla 0.9.48 serve l'app **Scarica immagini** dello Store (Store → App): finché non è installata, la console lo dice.
+
 Con il Wi-Fi collegato, **Impostazioni → ROM e immagini → Scarica immagini** prende immagini e informazioni dei tuoi giochi:
 
 - **Arcade:** schermate, titoli, marquee, genere e storia dei giochi da ArcadeDB e dalle miniature libretro.
