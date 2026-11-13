@@ -13,6 +13,7 @@ Puoi copiare i file anche senza togliere la scheda: vedi [Trasferire file via Wi
 | `Roms/MAME2010` | ROM per MAME 2010, con `neogeo.zip` nella stessa cartella per i giochi Neo Geo |
 | `Roms/NES`, `Roms/SNES`, `Roms/MD` | Giochi NES, Super Nintendo e Mega Drive |
 | `Roms/SMS`, `Roms/GG`, `Roms/PCE` | Giochi Master System, Game Gear e PC Engine (HuCard) |
+| `Roms/SG1000` | Giochi SG-1000 e SC-3000 (`.sg`, `.sc`), dalla 0.9.56 con Genesis Plus GX |
 | `Roms/GB`, `Roms/GBC`, `Roms/GBA`, `Roms/NGP` | Giochi Game Boy, Game Boy Color, Game Boy Advance e Neo Geo Pocket |
 | `Roms/PS` | Giochi PlayStation |
 | `Roms/DC` | Giochi Dreamcast |
