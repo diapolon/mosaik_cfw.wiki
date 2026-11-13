@@ -38,6 +38,8 @@ Dalla 0.9.40 la cartella App ha **Esplora file**: sfoglia la scheda sulla consol
 
 Dalla 0.9.48 la cartella App ha anche **Scarica immagini**: è il programma dietro **Impostazioni → ROM e immagini → Scarica immagini** e la **X** su una piattaforma, ora nello Store per poterlo migliorare senza un sistema nuovo. Si installa una volta dopo l'aggiornamento alla 0.9.48; non compare fra le App della schermata principale, lo avvia la console da sola.
 
+Dalla 0.9.53 la cartella App ha anche **Spazio della SD** (Sperimentale): mostra quanto della scheda usa Mosaik e la allarga a tutta la scheda quando serve. Vedi [Problemi frequenti](Problemi-frequenti#solo-2-gb-di-spazio-su-una-scheda-grande).
+
 App e temi sono pacchetti come gli emulatori, con due differenze: non hanno giochi né salvataggi, quindi non c'è **Archivia**, ed **Elimina** chiede una sola conferma. L'immagine di un tema è disegnata nei colori delle sue varianti; una volta installato lo scegli in **Impostazioni → Aspetto → Tema**. Se elimini il tema che stai usando, la console torna a Tessera. App e temi propongono l'aggiornamento solo quando cambia il loro numero di versione.
 
 ![I temi nello Store](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/store-themes.png)

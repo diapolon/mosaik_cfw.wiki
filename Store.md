@@ -38,6 +38,8 @@ From 0.9.40 the Apps folder has **Files**: it browses the card on the console an
 
 From 0.9.48 the Apps folder also has **Download images**: it is the program behind **Settings → ROMs and images → Download images** and **X** on a platform, now in the Store so it can be improved without a new system. Install it once after updating to 0.9.48; it does not appear among the Apps on the home screen, the console starts it by itself.
 
+From 0.9.53 the Apps folder also has **SD card space** (Experimental): it shows how much of the card Mosaik uses and expands it to the whole card when needed. See [Troubleshooting](Troubleshooting#only-about-2-gb-of-space-on-a-big-card).
+
 Apps and themes are packages like the emulators, with two differences: they have no games or saves, so there is no **Archive**, and **Delete** asks a single confirmation. A theme's picture is drawn in the colours of its variants; once installed you choose it in **Settings → Appearance → Theme**. If you delete the theme you are using, the console goes back to Tessera. Apps and themes show an update only when their version number changes.
 
 ![Themes in the Store](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/store-themes.png)

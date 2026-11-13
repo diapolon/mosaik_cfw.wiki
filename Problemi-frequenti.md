@@ -33,6 +33,10 @@ Pochi secondi dopo l'accensione del Wi-Fi una Brick Pro poteva bloccarsi e riavv
 
 Col caricatore collegato, dopo un riavvio o uno spegnimento la console poteva restare con lo schermo nero: il tasto di accensione non faceva nulla, serviva volume giù + accensione e poi accensione ([dettagli](https://github.com/diapolon/mosaik_cfw/issues/2)). **Risolto nella 0.9.17:** col caricatore collegato la console si spegne davvero e si riaccende normalmente con il tasto; **Riavvia** diventa uno spegnimento, con un messaggio. Con le versioni precedenti stacca il caricatore prima di riavviare o spegnere.
 
+## Solo 2 GB di spazio su una scheda grande
+
+Al primo avvio Mosaik allarga la sua partizione a tutta la scheda. Se la scheda mostra ancora solo 2 GB circa, installa **Spazio della SD** da **Store → App** (dalla 0.9.53, funziona su ogni versione con lo Store) e aprila da **App**: mostra quanto sono grandi la scheda e la partizione, la allarga con **A** (poi spegni e riaccendi; i file restano) o dice perché non si può. Le schede scritte dalla 0.9.53 scrivono il motivo anche in `Arcade/Logs/sdgrow.txt`.
+
 ## Il computer chiede di formattare la scheda
 
 Rispondi di no. La scheda contiene partizioni di avvio che il computer non sa leggere: è normale. Quella con i tuoi file si chiama `MOSAIK` (`ARCADE` sulle schede installate prima della 0.9.6).

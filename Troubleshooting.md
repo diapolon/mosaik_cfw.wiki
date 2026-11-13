@@ -33,6 +33,10 @@ A few seconds after Wi-Fi turns on, a Brick Pro could freeze and restart by itse
 
 With the charger connected, the console could stay on a black screen after a restart or a power off: the power button did nothing, only volume down + power, then power, brought it back ([details](https://github.com/diapolon/mosaik_cfw/issues/2)). **Fixed in 0.9.17:** with the charger connected the console powers off properly and turns on normally with the power button; **Restart** becomes a power off, with a message. With older versions, unplug the charger before restarting or powering off.
 
+## Only about 2 GB of space on a big card
+
+At its first start Mosaik expands its partition to the whole card. If the card still shows only about 2 GB, install **SD card space** from **Store → Apps** (from 0.9.53, works on every version with the Store) and open it from **Apps**: it shows the size of the card and of the partition, expands it with **A** (then power off and on again; your files stay), or tells you why it can't. Cards written from 0.9.53 also write the reason in `Arcade/Logs/sdgrow.txt`.
+
 ## The computer asks to format the card
 
 Say no. The card contains boot partitions your computer can't read: that's normal. The one with your files is called `MOSAIK` (`ARCADE` on cards installed before 0.9.6).
