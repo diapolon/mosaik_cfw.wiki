@@ -44,7 +44,7 @@ Say no. The card contains boot partitions your computer can't read: that's norma
 ## `FSCK0000.000` or `FSCK0000.REC` files on the card
 
 - **`FSCK0000.000` files or folders inside your folders:** macOS sometimes gives two files in the same folder the same short (8.3) name, and after a forced power-off the card check renamed one of them. Since 0.9.16 the console finds and fixes these names when it starts. If you still find one, copy the affected game or files again from your computer.
-- **`FSCK0000.REC` files in the main folder of the card:** pieces of data recovered by the card check after a forced power-off, not part of any game. You can delete them.
+- **`FSCK0000.REC` files in the main folder of the card:** pieces of data recovered by the card check after a forced power-off, not part of any game. You can delete them. From 0.9.54 the menu tells you when there are new ones, with **Delete** or **Keep**; with **Files** 1.9 you can also see them on the console under **SD card**, at the top of the Arcade folder.
 
 ## Damaged files or odd errors after copying
 

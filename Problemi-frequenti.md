@@ -44,7 +44,7 @@ Rispondi di no. La scheda contiene partizioni di avvio che il computer non sa le
 ## File `FSCK0000.000` o `FSCK0000.REC` sulla scheda
 
 - **File o cartelle `FSCK0000.000` dentro le tue cartelle:** macOS a volte dà lo stesso nome corto (8.3) a due file della stessa cartella, e dopo uno spegnimento forzato il controllo della scheda ne rinominava uno. Dalla 0.9.16 la console trova e corregge questi nomi all'avvio. Se ne trovi ancora, copia di nuovo dal computer il gioco o i file interessati.
-- **File `FSCK0000.REC` nella cartella principale della scheda:** pezzi di dati recuperati dal controllo della scheda dopo uno spegnimento forzato, che non fanno parte di nessun gioco. Puoi cancellarli.
+- **File `FSCK0000.REC` nella cartella principale della scheda:** pezzi di dati recuperati dal controllo della scheda dopo uno spegnimento forzato, che non fanno parte di nessun gioco. Puoi cancellarli. Dalla 0.9.54 il menu avvisa quando ce ne sono di nuovi, con **Cancella** o **Tieni**; con **Esplora file** 1.9 li vedi anche sulla console in **Scheda SD**, in cima alla cartella Arcade.
 
 ## File rovinati o errori strani dopo la copia
 
