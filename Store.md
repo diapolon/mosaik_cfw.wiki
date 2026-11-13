@@ -74,7 +74,8 @@ On a system older than 0.9.37 the sets appear among the consoles and are not use
 | Consoles | Beetle WonderSwan | WonderSwan, WonderSwan Color |
 | Consoles | PokeMini | Pokémon mini |
 | Consoles | Beetle VB | Virtual Boy |
-| Consoles | PPSSPP | PlayStation Portable (Development channel, from 0.9.36) |
+| Consoles | PPSSPP | PlayStation Portable (from 0.9.37) |
+| Consoles | Mupen64Plus | Nintendo 64, **experimental** (from 0.9.44): not tried with games on the consoles yet. `.z64`, `.n64`, `.v64` in `Roms/N64`; hold Menu and exit from the Mosaik menu so the saves are written |
 | Computers | ScummVM | Point-and-click adventures: each game in its own folder in `Roms/SCUMMVM` |
 
 Where to put the games of each one: [Loading games](Loading-games).

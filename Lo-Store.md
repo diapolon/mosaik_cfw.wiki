@@ -74,7 +74,8 @@ Con un sistema più vecchio della 0.9.37 le serie compaiono tra le console e nei
 | Console | Beetle WonderSwan | WonderSwan, WonderSwan Color |
 | Console | PokeMini | Pokémon mini |
 | Console | Beetle VB | Virtual Boy |
-| Console | PPSSPP | PlayStation Portable (canale Sviluppo, dalla 0.9.36) |
+| Console | PPSSPP | PlayStation Portable (dalla 0.9.37) |
+| Console | Mupen64Plus | Nintendo 64, **sperimentale** (dalla 0.9.44): non ancora provato con giochi sulle console. `.z64`, `.n64`, `.v64` in `Roms/N64`; tieni premuto Menu ed esci dal menu di Mosaik, così i salvataggi vengono scritti |
 | Computer | ScummVM | Avventure punta e clicca: ogni gioco nella sua cartella in `Roms/SCUMMVM` |
 
 Dove mettere i giochi di ciascuno: [Caricare i giochi](Caricare-i-giochi).

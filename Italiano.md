@@ -32,7 +32,8 @@ Ogni emulatore è un pacchetto da installare dallo [Store](Lo-Store) (dalla vers
 | [Deadcast](https://github.com/tyrannotorus/emulator-dreamcast-deadcast) | 1.2.5, basato su Flycast | Dreamcast (provato sulla Brick Pro) | `Arcade/Roms/DC` | `.chd` (consigliato), `.gdi`, `.cdi`; `.m3u` per più dischi |
 | ScummVM | 2026.4.0 | Avventure punta e clicca (Computer nello Store dalla 0.9.37) | `Arcade/Roms/SCUMMVM`, una cartella per gioco | I file originali del gioco |
 | Stella 2014, ProSystem, Gearcoleco, FreeIntv, Handy, Beetle WonderSwan, PokeMini, Beetle VB | dalla 0.9.34 | Atari 2600, Atari 7800, ColecoVision, Intellivision, Lynx, WonderSwan (Color), Pokémon mini, Virtual Boy | `Arcade/Roms/A2600`, `A7800`, `COLECO`, `INTV`, `LYNX`, `WS`, `WSC`, `POKEMINI`, `VB` | I BIOS sono nello [Store](Lo-Store) |
-| PPSSPP | 1.20.4 (canale Sviluppo) | PlayStation Portable | `Arcade/Roms/PSP` | `.iso`, `.cso`, `.chd`, `.pbp` |
+| PPSSPP | 1.20.4 | PlayStation Portable | `Arcade/Roms/PSP` | `.iso`, `.cso`, `.chd`, `.pbp` |
+| Mupen64Plus | 2.6.0 (sperimentale) | Nintendo 64 | `Arcade/Roms/N64` | `.z64`, `.n64`, `.v64` |
 | Giochi Linux | - | Giochi nativi per ARM a 64 bit | `Arcade/Linux` | Vedi [Giochi Linux](Giochi-Linux) |
 
 I BIOS vanno in `Arcade/Bios`, per esempio `neogeo.zip` per i giochi Neo Geo. Il GBA funziona senza BIOS; se c'è `gba_bios.bin`, si usa. **ROM e BIOS non sono inclusi.**
