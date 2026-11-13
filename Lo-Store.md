@@ -2,7 +2,7 @@ Dalla versione 0.9.20 gli emulatori non fanno parte del sistema: installi solo q
 
 ## Aprire lo Store
 
-- Nella home scegli il pulsante **Store** (la borsa), oppure apri **Impostazioni → Scheda e dati → Store**.
+- Nella home scegli il pulsante **Store** (la borsa). Fino alla 0.9.48 c'era anche in **Impostazioni → Scheda e dati**.
 - Su una scheda nuova, ancora senza emulatori, la console propone di aprirlo dopo che hai collegato il Wi-Fi.
 
 Lo Store si apre sulle sue cartelle: **Arcade**, **Console**, **Computer** (dalla 0.9.37; prima ScummVM sta in Console), **App**, **Temi**, **Cornici** (dalla 0.9.37) e **Giochi Linux**. Una cartella segnata *Presto* non ha ancora pacchetti: arriveranno con i prossimi aggiornamenti (dalla 0.9.40 c'è l'app **Esplora file**; altre app sono in prova sul canale Sviluppo). Un numero su una cartella dice quanti dei suoi pacchetti hanno un aggiornamento.

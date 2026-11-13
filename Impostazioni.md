@@ -69,7 +69,7 @@ Le impostazioni si aprono con **Start** e sono divise in otto sezioni. L'aspetto
 
 | Voce | Descrizione |
 |---|---|
-| Store | Installa, aggiorna, archivia ed elimina gli emulatori. Vedi [Lo Store](Lo-Store). |
+| Store | Fino alla 0.9.48; dalla 0.9.49 si apre con il pulsante **Store** della schermata principale. Vedi [Lo Store](Lo-Store). |
 | Trasferisci file | Gestisci i file della scheda da un computer o da un telefono via Wi-Fi, e fai o ripristina un backup. Vedi [Wi-Fi e aggiornamenti](Wi-Fi-e-aggiornamenti#trasferire-file-via-wi-fi). |
 | Reimposta impostazioni | Impostazioni, liste, collezioni e reti Wi-Fi tornano come nuove; giochi, salvataggi e tempo di gioco restano. Chiede due volte, poi riavvia con le schermate del primo avvio. |
 | Cancella tutto | Cancella anche ROM, BIOS, salvataggi, immagini, musica, giochi Linux e app, come una scheda appena scritta; sistema, emulatori, temi e calibrazione delle levette restano. Chiede tre volte: l'ultima tieni premuto A per 3 secondi. |

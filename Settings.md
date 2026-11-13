@@ -69,7 +69,7 @@ Settings open with **Start** and are organized in eight sections. How they look 
 
 | Option | Description |
 |---|---|
-| Store | Install, update, archive and delete the emulators. See [Store](Store). |
+| Store | Up to 0.9.48; from 0.9.49 open it with the **Store** button on the home screen. See [Store](Store). |
 | Transfer files | Manage the card's files from a computer or phone over Wi-Fi, and make or restore a backup. See [Wi-Fi and updates](Wi-Fi-and-updates#transferring-files-over-wi-fi). |
 | Reset settings | Settings, lists, collections and Wi-Fi networks back to new; games, saves and play time stay. Asks twice, then restarts with the first-run screens. |
 | Erase everything | Also erases ROMs, BIOS files, saves, images, music, Linux games and apps, like a freshly written card; the system, emulators, themes and stick calibration stay. Asks three times: the last time hold A for 3 seconds. |
