@@ -28,6 +28,7 @@ Durante un gioco arcade o di una console premi **Menu**. Il gioco va in pausa; *
 | Voce | Cosa fa |
 |---|---|
 | Riprendi | Torna al gioco |
+| Cambia gioco | Le ultime partite in fila, con l'immagine del punto in cui le hai lasciate (dalla 0.9.52): ne scegli una e il gioco in corso va nel salvataggio automatico, l'altro riparte dal suo. I giochi senza salvataggio automatico, i giochi Linux, Dreamcast, N64 e PSP partono da capo. Anche con **Select** nella schermata principale |
 | Salva stato / Carica stato | Salva o carica lo slot in uso (lo slot 1, se non ne hai scelto un altro in Salvataggi) |
 | Salvataggi | La pagina con tutti gli slot, più sotto |
 | Disco | Cambia disco nei giochi su più dischi (caricati con un file `.m3u`) |

@@ -15,7 +15,7 @@
 | X | Scheda del gioco |
 | Y | Aggiunge o toglie dai preferiti |
 | Start | Impostazioni |
-| Select | Filtri e ordinamento (in libreria) |
+| Select | Filtri e ordinamento (in libreria); **Cambia gioco** nella schermata principale (dalla 0.9.52) |
 | L / R | Cambiano scheda in libreria |
 
 Il primo pulsante della schermata iniziale apre **Piattaforme**: un disegno per ogni emulatore, più Linux, preferiti e collezioni. A apre la libreria, B dalla libreria torna a Piattaforme, X scarica le immagini di quell'emulatore (dalla 0.9.38). Gli emulatori arrivano dallo [Store](Lo-Store): il suo pulsante è anche nella schermata iniziale.

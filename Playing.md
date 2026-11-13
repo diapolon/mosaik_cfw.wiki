@@ -28,6 +28,7 @@ During an arcade or console game press **Menu**. The game pauses; **B** goes bac
 | Item | What it does |
 |---|---|
 | Resume | Back to the game |
+| Switch game | Your last games in a row, with the picture of where you left them (from 0.9.52): pick one and the game you are playing goes to its autosave, the other starts from its own. Games without an autosave, Linux games, Dreamcast, N64 and PSP start from the beginning. Also with **Select** on the home screen |
 | Save state / Load state | Saves or loads the current slot (slot 1 unless you chose another one in Save states) |
 | Save states | The page with all the slots, below |
 | Disc | Changes disc in games on more than one disc (loaded with an `.m3u` file) |
