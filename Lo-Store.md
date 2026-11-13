@@ -5,7 +5,7 @@ Dalla versione 0.9.20 gli emulatori non fanno parte del sistema: installi solo q
 - Nella home scegli il pulsante **Store** (la borsa). Fino alla 0.9.48 c'era anche in **Impostazioni → Scheda e dati**.
 - Su una scheda nuova, ancora senza emulatori, la console propone di aprirlo dopo che hai collegato il Wi-Fi.
 
-Lo Store si apre sulle sue cartelle: **Arcade**, **Console**, **Computer** (dalla 0.9.37; prima ScummVM sta in Console), **App**, **Temi**, **Cornici** (dalla 0.9.37), **Filtri** (dalla 0.9.51) e **Giochi Linux**. Una cartella segnata *Presto* non ha ancora pacchetti: arriveranno con i prossimi aggiornamenti (dalla 0.9.40 c'è l'app **Esplora file**; altre app sono in prova sul canale Sviluppo). Un numero su una cartella dice quanti dei suoi pacchetti hanno un aggiornamento.
+Lo Store si apre sulle sue cartelle: **Arcade**, **Console**, **Computer** (dalla 0.9.37; prima ScummVM sta in Console), **App**, **Temi**, **Cornici** (dalla 0.9.37), **Filtri** (dalla 0.9.51) e **Giochi Linux**. La cartella **Giochi Linux** ha i primi giochi dalla 0.9.58: vedi [Giochi Linux](Giochi-Linux#dallo-store). Console e computer sono in ordine di marca e poi di anno (dal catalogo della 0.9.58). Una cartella segnata *Presto* non ha ancora pacchetti: arriveranno con i prossimi aggiornamenti (dalla 0.9.40 c'è l'app **Esplora file**; altre app sono in prova sul canale Sviluppo). Un numero su una cartella dice quanti dei suoi pacchetti hanno un aggiornamento.
 
 ![Le cartelle dello Store](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/store-folders.png)
 

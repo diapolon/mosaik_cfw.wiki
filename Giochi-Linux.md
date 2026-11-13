@@ -1,5 +1,17 @@
 Mosaik può avviare giochi nativi compilati per la console (Linux ARM a 64 bit). Non tutti funzioneranno: dipende da come è stato preparato il gioco.
 
+## Dallo Store
+
+Dalla 0.9.58 la cartella **Giochi Linux** dello Store ha giochi pronti (Sperimentali). Si installano in `Arcade/Linux`, e i loro salvataggi restano in `Arcade/Saves` (e nel backup) anche togliendoli:
+
+| Gioco | Cartella | Note |
+|---|---|---|
+| **Freedoom** (Fase 1 e 2), con [Crispy Doom](https://github.com/fabiangreffrath/crispy-doom) | `Freedoom`, `Freedoom2` | Dati del gioco liberi ([freedoom.github.io](https://freedoom.github.io)). **A** spara, **B** usa e apre, **X** mappa, **Y** + direzione passo laterale, **L**/**R** passo laterale, **L2**/**R2** cambia arma, **Start** menu, **Select** Invio. Salvataggi in `Saves/doom`. |
+| **Mr.Boom** | `MrBoom` | Battaglie a bombe fino a 8 giocatori con i controller esterni. Gira con il menu di gioco di Mosaik, come un gioco di console. |
+| **Diablo**, con [DevilutionX](https://github.com/diasurgical/devilutionX) | `Diablo` | I file del gioco non ci sono: copia `DIABDAT.MPQ` dal gioco originale (CD o GOG), oppure `spawn.mpq` della versione shareware gratuita, in `Arcade/Linux/Diablo` (per Hellfire anche `hellfire.mpq`, `hfmonk.mpq`, `hfmusic.mpq`, `hfvoice.mpq`). Se mancano, un messaggio dice cosa copiare. Salvataggi in `Saves/diablo`. |
+
+Un gioco può anche essere un core libretro nella sua cartella: `"libretro": "nome_libretro"` in `game.json` (senza `.so`) lo avvia nel runner di Mosaik senza ROM, come Mr.Boom.
+
 ## Come si aggiunge un gioco
 
 Crea una cartella in `Arcade/Linux`, con dentro il gioco e un file `launch.sh` che lo avvia:

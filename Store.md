@@ -5,7 +5,7 @@ From version 0.9.20 the emulators are not part of the system: you install only t
 - On the home screen, choose the **Store** button (the bag). Up to 0.9.48 it was also in **Settings → Card and data**.
 - On a new card, with no emulators yet, the console offers to open it after you connect the Wi-Fi.
 
-The Store opens on its folders: **Arcade**, **Consoles**, **Computers** (from 0.9.37; before, ScummVM is under Consoles), **Apps**, **Themes**, **Bezels** (from 0.9.37), **Filters** (from 0.9.51) and **Linux games**. A folder marked *Soon* has no packages yet: they will arrive with the next updates (the **Files** app is there from 0.9.40; more apps are being tested on the Development channel). A number on a folder tells how many of its packages have an update.
+The Store opens on its folders: **Arcade**, **Consoles**, **Computers** (from 0.9.37; before, ScummVM is under Consoles), **Apps**, **Themes**, **Bezels** (from 0.9.37), **Filters** (from 0.9.51) and **Linux games**. The **Linux games** folder has its first games from 0.9.58: see [Linux games](Linux-games#from-the-store). Consoles and computers are sorted by maker and then by year (from the catalogue of 0.9.58). A folder marked *Soon* has no packages yet: they will arrive with the next updates (the **Files** app is there from 0.9.40; more apps are being tested on the Development channel). A number on a folder tells how many of its packages have an update.
 
 ![The Store folders](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/store-folders.png)
 
