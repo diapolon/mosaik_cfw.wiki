@@ -36,7 +36,7 @@ Prima di archiviare o eliminare, la console mostra cosa si toglie e cosa resta, 
 
 Dalla 0.9.40 la cartella App ha **Esplora file**: sfoglia la scheda sulla console e copia, sposta, rinomina ed elimina file e cartelle, crea cartelle ed estrae i file `.zip` (**A** apre, **X** segna più elementi, **Y** apre le azioni, **B** torna indietro). Scrive solo in `Roms`, `Bios`, `Saves`, `Media`, `Music`, `Linux`, `Apps`, `Bezels` e `Themes`. Dopo averla installata si apre dal pulsante **App** della schermata iniziale.
 
-Dalla 0.9.48 la cartella App ha anche **Scarica immagini** (Sperimentale): è il programma dietro **Impostazioni → ROM e immagini → Scarica immagini** e la **X** su una piattaforma, ora nello Store per poterlo migliorare senza un sistema nuovo. Si installa una volta dopo l'aggiornamento alla 0.9.48; non compare fra le App della schermata principale, lo avvia la console da sola.
+Dalla 0.9.48 la cartella App ha anche **Scarica immagini**: è il programma dietro **Impostazioni → ROM e immagini → Scarica immagini** e la **X** su una piattaforma, ora nello Store per poterlo migliorare senza un sistema nuovo. Si installa una volta dopo l'aggiornamento alla 0.9.48; non compare fra le App della schermata principale, lo avvia la console da sola.
 
 App e temi sono pacchetti come gli emulatori, con due differenze: non hanno giochi né salvataggi, quindi non c'è **Archivia**, ed **Elimina** chiede una sola conferma. L'immagine di un tema è disegnata nei colori delle sue varianti; una volta installato lo scegli in **Impostazioni → Aspetto → Tema**. Se elimini il tema che stai usando, la console torna a Tessera. App e temi propongono l'aggiornamento solo quando cambia il loro numero di versione.
 
