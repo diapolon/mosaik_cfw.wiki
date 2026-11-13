@@ -20,7 +20,7 @@ Dentro una cartella ogni emulatore ha l'immagine della sua console:
 
 ![Le console nello Store: installate a colori, le altre in grigio](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/store.png)
 
-Dalla 0.9.45 lo Store è lo stesso sui canali Stabile e Sviluppo del sistema, e i pacchetti nuovi arrivano senza aggiornare il sistema. Un pacchetto con l'etichetta arancione **Sperimentale** si installa, ma non è ancora provato sulle console (oggi: Nintendo 64, PlayStation Portable e le app Immagini e fumetti, Lettore musicale e Test della SD); la sua scheda lo dice sopra il pulsante Installa. I pacchetti confermati su una console mostrano **Provato su** con il modello. Un pacchetto che chiede un sistema più nuovo risponde **Aggiorna prima il sistema**.
+Dalla 0.9.45 lo Store è lo stesso sui canali Stabile e Sviluppo del sistema, e i pacchetti nuovi arrivano senza aggiornare il sistema. Un pacchetto con l'etichetta arancione **Sperimentale** si installa, ma non è ancora provato sulle console (oggi: Nintendo 64, PlayStation Portable, i computer e le app Lettore musicale, Spazio della SD e Diagnostica); la sua scheda lo dice sopra il pulsante Installa. I pacchetti confermati su una console mostrano **Provato su** con il modello. Un pacchetto che chiede un sistema più nuovo risponde **Aggiorna prima il sistema**.
 
 ## Installare, aggiornare, archiviare, eliminare
 
@@ -39,6 +39,8 @@ Dalla 0.9.40 la cartella App ha **Esplora file**: sfoglia la scheda sulla consol
 Dalla 0.9.48 la cartella App ha anche **Scarica immagini**: è il programma dietro **Impostazioni → ROM e immagini → Scarica immagini** e la **X** su una piattaforma, ora nello Store per poterlo migliorare senza un sistema nuovo. Si installa una volta dopo l'aggiornamento alla 0.9.48; non compare fra le App della schermata principale, lo avvia la console da sola.
 
 Dalla 0.9.53 la cartella App ha anche **Spazio della SD** (Sperimentale): mostra quanto della scheda usa Mosaik e la allarga a tutta la scheda quando serve. Vedi [Problemi frequenti](Problemi-frequenti#solo-2-gb-di-spazio-su-una-scheda-grande).
+
+Dalla 0.9.57 la cartella App ha anche **Diagnostica** (Sperimentale): una pagina con lo stato della console (sistema, scheda, batteria, processore e memoria, Wi-Fi, controller). **A** prova la velocità del Wi-Fi, **X** salva un rapporto in `Arcade/Logs/diagnostica-<data>.txt` con le ultime righe dei log, da allegare a una segnalazione: i nomi delle reti e gli indirizzi IP e MAC sono tolti. Le app si sospendono e si spengono da sole se lasciate ferme, come il menu (dalla 0.9.57, con le app aggiornate).
 
 App e temi sono pacchetti come gli emulatori, con due differenze: non hanno giochi né salvataggi, quindi non c'è **Archivia**, ed **Elimina** chiede una sola conferma. L'immagine di un tema è disegnata nei colori delle sue varianti; una volta installato lo scegli in **Impostazioni → Aspetto → Tema**. Se elimini il tema che stai usando, la console torna a Tessera. App e temi propongono l'aggiornamento solo quando cambia il loro numero di versione.
 

@@ -20,7 +20,7 @@ Inside a folder every emulator has the picture of its console:
 
 ![Consoles in the Store: installed in colour, the others in grey](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/store.png)
 
-From 0.9.45 the Store is the same on the Stable and Development system channels, and new packages arrive without a system update. A package with the orange **Experimental** label installs, but has not been tried on the consoles yet (today: Nintendo 64, PlayStation Portable, and the apps Images and comics, Music player and SD card test); its page says so above the Install button. Packages confirmed on a console show **Tested on** with the model. A package that needs a newer system answers **Update the system first**.
+From 0.9.45 the Store is the same on the Stable and Development system channels, and new packages arrive without a system update. A package with the orange **Experimental** label installs, but has not been tried on the consoles yet (today: Nintendo 64, PlayStation Portable, the computers, and the apps Music player, SD card space and Diagnostics); its page says so above the Install button. Packages confirmed on a console show **Tested on** with the model. A package that needs a newer system answers **Update the system first**.
 
 ## Installing, updating, archiving, deleting
 
@@ -39,6 +39,8 @@ From 0.9.40 the Apps folder has **Files**: it browses the card on the console an
 From 0.9.48 the Apps folder also has **Download images**: it is the program behind **Settings → ROMs and images → Download images** and **X** on a platform, now in the Store so it can be improved without a new system. Install it once after updating to 0.9.48; it does not appear among the Apps on the home screen, the console starts it by itself.
 
 From 0.9.53 the Apps folder also has **SD card space** (Experimental): it shows how much of the card Mosaik uses and expands it to the whole card when needed. See [Troubleshooting](Troubleshooting#only-about-2-gb-of-space-on-a-big-card).
+
+From 0.9.57 the Apps folder also has **Diagnostics** (Experimental): one page with the state of the console (system, card, battery, processor and memory, Wi-Fi, controllers). **A** tests the Wi-Fi speed, **X** saves a report in `Arcade/Logs/diagnostica-<date>.txt` with the last lines of the logs, to attach to a bug report: network names, IP and MAC addresses are removed. Apps go to sleep and power off by themselves when left idle, like the menu (from 0.9.57, with the apps updated).
 
 Apps and themes are packages like the emulators, with two differences: they have no games or saves, so there is no **Archive**, and **Delete** asks a single confirmation. A theme's picture is drawn in the colours of its variants; once installed you choose it in **Settings → Appearance → Theme**. If you delete the theme you are using, the console goes back to Tessera. Apps and themes show an update only when their version number changes.
 

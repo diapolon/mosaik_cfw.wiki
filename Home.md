@@ -23,7 +23,7 @@ Every emulator is a package you install from the [Store](Store) (from version 0.
 | MAME 2010 | Based on MAME 0.139, commit [dff8aad](https://github.com/libretro/mame2010-libretro/tree/dff8aadd1c3f38215af3955746d6e19abe0ddcea) | Arcade, for the games the other two don't run | `Arcade/Roms/MAME2010` | 0.139 set |
 | FCEUmm | commit [e0f3086](https://github.com/libretro/libretro-fceumm/tree/e0f3086a8104f8fbbe49a2615b10401504a9533f) | NES, Famicom | `Arcade/Roms/NES` | No-Intro or GoodTools, zipped or not |
 | Snes9x | commit [fae2fea](https://github.com/libretro/snes9x/tree/fae2fea08f74180759ef540ee94259213f503480) | Super Nintendo | `Arcade/Roms/SNES` | No-Intro or GoodTools, zipped or not |
-| Genesis Plus GX | commit [b9c2316](https://github.com/libretro/Genesis-Plus-GX/tree/b9c2316441978d4015ba30e9a95d9b0e6f8ee981) | Mega Drive, Genesis, Master System, Game Gear | `Arcade/Roms/MD`, `Arcade/Roms/SMS`, `Arcade/Roms/GG` | No-Intro or GoodTools, zipped or not |
+| Genesis Plus GX | commit [b9c2316](https://github.com/libretro/Genesis-Plus-GX/tree/b9c2316441978d4015ba30e9a95d9b0e6f8ee981) | Mega Drive, Genesis, Master System, Game Gear, SG-1000 (from 0.9.56) | `Arcade/Roms/MD`, `Arcade/Roms/SMS`, `Arcade/Roms/GG`, `Arcade/Roms/SG1000` | No-Intro or GoodTools, zipped or not |
 | Beetle PCE Fast | commit [2de1ce1](https://github.com/libretro/beetle-pce-fast-libretro/tree/2de1ce1c3f237b161c126c54ba407990bb86d1e9) | PC Engine, TurboGrafx-16 (HuCard) | `Arcade/Roms/PCE` | No-Intro or GoodTools, zipped or not |
 | Gambatte | commit [77f2567](https://github.com/libretro/gambatte-libretro/tree/77f2567d718b8973d02caa2daa8dce4953faf811) | Game Boy, Game Boy Color | `Arcade/Roms/GB`, `Arcade/Roms/GBC` | No-Intro or GoodTools, zipped or not |
 | mGBA | commit [7a12d6d](https://github.com/libretro/mgba/tree/7a12d6d4b9acb14c0ae62c9166b6a2f3d08007f6) | Game Boy Advance | `Arcade/Roms/GBA` | No-Intro or GoodTools, zipped or not |
@@ -33,6 +33,8 @@ Every emulator is a package you install from the [Store](Store) (from version 0.
 | ScummVM | 2026.4.0 | Point-and-click adventures (Computers in the Store from 0.9.37) | `Arcade/Roms/SCUMMVM`, one folder per game | The game's original files |
 | Stella 2014, ProSystem, Gearcoleco, FreeIntv, Handy, Beetle WonderSwan, PokeMini, Beetle VB | from 0.9.34 | Atari 2600, Atari 7800, ColecoVision, Intellivision, Lynx, WonderSwan (Color), Pokémon mini, Virtual Boy | `Arcade/Roms/A2600`, `A7800`, `COLECO`, `INTV`, `LYNX`, `WS`, `WSC`, `POKEMINI`, `VB` | See the [Store](Store) for the BIOS files |
 | PPSSPP | 1.20.4 | PlayStation Portable | `Arcade/Roms/PSP` | `.iso`, `.cso`, `.chd`, `.pbp` |
+| Fuse, blueMSX, VICE (experimental) | from 0.9.46 | ZX Spectrum, MSX, Commodore 64 (Computers in the Store) | `Arcade/Roms/ZX`, `MSX`, `C64` | `.tzx`, `.tap`, `.z80`; `.rom`, `.dsk`, `.cas`; `.d64`, `.t64`, `.prg`, `.crt` (zipped or not). MSX BIOS in `Bios/bluemsx` |
+| DOSBox Pure, PUAE (experimental) | from 0.9.47 | DOS, Amiga (Computers in the Store) | `Arcade/Roms/DOS`, `Arcade/Roms/AMIGA` | DOS: a `.zip` per game; Amiga: `.adf`, `.hdf`, `.lha`, `.m3u`. Amiga Kickstart in `Bios` |
 | Mupen64Plus | 2.6.0 (experimental) | Nintendo 64 | `Arcade/Roms/N64` | `.z64`, `.n64`, `.v64` |
 | Linux games | - | Native 64-bit ARM games | `Arcade/Linux` | See [Linux games](Linux-games) |
 

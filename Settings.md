@@ -54,8 +54,8 @@ Settings open with **Start** and are organized in eight sections. How they look 
 | Wi-Fi | Turns Wi-Fi on or off. When it is on, the console connects about 15 seconds after power-on. |
 | Wi-Fi networks | Shows the networks to connect to. |
 | Date and time, Time zone | The time also follows daylight saving. From 0.9.39 every time zone is there: **A** on Time zone opens the regions, then the cities with their offset from UTC. |
-| Auto sleep | Puts the console to sleep after a period without input, in the launcher. The power button wakes it. |
-| Auto power off | Powers off after a period without input, in the launcher. |
+| Auto sleep | Puts the console to sleep after a period without input, in the launcher and (from 0.9.57) in the apps. Never while the console is working: downloading, installing, checking, transferring files, playing. A window waiting for your choice does not keep it awake. The power button wakes it. |
+| Auto power off | Powers off after a period without input, in the launcher and (from 0.9.57) in the apps, with the same rules as Auto sleep. |
 
 ## ROMs and images
 
