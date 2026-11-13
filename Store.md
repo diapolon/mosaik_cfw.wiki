@@ -82,6 +82,8 @@ On a system older than 0.9.37 the sets appear among the consoles and are not use
 | Computers | Fuse | ZX Spectrum, **experimental**: `.tzx`, `.tap`, `.z80`, `.sna` and more in `Roms/ZX`; Select opens the emulator's own keyboard |
 | Computers | blueMSX | MSX and MSX2, **experimental**: cartridges (`.rom`, `.mx1`, `.mx2`) in `Roms/MSX`, with the free C-BIOS included. For disks and tapes you need the original BIOS: from the next system update, copy your blueMSX `Machines` and `Databases` folders to `Bios/bluemsx` |
 | Computers | VICE | Commodore 64, **experimental**: `.d64`, `.t64`, `.tap`, `.prg`, `.crt` in `Roms/C64`; Select opens the emulator's own keyboard |
+| Computers | DOSBox Pure | DOS, **experimental**, needs system 0.9.47: games in `Roms/DOS`, best as a `.zip` of the game folder. Select opens its on-screen keyboard and menu, R2 is Esc |
+| Computers | PUAE | Amiga, **experimental**: `.adf`, `.hdf`, `.lha`, `.ipf`, `.m3u` in `Roms/AMIGA`, Kickstart files in `Bios` (e.g. `kick34005.A500`). Without a Kickstart the screen stays grey; Menu → Game options can switch to the free AROS Kickstart. Select opens its keyboard, the sticks move the mouse |
 
 Where to put the games of each one: [Loading games](Loading-games).
 

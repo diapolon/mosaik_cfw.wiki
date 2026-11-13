@@ -82,6 +82,8 @@ Con un sistema più vecchio della 0.9.37 le serie compaiono tra le console e nei
 | Computer | Fuse | ZX Spectrum, **sperimentale**: `.tzx`, `.tap`, `.z80`, `.sna` e altri in `Roms/ZX`; Select apre la tastiera dell'emulatore |
 | Computer | blueMSX | MSX e MSX2, **sperimentale**: cartucce (`.rom`, `.mx1`, `.mx2`) in `Roms/MSX`, con C-BIOS, libero, già incluso. Per dischi e cassette servono i BIOS originali: dal prossimo aggiornamento del sistema, copia le cartelle `Machines` e `Databases` di blueMSX in `Bios/bluemsx` |
 | Computer | VICE | Commodore 64, **sperimentale**: `.d64`, `.t64`, `.tap`, `.prg`, `.crt` in `Roms/C64`; Select apre la tastiera dell'emulatore |
+| Computer | DOSBox Pure | DOS, **sperimentale**, richiede il sistema 0.9.47: giochi in `Roms/DOS`, meglio come `.zip` della cartella del gioco. Select apre la sua tastiera a schermo e il suo menu, R2 è Esc |
+| Computer | PUAE | Amiga, **sperimentale**: `.adf`, `.hdf`, `.lha`, `.ipf`, `.m3u` in `Roms/AMIGA`, Kickstart in `Bios` (per esempio `kick34005.A500`). Senza Kickstart lo schermo resta grigio; da Menu → Opzioni del gioco si può scegliere AROS, il Kickstart libero. Select apre la sua tastiera, le levette muovono il mouse |
 
 Dove mettere i giochi di ciascuno: [Caricare i giochi](Caricare-i-giochi).
 
