@@ -8,7 +8,7 @@ Settings open with **Start** and are organized in eight sections. How they look 
 |---|---|
 | Brightness, Volume | Also apply in games. |
 | Speaker at rest | Brick Pro: against the faint hiss at idle, switches the speaker amplifier off after 4 seconds without sound and back on at the next sound. Off (A) and Off (B) are two ways of doing it: tell us which one pops less. Default: always on. |
-| Music | Background music from the files in the `Music` folder. A skips to the next track. |
+| Music | Background music from the files in the `Music` folder. A skips to the next track. From 0.9.60, leaving the Music player app continues the track you were listening to; if it was paused, the menu stays silent until the next start. |
 | LEDs | Light effect: off, steady, breathing or pulse. On low battery they blink red. While charging the light is orange, and green when full. |
 | LED colour and brightness | “Theme” uses the main colour of the chosen theme. |
 
