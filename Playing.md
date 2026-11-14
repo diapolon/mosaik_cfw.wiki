@@ -46,6 +46,8 @@ During an arcade or console game press **Menu**. The game pauses; **B** goes bac
 | Restart | Starts the game again from the beginning; unsaved progress is lost |
 | Exit to menu | Back to the library |
 
+From 0.9.63 you can also set aspect ratio, filter, bezel and processor for all the games of a console without starting one: on **Platforms**, press **Y** (**Options**) on the console. These are the same choices as **Change for: All <console> games**; controls and game options stay in the game menu.
+
 ![More items](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/ingame-settings.png)
 
 ## Saves

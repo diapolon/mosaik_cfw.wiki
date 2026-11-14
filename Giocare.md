@@ -46,6 +46,8 @@ Durante un gioco arcade o di una console premi **Menu**. Il gioco va in pausa; *
 | Ricomincia | Fa ripartire il gioco dall'inizio; quello che non hai salvato si perde |
 | Esci al menu | Torna alla libreria |
 
+Dalla 0.9.63 formato, filtro, cornice e processore per tutti i giochi di una console si scelgono anche senza avviarne uno: in **Piattaforme**, premi **Y** (**Opzioni**) sulla console. Sono le stesse scelte di **Cambia per: Tutti i giochi <console>**; comandi e opzioni del gioco restano nel menu del gioco.
+
 ![Altre voci](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/ingame-settings.png)
 
 ## Salvataggi
