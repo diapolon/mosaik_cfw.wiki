@@ -2,6 +2,8 @@ How to manage a game from its page and from the menu that opens during play: sav
 
 ## The game page
 
+From 0.9.64 the first item of every game list is **Random game** (a die): **A** picks one of the games shown and opens its page.
+
 In the library, press **X** on a game to open its page: picture, platform, play time and when you last played. From here **A** starts the game, **Y** adds it to favorites or removes it, **X** opens the game options.
 
 ![Game page](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/game-page.png)
@@ -18,6 +20,7 @@ In the library, press **X** on a game to open its page: picture, platform, play 
 | Genre | Changes the genre of this game only, or creates a new one. To rename or merge genres: **Settings → Games → Game genres**. |
 | Game diagnosis | Checks that the emulator, the game files and the BIOS are there and match, and says what to copy where. |
 | Reset game | Clears this game's settings, game options (DIP switches) and high scores. A second question asks whether to delete the save states and battery saves too. The ROM always stays. |
+| Start at power on | From 0.9.64: the game starts by itself at power on, from the beginning (a game to resume comes first); leaving it goes back to the menu. One game only; remove it here or in **Settings → Games → Start a game at power on**. |
 
 ## The in-game menu
 

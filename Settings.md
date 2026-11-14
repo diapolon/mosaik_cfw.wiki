@@ -37,6 +37,7 @@ Settings open with **Start** and are organized in eight sections. How they look 
 | Collections | Rename or delete your collections. |
 | Performance profile | Power saving extends battery life, Performance helps heavier games. It applies in games: when idle, the launcher slows down by itself to run cooler. |
 | Resume last game at power on | If you power off during a game, it starts again from there. |
+| Start a game at power on | From 0.9.64: shows the game chosen with **Start at power on** in its options; **A** removes it. |
 | Save when leaving a game | Off by default. When on, leaving a game to the menu puts it in the automatic save, and you pick it up from the home screen with “Resume”. |
 
 ## Controls
@@ -52,8 +53,10 @@ Settings open with **Start** and are organized in eight sections. How they look 
 
 | Option | Description |
 |---|---|
+| Battery | From 0.9.64: charge over the last hours as a chart and the time left, estimated after about a quarter of an hour on battery. |
 | Wi-Fi | Turns Wi-Fi on or off. When it is on, the console connects about 15 seconds after power-on. |
 | Wi-Fi networks | Shows the networks to connect to. |
+| Automatic time | From 0.9.64, on by default: with Wi-Fi connected the console gets the exact time from the internet, once per power on. |
 | Date and time, Time zone | The time also follows daylight saving. From 0.9.39 every time zone is there: **A** on Time zone opens the regions, then the cities with their offset from UTC. |
 | Auto sleep | Puts the console to sleep after a period without input, in the launcher and (from 0.9.57) in the apps. Never while the console is working: downloading, installing, checking, transferring files, playing. A window waiting for your choice does not keep it awake. The power button wakes it. |
 | Auto power off | Powers off after a period without input, in the launcher and (from 0.9.57) in the apps, with the same rules as Auto sleep. |

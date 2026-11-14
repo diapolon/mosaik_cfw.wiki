@@ -2,6 +2,8 @@ Come gestire un gioco dalla sua scheda e dal menu che si apre mentre giochi: sal
 
 ## La scheda del gioco
 
+Dalla 0.9.64 la prima voce di ogni lista di giochi è **Gioco a caso** (un dado): **A** sceglie uno dei giochi mostrati e ne apre la scheda.
+
 Nella libreria premi **X** su un gioco per aprirne la scheda: immagine, piattaforma, tempo di gioco e ultima partita. Da qui **A** avvia il gioco, **Y** lo aggiunge ai preferiti o lo toglie, **X** apre le opzioni del gioco.
 
 ![Scheda del gioco](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/game-page.png)
@@ -18,6 +20,7 @@ Nella libreria premi **X** su un gioco per aprirne la scheda: immagine, piattafo
 | Genere | Cambia il genere di questo solo gioco, o ne crea uno nuovo. Per rinominare o unire i generi: **Impostazioni → Giochi → Generi dei giochi**. |
 | Diagnosi del gioco | Controlla che emulatore, file del gioco e BIOS ci siano e corrispondano, e dice cosa copiare e dove. |
 | Reimposta il gioco | Cancella impostazioni, opzioni (DIP switch) e record di questo gioco. Una seconda domanda chiede se cancellare anche gli stati e i salvataggi a batteria. La ROM resta sempre. |
+| Avvia all'accensione | Dalla 0.9.64: il gioco parte da solo all'accensione, da capo (prima viene un'eventuale partita da riprendere); uscendo si torna al menu. Un gioco solo; si toglie qui o in **Impostazioni → Giochi → Avvio diretto**. |
 
 ## Il menu di gioco
 
