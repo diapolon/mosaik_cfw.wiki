@@ -8,7 +8,7 @@ Le impostazioni si aprono con **Start** e sono divise in otto sezioni. L'aspetto
 |---|---|
 | Luminosità, Volume | Valgono anche nei giochi. |
 | Altoparlante a riposo | Brick Pro: contro il leggero fruscio a riposo, spegne l'amplificatore dell'altoparlante dopo 4 secondi senza suoni e lo riaccende al primo suono. Spento (A) e Spento (B) sono due modi di farlo: dicci quale schiocca meno. Normalmente: sempre acceso. |
-| Musica | Musica di sottofondo dai file nella cartella `Music`. A passa al brano successivo. Dopo aver ascoltato qualcosa nell'app Lettore musicale (1.7), il menu resta in silenzio fino alla prossima accensione. |
+| Musica | Musica di sottofondo del menu, dai file nella cartella `Music/Menu`. Spenta di partenza (dalla 0.9.61): scegli un volume per accenderla. A passa al brano successivo. Dopo aver ascoltato qualcosa nell'app Lettore musicale, il menu resta in silenzio fino alla prossima accensione. |
 | LED | Effetto delle luci: spente, fisse, respiro o pulsazione. A batteria scarica lampeggiano in rosso. In carica la luce è arancione, verde a carica completa. |
 | Colore e luminosità dei LED | «Tema» usa il colore principale del tema scelto. |
 

@@ -21,7 +21,7 @@ You can also copy files without taking the card out: see [Transferring files ove
 | `Linux` | [Linux games](Linux-games), one per folder |
 | `Apps` | [Apps](Linux-games#apps): programs that aren't games, one per folder |
 | `Media` | Game images |
-| `Music` | Background music (MP3, OGG, FLAC, WAV) |
+| `Music` | Music for the Music player app (MP3, OGG, FLAC, WAV); `Music/Menu` is the menu's background music |
 | `Saves` | Saves, one folder per emulator |
 
 Each game folder works once its emulator is installed from the [Store](Store); the console creates the folder if it is missing.
