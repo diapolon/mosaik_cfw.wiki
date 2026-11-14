@@ -22,6 +22,7 @@ Puoi copiare i file anche senza togliere la scheda: vedi [Trasferire file via Wi
 | `Apps` | [App](Giochi-Linux#app): programmi che non sono giochi, uno per cartella |
 | `Media` | Immagini dei giochi |
 | `Music` | Musica per l'app Lettore musicale (MP3, OGG, FLAC, WAV); `Music/Menu` è la musica di sottofondo del menu |
+| `Video` | Video per l'app Video (MP4, MKV, WebM, AVI, MOV), dalla 0.9.62 |
 | `Saves` | Salvataggi, una cartella per emulatore |
 
 Ogni cartella dei giochi funziona quando il suo emulatore è installato dallo [Store](Lo-Store); se la cartella manca la crea la console.

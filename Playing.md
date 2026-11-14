@@ -32,6 +32,7 @@ During an arcade or console game press **Menu**. The game pauses; **B** goes bac
 | Save state / Load state | Saves or loads the current slot (slot 1 unless you chose another one in Save states) |
 | Save states | The page with all the slots, below |
 | Disc | Changes disc in games on more than one disc (loaded with an `.m3u` file) |
+| Change for | From 0.9.62: **This game** or **All <console> games**. The rows below (and Filter settings, Game options, Controls) then change this game only, or every game of the console that has no choice of its own. Next to a value, *game* or *console* says where it comes from; without a word it comes from Settings. It goes back to **This game** each time you open a game |
 | Aspect ratio | **Original** keeps the game's proportions; **Integer pixels** makes every pixel the same size, for the sharpest picture, with black borders; **Full screen** stretches it to fill the screen |
 | Video filter | Sharp, Smooth, Scanlines, LCD grid, CRT; with the Shaders package from the Store (Store → Filters) also Sharp pixels, Curved CRT, CRT with glow |
 | Bezel | A frame around the game, below |
@@ -41,6 +42,7 @@ During an arcade or console game press **Menu**. The game pauses; **B** goes bac
 | Game options | The emulator's options for this game. In arcade games also the DIP switches (difficulty, lives, language) and the service menu. Some apply after **Restart** |
 | Controls | Which console button each game control uses |
 | Shortcuts | The list of combinations with Menu |
+| Like the other games / Like Settings | With **Change for: This game**, removes this game's choices, so it follows the console again; with **All <console> games**, removes the console's choices, so its games follow Settings (choices made for single games stay). Rotation, saves and states stay |
 | Restart | Starts the game again from the beginning; unsaved progress is lost |
 | Exit to menu | Back to the library |
 
@@ -112,5 +114,6 @@ Hold **Menu** and press: **R** saves, **L** loads (the slot in use), **R2** fast
 | `Saves/<console>/<game>.state`, `.2.state`, `.3.state`, `.auto.state` | Save states, with a `.png` preview |
 | `Saves/<console>/<game>.cfg` | Aspect ratio, filter, bezel, rotation, profile and controls of this game |
 | `Saves/<console>/<game>.opt` | Game options and DIP switches |
+| `System/console/<console>.cfg`, `.opt` | The choices made with **Change for: All <console> games** (from 0.9.62) |
 
-Deleting the `.cfg` brings the game back to the general settings. **Reset game** on the game page does the same without a computer.
+Deleting the `.cfg` brings the game back to the console's settings and then to the general ones. A game keeps only what you changed for it (from 0.9.62; older files are tidied up the first time). **Reset game** on the game page does the same without a computer.

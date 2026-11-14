@@ -42,6 +42,10 @@ From 0.9.53 the Apps folder also has **SD card space** (Experimental): it shows 
 
 From 0.9.57 the Apps folder also has **Diagnostics** (Experimental): one page with the state of the console (system, card, battery, processor and memory, Wi-Fi, controllers). **A** tests the Wi-Fi speed, **X** saves a report in `Arcade/Logs/diagnostica-<date>.txt` with the last lines of the logs, to attach to a bug report: network names, IP and MAC addresses are removed. Apps go to sleep and power off by themselves when left idle, like the menu (from 0.9.57, with the apps updated).
 
+From 0.9.62 the Apps folder also has **Video** (Experimental): it plays MP4, MKV, WebM, AVI and MOV files from the `Video` folder (copy them with **Transfer files**, by Wi-Fi), and resumes each video where you left it. **A** pauses, **Left/Right** skip 10 seconds, **L/R** one minute, **B** goes back to the list. 720p plays smoothly; 1080p works in H.264.
+
+Each app and Linux game says which Mosaik version it needs: if yours is older, the Store shows **Update the system first**, and the app tells you so if you start it anyway. **SD card space** works on every version.
+
 Apps and themes are packages like the emulators, with two differences: they have no games or saves, so there is no **Archive**, and **Delete** asks a single confirmation. A theme's picture is drawn in the colours of its variants; once installed you choose it in **Settings → Appearance → Theme**. If you delete the theme you are using, the console goes back to Tessera. Apps and themes show an update only when their version number changes.
 
 ![Themes in the Store](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/store-themes.png)

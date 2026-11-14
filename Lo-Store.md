@@ -42,6 +42,10 @@ Dalla 0.9.53 la cartella App ha anche **Spazio della SD** (Sperimentale): mostra
 
 Dalla 0.9.57 la cartella App ha anche **Diagnostica** (Sperimentale): una pagina con lo stato della console (sistema, scheda, batteria, processore e memoria, Wi-Fi, controller). **A** prova la velocità del Wi-Fi, **X** salva un rapporto in `Arcade/Logs/diagnostica-<data>.txt` con le ultime righe dei log, da allegare a una segnalazione: i nomi delle reti e gli indirizzi IP e MAC sono tolti. Le app si sospendono e si spengono da sole se lasciate ferme, come il menu (dalla 0.9.57, con le app aggiornate).
 
+Dalla 0.9.62 la cartella App ha anche **Video** (Sperimentale): riproduce i file MP4, MKV, WebM, AVI e MOV della cartella `Video` (copiali con **Trasferisci file**, via Wi-Fi) e riprende ogni video da dove l'avevi lasciato. **A** mette in pausa, **Sinistra/Destra** saltano di 10 secondi, **L/R** di un minuto, **B** torna all'elenco. Il 720p va fluido; il 1080p funziona in H.264.
+
+Ogni app e gioco Linux dice di quale versione di Mosaik ha bisogno: se la tua è più vecchia lo Store mostra **Aggiorna prima il sistema**, e l'app lo dice se la avvii lo stesso. **Spazio della SD** funziona su ogni versione.
+
 App e temi sono pacchetti come gli emulatori, con due differenze: non hanno giochi né salvataggi, quindi non c'è **Archivia**, ed **Elimina** chiede una sola conferma. L'immagine di un tema è disegnata nei colori delle sue varianti; una volta installato lo scegli in **Impostazioni → Aspetto → Tema**. Se elimini il tema che stai usando, la console torna a Tessera. App e temi propongono l'aggiornamento solo quando cambia il loro numero di versione.
 
 ![I temi nello Store](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/store-themes.png)

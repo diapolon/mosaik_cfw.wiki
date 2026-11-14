@@ -32,6 +32,7 @@ Durante un gioco arcade o di una console premi **Menu**. Il gioco va in pausa; *
 | Salva stato / Carica stato | Salva o carica lo slot in uso (lo slot 1, se non ne hai scelto un altro in Salvataggi) |
 | Salvataggi | La pagina con tutti gli slot, più sotto |
 | Disco | Cambia disco nei giochi su più dischi (caricati con un file `.m3u`) |
+| Cambia per | Dalla 0.9.62: **Questo gioco** o **Tutti i giochi <console>**. Le righe qui sotto (e Regolazioni del filtro, Opzioni del gioco, Comandi) cambiano allora solo questo gioco, oppure tutti i giochi della console che non hanno una scelta propria. Accanto a un valore, *gioco* o *console* dice da dove viene; senza scritta viene dalle Impostazioni. Torna su **Questo gioco** ogni volta che apri un gioco |
 | Proporzioni | **Originale** tiene le proporzioni del gioco; **Pixel interi** dà a ogni pixel la stessa misura, per l'immagine più nitida, con bordi neri; **Schermo intero** allarga il gioco a tutto lo schermo |
 | Filtro video | Nitido, Morbido, Scanline, Griglia LCD, CRT; con il pacchetto Shader dello Store (Store → Filtri) anche Pixel nitidi, CRT curvo, CRT con bagliore |
 | Cornice | Un'immagine intorno al gioco, più sotto |
@@ -41,6 +42,7 @@ Durante un gioco arcade o di una console premi **Menu**. Il gioco va in pausa; *
 | Opzioni del gioco | Le opzioni dell'emulatore per questo gioco. Nei giochi arcade anche i DIP switch (difficoltà, vite, lingua) e il menu di servizio. Alcune valgono dopo **Ricomincia** |
 | Comandi | Quale tasto della console usa ogni comando del gioco |
 | Scorciatoie | L'elenco delle combinazioni con Menu |
+| Come gli altri giochi / Come le Impostazioni | Con **Cambia per: Questo gioco** toglie le scelte di questo gioco, che torna a seguire la console; con **Tutti i giochi <console>** toglie le scelte della console, i cui giochi tornano alle Impostazioni (le scelte dei singoli giochi restano). Rotazione, salvataggi e stati restano |
 | Ricomincia | Fa ripartire il gioco dall'inizio; quello che non hai salvato si perde |
 | Esci al menu | Torna alla libreria |
 
@@ -112,5 +114,6 @@ Tieni premuto **Menu** e premi: **R** salva, **L** carica (lo slot in uso), **R2
 | `Saves/<console>/<gioco>.state`, `.2.state`, `.3.state`, `.auto.state` | Stati salvati, con un'anteprima `.png` |
 | `Saves/<console>/<gioco>.cfg` | Proporzioni, filtro, cornice, rotazione, profilo e comandi di questo gioco |
 | `Saves/<console>/<gioco>.opt` | Opzioni del gioco e DIP switch |
+| `System/console/<console>.cfg`, `.opt` | Le scelte fatte con **Cambia per: Tutti i giochi <console>** (dalla 0.9.62) |
 
-Cancellando il `.cfg` il gioco torna alle impostazioni generali. **Reimposta il gioco** nella scheda fa lo stesso senza computer.
+Cancellando il `.cfg` il gioco torna alle impostazioni della console e poi a quelle generali. Un gioco tiene solo quello che hai cambiato per lui (dalla 0.9.62; i file di prima si sistemano la prima volta). **Reimposta il gioco** nella scheda fa lo stesso senza computer.
