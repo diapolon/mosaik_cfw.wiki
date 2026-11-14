@@ -35,7 +35,7 @@ With the charger connected, the console could stay on a black screen after a res
 
 ## Only about 2 GB of space on a big card
 
-At its first start Mosaik expands its partition to the whole card. If the card still shows only about 2 GB, install **SD card space** from **Store → Apps** (from 0.9.53, works on every version with the Store) and open it from **Apps**: it shows the size of the card and of the partition, expands it with **A** (then power off and on again; your files stay), or tells you why it can't. Cards written from 0.9.53 also write the reason in `Arcade/Logs/sdgrow.txt`.
+At its first start Mosaik expands its partition to the whole card. If the card still shows only about 2 GB, install **SD card space** from **Store → Apps** (from 0.9.53, works on every version with the Store) and open it from **Apps**: it shows the size of the card and of the partition, expands it with **A** (then power off and on again; your files stay), or tells you why it can't. Use version **1.3** or newer of the app: it also fixes cards whose partition table already reaches the end of the card while the partition stayed small (before, it answered there was nothing to do). Cards written from 0.9.53 also write the reason in `Arcade/Logs/sdgrow.txt`; from 0.9.59 the first start checks the partition table and the file system before writing.
 
 ## The computer asks to format the card
 

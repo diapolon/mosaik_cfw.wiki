@@ -35,7 +35,7 @@ Col caricatore collegato, dopo un riavvio o uno spegnimento la console poteva re
 
 ## Solo 2 GB di spazio su una scheda grande
 
-Al primo avvio Mosaik allarga la sua partizione a tutta la scheda. Se la scheda mostra ancora solo 2 GB circa, installa **Spazio della SD** da **Store → App** (dalla 0.9.53, funziona su ogni versione con lo Store) e aprila da **App**: mostra quanto sono grandi la scheda e la partizione, la allarga con **A** (poi spegni e riaccendi; i file restano) o dice perché non si può. Le schede scritte dalla 0.9.53 scrivono il motivo anche in `Arcade/Logs/sdgrow.txt`.
+Al primo avvio Mosaik allarga la sua partizione a tutta la scheda. Se la scheda mostra ancora solo 2 GB circa, installa **Spazio della SD** da **Store → App** (dalla 0.9.53, funziona su ogni versione con lo Store) e aprila da **App**: mostra quanto sono grandi la scheda e la partizione, la allarga con **A** (poi spegni e riaccendi; i file restano) o dice perché non si può. Usa la versione **1.3** o più nuova dell'app: sistema anche le schede con la tabella delle partizioni che arriva già in fondo alla scheda mentre la partizione è rimasta piccola (prima rispondeva che non c'era niente da fare). Le schede scritte dalla 0.9.53 scrivono il motivo anche in `Arcade/Logs/sdgrow.txt`; dalla 0.9.59 il primo avvio controlla tabella e file system prima di scrivere.
 
 ## Il computer chiede di formattare la scheda
 

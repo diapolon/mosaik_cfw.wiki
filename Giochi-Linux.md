@@ -41,6 +41,10 @@ Arcade/Linux/MioGioco/
 | `env` | Variabili d'ambiente impostate prima di avviare il gioco. |
 | `keys` | Per i giochi che non leggono i controller: ogni tasto della console preme il tasto della tastiera indicato. |
 
+## Librerie che un gioco può usare
+
+Un gioco trova queste sulla console senza portarle: la libreria C (glibc 2.33), `libstdc++` (GCC 10), `libgcc_s`, `libm`, `libpthread`, `libdl`, `libz`, **SDL2** (2.30.8, con la grafica PowerVR e l'audio), `libEGL` e `libGLESv2` (OpenGL ES 2.0), `libasound`, `libudev`. Dalla 0.9.59 anche **SDL2_image**, **SDL2_mixer** e **SDL2_ttf** (PNG, JPG, OGG, MP3, FLAC, WAV, TTF). Il resto va dentro il programma o in una cartella `lib` del gioco, con `export LD_LIBRARY_PATH="$PWD/lib:$LD_LIBRARY_PATH"` in `launch.sh`.
+
 ## Durante il gioco
 
 Tieni premuto **Menu** per 1 secondo per il menu con riprendi, volume, luminosità ed esci. La sospensione con il tasto di accensione funziona anche qui.

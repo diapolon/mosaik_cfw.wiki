@@ -41,6 +41,10 @@ Arcade/Linux/MyGame/
 | `env` | Environment variables set before the game starts. |
 | `keys` | For games that don't read controllers: each console button presses the given keyboard key. |
 
+## Libraries a game can use
+
+A game finds these on the console without bringing them: the C library (glibc 2.33), `libstdc++` (GCC 10), `libgcc_s`, `libm`, `libpthread`, `libdl`, `libz`, **SDL2** (2.30.8, with the PowerVR graphics chip and sound), `libEGL` and `libGLESv2` (OpenGL ES 2.0), `libasound`, `libudev`. From 0.9.59 also **SDL2_image**, **SDL2_mixer** and **SDL2_ttf** (PNG, JPG, OGG, MP3, FLAC, WAV, TTF). Anything else goes inside the program or in a `lib` folder of the game, with `export LD_LIBRARY_PATH="$PWD/lib:$LD_LIBRARY_PATH"` in `launch.sh`.
+
 ## During the game
 
 Hold **Menu** for 1 second for the menu with resume, volume, brightness and exit. Sleep with the power button works here too.
