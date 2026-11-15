@@ -6,7 +6,8 @@ Settings open with **Start** and are organized in eight sections. How they look 
 
 | Option | Description |
 |---|---|
-| Brightness, Volume | Also apply in games. |
+| Brightness, Volume | Also apply in games. From 0.9.66 the 20 volume levels are equal steps, and headphones are recognised when plugged in and get their own, lower range. |
+| Channel test | From 0.9.66: a sound on the left, then on the right, with the side lit up. If the sound comes from the other side, tell us. |
 | Speaker at rest | Brick Pro: against the faint hiss at idle, switches the speaker amplifier off after 4 seconds without sound and back on at the next sound. Off (A) and Off (B) are two ways of doing it: tell us which one pops less. Default: always on. |
 | Music | Background music for the menu, from the files in the `Music/Menu` folder. Off by default (from 0.9.61): choose a volume to turn it on. A skips to the next track. After you listen to something in the Music player app, the menu stays silent until the next start. |
 | LEDs | Light effect: off, steady, breathing or pulse. On low battery they blink red. While charging the light is orange, and green when full. |

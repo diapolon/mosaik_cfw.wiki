@@ -6,7 +6,8 @@ Le impostazioni si aprono con **Start** e sono divise in otto sezioni. L'aspetto
 
 | Voce | Descrizione |
 |---|---|
-| Luminosità, Volume | Valgono anche nei giochi. |
+| Luminosità, Volume | Valgono anche nei giochi. Dalla 0.9.66 i 20 livelli del volume sono passi uguali, e le cuffie vengono riconosciute quando le colleghi e hanno un intervallo proprio, più basso. |
+| Prova dei canali | Dalla 0.9.66: un suono a sinistra, poi a destra, con il lato acceso. Se il suono arriva dall'altro lato, diccelo. |
 | Altoparlante a riposo | Brick Pro: contro il leggero fruscio a riposo, spegne l'amplificatore dell'altoparlante dopo 4 secondi senza suoni e lo riaccende al primo suono. Spento (A) e Spento (B) sono due modi di farlo: dicci quale schiocca meno. Normalmente: sempre acceso. |
 | Musica | Musica di sottofondo del menu, dai file nella cartella `Music/Menu`. Spenta di partenza (dalla 0.9.61): scegli un volume per accenderla. A passa al brano successivo. Dopo aver ascoltato qualcosa nell'app Lettore musicale, il menu resta in silenzio fino alla prossima accensione. |
 | LED | Effetto delle luci: spente, fisse, respiro o pulsazione. A batteria scarica lampeggiano in rosso. In carica la luce è arancione, verde a carica completa. |
