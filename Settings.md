@@ -53,7 +53,7 @@ Settings open with **Start** and are organized in eight sections. How they look 
 
 | Option | Description |
 |---|---|
-| Battery | From 0.9.64: charge over the last hours as a chart and the time left, estimated after about a quarter of an hour on battery. |
+| Battery | From 0.9.64: charge over the last hours as a chart and the time left, estimated after about a quarter of an hour of use on battery (sleep does not count). From 0.9.65 also the last sleep and how much charge it cost, drawn as a thin grey line. |
 | Wi-Fi | Turns Wi-Fi on or off. When it is on, the console connects about 15 seconds after power-on. |
 | Wi-Fi networks | Shows the networks to connect to. |
 | Automatic time | From 0.9.64, on by default: with Wi-Fi connected the console gets the exact time from the internet, once per power on. |

@@ -53,7 +53,7 @@ Le impostazioni si aprono con **Start** e sono divise in otto sezioni. L'aspetto
 
 | Voce | Descrizione |
 |---|---|
-| Batteria | Dalla 0.9.64: la carica delle ultime ore in un grafico e il tempo rimasto, stimato dopo circa un quarto d'ora a batteria. |
+| Batteria | Dalla 0.9.64: la carica delle ultime ore in un grafico e il tempo rimasto, stimato dopo circa un quarto d'ora di uso a batteria (la sospensione non conta). Dalla 0.9.65 anche l'ultima sospensione e quanta carica è costata, disegnata come una linea grigia sottile. |
 | Wi-Fi | Accende o spegne il Wi-Fi. Se è acceso, dopo l'accensione della console si collega in circa 15 secondi. |
 | Reti Wi-Fi | Mostra le reti a cui collegarsi. |
 | Ora automatica | Dalla 0.9.64, accesa di partenza: con il Wi-Fi collegato la console prende l'ora esatta da internet, una volta per accensione. |
