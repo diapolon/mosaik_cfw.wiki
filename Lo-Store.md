@@ -84,6 +84,7 @@ Con un sistema più vecchio della 0.9.37 le serie compaiono tra le console e nei
 | Console | Beetle NeoPop | Neo Geo Pocket |
 | Console | PCSX ReARMed | PlayStation |
 | Console | Deadcast | Dreamcast, solo Brick Pro (sulla Smart Pro lo schermo resta nero; dalla 0.9.67 lo Store lì non lo mostra) |
+| Console | Flycast | Dreamcast sulla Smart Pro, **sperimentale**, richiede il sistema 0.9.67: stessi giochi, BIOS e cartella `Roms/DC` di Deadcast; **Menu** apre il menu di Flycast, da cui si esce dal gioco. Impostazioni e memory card stanno in `Saves/dc/flycast` |
 | Console | Genesis Plus GX | anche Sega CD / Mega-CD (BIOS `bios_CD_U.bin`, `bios_CD_E.bin` o `bios_CD_J.bin`) |
 | Console | Beetle PCE Fast | anche PC Engine CD (BIOS `syscard3.pce`) |
 | Console | Stella 2014 | Atari 2600 |

@@ -84,6 +84,7 @@ On a system older than 0.9.37 the sets appear among the consoles and are not use
 | Consoles | Beetle NeoPop | Neo Geo Pocket |
 | Consoles | PCSX ReARMed | PlayStation |
 | Consoles | Deadcast | Dreamcast, Brick Pro only (on the Smart Pro the screen stays black; from 0.9.67 the Store does not show it there) |
+| Consoles | Flycast | Dreamcast on the Smart Pro, **experimental**, needs system 0.9.67: same games, BIOS and `Roms/DC` folder as Deadcast; **Menu** opens Flycast's own menu, quit the game from there. Its settings and memory cards are in `Saves/dc/flycast` |
 | Consoles | Genesis Plus GX | also Sega CD / Mega-CD (BIOS `bios_CD_U.bin`, `bios_CD_E.bin` or `bios_CD_J.bin`) |
 | Consoles | Beetle PCE Fast | also PC Engine CD (BIOS `syscard3.pce`) |
 | Consoles | Stella 2014 | Atari 2600 |
