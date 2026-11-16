@@ -26,7 +26,7 @@ Fino alla 0.9.66 gli stessi stati erano scritti come etichette (**Aggiornamento*
 
 Dalla 0.9.45 lo Store è lo stesso sui canali Stabile e Sviluppo del sistema, e i pacchetti nuovi arrivano senza aggiornare il sistema. Un pacchetto con la beuta arancione (l'etichetta **Sperimentale** fino alla 0.9.66) si installa, ma non è ancora provato sulle console (oggi quasi tutti; provati sulle console: FinalBurn Neo, MAME 2003-Plus, Snes9x, Genesis Plus GX e, sulla Brick Pro, Deadcast); la sua scheda lo dice sopra il pulsante Installa. I pacchetti confermati su una console mostrano **Provato su** con il modello. Un pacchetto che chiede un sistema più nuovo risponde **Aggiorna prima il sistema**. Un pacchetto che funziona solo su un modello non compare proprio sull'altro (dalla 0.9.67): oggi Deadcast, l'emulatore del Dreamcast, si vede solo sulla Brick Pro, e Flycast solo sulla Smart Pro.
 
-## Installare, aggiornare, archiviare, eliminare
+## Installare, aggiornare, eliminare
 
 Premi **A** su un emulatore per la sua pagina (a schermo intero dalla 0.9.67): le console che fa giocare, versione, versione installata, misura da scaricare e spazio sulla scheda, stato e modelli su cui è provato. Alcuni pacchetti, come i temi, hanno delle immagini: **L/R** le mostrano.
 
@@ -35,10 +35,10 @@ Premi **A** su un emulatore per la sua pagina (a schermo intero dalla 0.9.67): l
 I pulsanti dipendono dallo stato:
 
 - **Installa** / **Aggiorna**: scarica il pacchetto e lo installa. **B** ferma lo scaricamento.
-- **Archivia**: toglie solo l'emulatore. Giochi, salvataggi e immagini restano, come archiviare un gioco sulla Switch: **Scarica di nuovo** lo riporta con tutto com'era.
-- **Elimina**: toglie l'emulatore **e** i giochi, i salvataggi e le immagini delle sue console. I BIOS non vengono mai cancellati.
+- **Elimina** (dalla 0.9.68): scegli cosa togliere, con lo spazio che occupa ogni cosa: l'**Emulatore**, **Salvataggi e dati** (salvataggi, stati salvati e impostazioni dei singoli giochi) e **ROM e immagini**. All'inizio è spuntato solo l'emulatore. Senza l'emulatore ma con giochi o salvataggi rimasti il pacchetto è **archiviato**: **Scarica di nuovo** lo riporta con tutto com'era. I BIOS non vengono mai cancellati.
+- Fino alla 0.9.67 i pulsanti sono due: **Archivia** (solo l'emulatore) ed **Elimina** (l'emulatore con giochi, salvataggi e immagini).
 
-Prima di archiviare o eliminare, la console mostra cosa si toglie e cosa resta, con il numero dei giochi e la loro misura, i salvataggi e le immagini. **Elimina** chiede poi un'ultima conferma: tieni premuto **A** su Elimina per 3 secondi. Giochi e salvataggi eliminati non si possono recuperare: nel dubbio [fai prima un backup](Wi-Fi-e-aggiornamenti#backup-e-ripristino).
+Qualunque cosa scegli, **Elimina** chiede poi un'ultima conferma: tieni premuto **A** su Elimina per 3 secondi (fino alla 0.9.67 la console mostra prima cosa si toglie e cosa resta, e solo Elimina chiede di tenere premuto A). Giochi e salvataggi eliminati non si possono recuperare: nel dubbio [fai prima un backup](Wi-Fi-e-aggiornamenti#backup-e-ripristino).
 
 ## App e temi
 
@@ -56,7 +56,7 @@ Dalla 0.9.62 la cartella App ha anche **Video** (Sperimentale): riproduce i file
 
 Ogni app e gioco Linux dice di quale versione di Mosaik ha bisogno: se la tua è più vecchia lo Store mostra **Aggiorna prima il sistema**, e l'app lo dice se la avvii lo stesso. **Spazio della SD** funziona su ogni versione.
 
-App e temi sono pacchetti come gli emulatori, con due differenze: non hanno giochi né salvataggi, quindi non c'è **Archivia**, ed **Elimina** chiede una sola conferma. L'immagine di un tema è disegnata nei colori delle sue varianti; una volta installato lo scegli in **Impostazioni → Aspetto → Tema**. Se elimini il tema che stai usando, la console torna a Tessera. App e temi propongono l'aggiornamento solo quando cambia il loro numero di versione.
+App e temi sono pacchetti come gli emulatori, con due differenze: non hanno giochi né salvataggi, quindi **Elimina** non ha niente da scegliere e chiede una sola conferma. L'immagine di un tema è disegnata nei colori delle sue varianti; una volta installato lo scegli in **Impostazioni → Aspetto → Tema**. Se elimini il tema che stai usando, la console torna a Tessera. App e temi propongono l'aggiornamento solo quando cambia il loro numero di versione.
 
 ![I temi nello Store](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/store-themes.png)
 
@@ -64,7 +64,7 @@ Puoi anche creare un tema tuo: vedi [Temi](Temi).
 
 ## Cornici
 
-La cartella **Cornici** (dalla 0.9.37) ha serie di cornici disegnate intorno al gioco: **Portatili**, **Televisore** e **Sala giochi**. Come i temi non hanno Archivia e si aggiornano solo quando cambia la loro versione. Una volta installate, accendile in **Impostazioni → Giochi → Cornici dei giochi**, o per un solo gioco dal menu di gioco. Aggiungono solo file che si chiamano `_mosaik` in `Arcade/Bezels/<console>`, quindi le tue cornici restano come sono e vengono prima di quelle dello Store: vedi [Giocare](Giocare#cornici).
+La cartella **Cornici** (dalla 0.9.37) ha serie di cornici disegnate intorno al gioco: **Portatili**, **Televisore** e **Sala giochi**. Come i temi si tolgono con una sola conferma e si aggiornano solo quando cambia la loro versione. Una volta installate, accendile in **Impostazioni → Giochi → Cornici dei giochi**, o per un solo gioco dal menu di gioco. Aggiungono solo file che si chiamano `_mosaik` in `Arcade/Bezels/<console>`, quindi le tue cornici restano come sono e vengono prima di quelle dello Store: vedi [Giocare](Giocare#cornici).
 
 La cartella **Filtri** (dalla 0.9.51) ha il pacchetto **Shader**: **Pixel nitidi**, **CRT curvo** e **CRT con bagliore**, i filtri che usano la grafica della console. Nel sistema restano Nitido, Morbido, Scanline, Griglia LCD e CRT. Su una scheda aggiornata da una versione precedente gli shader ci sono già, e lo Store mostra il pacchetto da aggiornare. Togliendo il pacchetto mentre si usa uno dei suoi filtri, il filtro torna Nitido.
 

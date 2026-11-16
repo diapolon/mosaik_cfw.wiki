@@ -26,7 +26,7 @@ Up to 0.9.66 the same states were written as labels (**Update**, **Archived**, *
 
 From 0.9.45 the Store is the same on the Stable and Development system channels, and new packages arrive without a system update. A package with the orange flask (the **Experimental** label up to 0.9.66) installs, but has not been tried on the consoles yet (today most emulators; tested on the consoles: FinalBurn Neo, MAME 2003-Plus, Snes9x, Genesis Plus GX and, on the Brick Pro, Deadcast); its page says so above the Install button. Packages confirmed on a console show **Tested on** with the model. A package that needs a newer system answers **Update the system first**. A package that works only on one model is not shown on the other at all (from 0.9.67): today Deadcast, the Dreamcast emulator, appears only on the Brick Pro, and Flycast only on the Smart Pro.
 
-## Installing, updating, archiving, deleting
+## Installing, updating, deleting
 
 Press **A** on an emulator for its page (a full page from 0.9.67): the consoles it plays, version, installed version, download size and space on the card, state and the models it was tried on. Some packages, like the themes, have pictures: **L/R** show them.
 
@@ -35,10 +35,10 @@ Press **A** on an emulator for its page (a full page from 0.9.67): the consoles 
 The buttons depend on its state:
 
 - **Install** / **Update**: downloads the package and installs it. Press **B** to stop a download.
-- **Archive**: removes only the emulator. Games, saves and images stay, like archiving a game on the Switch: **Download again** brings it back with everything as before.
-- **Delete**: removes the emulator **and** the games, saves and images of its consoles. BIOS files are never deleted.
+- **Delete** (from 0.9.68): you choose what to remove, with how much space each takes: the **Emulator**, **Saves and data** (saves, save states and the settings of single games) and **ROMs and images**. At first only the emulator is ticked. Without the emulator but with games or saves left, the package is **archived**: **Download again** brings it back with everything as before. BIOS files are never deleted.
+- Up to 0.9.67 there are two buttons: **Archive** (only the emulator) and **Delete** (the emulator with games, saves and images).
 
-Before archiving or deleting, the console shows what is removed and what is kept, with the number of games and their size, saves and images. **Delete** then asks for a last confirmation: hold **A** on Delete for 3 seconds. Deleted games and saves can't be recovered: [make a backup](Wi-Fi-and-updates#backup-and-restore) first if in doubt.
+Whatever you choose, **Delete** then asks for a last confirmation: hold **A** on Delete for 3 seconds (up to 0.9.67 the console first shows what is removed and what is kept, and only Delete asks to hold A). Deleted games and saves can't be recovered: [make a backup](Wi-Fi-and-updates#backup-and-restore) first if in doubt.
 
 ## Apps and themes
 
@@ -56,7 +56,7 @@ From 0.9.62 the Apps folder also has **Video** (Experimental): it plays MP4, MKV
 
 Each app and Linux game says which Mosaik version it needs: if yours is older, the Store shows **Update the system first**, and the app tells you so if you start it anyway. **SD card space** works on every version.
 
-Apps and themes are packages like the emulators, with two differences: they have no games or saves, so there is no **Archive**, and **Delete** asks a single confirmation. A theme's picture is drawn in the colours of its variants; once installed you choose it in **Settings → Appearance → Theme**. If you delete the theme you are using, the console goes back to Tessera. Apps and themes show an update only when their version number changes.
+Apps and themes are packages like the emulators, with two differences: they have no games or saves, so **Delete** has nothing to choose and asks a single confirmation. A theme's picture is drawn in the colours of its variants; once installed you choose it in **Settings → Appearance → Theme**. If you delete the theme you are using, the console goes back to Tessera. Apps and themes show an update only when their version number changes.
 
 ![Themes in the Store](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/store-themes.png)
 
@@ -64,7 +64,7 @@ You can also make your own theme: see [Themes](Themes).
 
 ## Bezels
 
-The **Bezels** folder (from 0.9.37) has sets of frames drawn around the game: **Handhelds**, **Television** and **Arcade**. Like themes, they have no Archive and update only when their version changes. Once installed, turn them on in **Settings → Games → Game bezels**, or for one game from the in-game menu. They only add files named `_mosaik` in `Arcade/Bezels/<console>`, so your own bezels stay as they are and win over the Store ones: see [Playing](Playing#bezels).
+The **Bezels** folder (from 0.9.37) has sets of frames drawn around the game: **Handhelds**, **Television** and **Arcade**. Like themes, they are removed with a single confirmation and update only when their version changes. Once installed, turn them on in **Settings → Games → Game bezels**, or for one game from the in-game menu. They only add files named `_mosaik` in `Arcade/Bezels/<console>`, so your own bezels stay as they are and win over the Store ones: see [Playing](Playing#bezels).
 
 The **Filters** folder (from 0.9.51) has the **Shaders** package: **Sharp pixels**, **Curved CRT** and **CRT with glow**, the filters that use the console's graphics chip. The system keeps Sharp, Smooth, Scanlines, LCD grid and CRT. On a card updated from an earlier version the shaders are already there, and the Store shows the package to update. Removing the package while one of its filters is in use sets the filter back to Sharp.
 
