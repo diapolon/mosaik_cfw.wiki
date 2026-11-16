@@ -2,7 +2,7 @@
 
 | Tasto | Cosa fa |
 |---|---|
-| Accensione, breve | Chiede se sospendere (dalla versione 0.9.3; prima sospende subito), anche durante un gioco: conferma con A o premendo di nuovo. Un'altra pressione risveglia la console e il gioco riprende da dove era. |
+| Accensione, breve | Dalla 0.9.70 una finestra con **Annulla**, **Sospendi**, **Riavvia** e **Spegni**, da ogni parte: nel menu, nei giochi (Riavvia e Spegni salvano prima la partita), nei giochi Linux e nelle app; Sospendi è già scelto, e premendo di nuovo il tasto si sospende. Deadcast, Flycast, PPSSPP e N64 sospendono ancora subito. Fino alla 0.9.69 chiede solo se sospendere. Un'altra pressione risveglia la console e il gioco riprende da dove era. |
 | Accensione, tenuto | Dopo un paio di secondi chiede se spegnere o riavviare. Durante un gioco salva la partita e spegne. |
 | Volume + / − | Regolano il volume, con una barra a schermo anche in gioco. |
 

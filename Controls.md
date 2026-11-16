@@ -2,7 +2,7 @@
 
 | Button | What it does |
 |---|---|
-| Power, short press | Asks whether to sleep (from version 0.9.3; before that it sleeps right away), even during a game: confirm with A or by pressing again. One more press wakes the console and the game continues where it was. |
+| Power, short press | From 0.9.70 a window with **Cancel**, **Sleep**, **Restart** and **Power off**, everywhere: in the menu, in games (Restart and Power off save the game first), in Linux games and apps; Sleep is already selected, and pressing power again sleeps. Deadcast, Flycast, PPSSPP and N64 still sleep right away. Up to 0.9.69 it only asks whether to sleep. One more press wakes the console and the game continues where it was. |
 | Power, held | After a couple of seconds it asks whether to power off or restart. During a game it saves and powers off. |
 | Volume + / − | Change the volume, with an on-screen bar even in games. |
 
