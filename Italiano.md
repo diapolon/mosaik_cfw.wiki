@@ -14,7 +14,7 @@ Mosaik è gratis e resterà gratis. Se ti piace, puoi aiutarne lo sviluppo con u
 
 ## Emulatori
 
-Ogni emulatore è un pacchetto da installare dallo [Store](Lo-Store) (dalla versione 0.9.20). Tutti tranne Deadcast sono core libretro, caricati dal programma di Mosaik.
+Ogni emulatore è un pacchetto da installare dallo [Store](Lo-Store) (dalla versione 0.9.20). Quasi tutti sono core libretro, caricati dal programma di Mosaik; Deadcast, Flycast, PPSSPP e Mupen64Plus sono programmi a sé.
 
 | Emulatore | Versione | Sistemi | Cartella | ROM |
 |---|---|---|---|---|
@@ -29,7 +29,8 @@ Ogni emulatore è un pacchetto da installare dallo [Store](Lo-Store) (dalla vers
 | mGBA | commit [7a12d6d](https://github.com/libretro/mgba/tree/7a12d6d4b9acb14c0ae62c9166b6a2f3d08007f6) | Game Boy Advance | `Arcade/Roms/GBA` | No-Intro o GoodTools, zippate o no |
 | Beetle NeoPop | commit [a50d5ac](https://github.com/libretro/beetle-ngp-libretro/tree/a50d5ac288a81f2104ddf43195a4efdd15c72227) | Neo Geo Pocket, Neo Geo Pocket Color | `Arcade/Roms/NGP` | No-Intro o GoodTools, zippate o no |
 | PCSX ReARMed | commit [7b0e8f8](https://github.com/libretro/pcsx_rearmed/tree/7b0e8f8fadfbce3d170d195b9d9eecaabfa08c8e) | PlayStation | `Arcade/Roms/PS` | `.chd` (consigliato), `.cue` con i `.bin`, `.pbp`; `.m3u` per più dischi |
-| [Deadcast](https://github.com/tyrannotorus/emulator-dreamcast-deadcast) | 1.2.5, basato su Flycast | Dreamcast (provato sulla Brick Pro) | `Arcade/Roms/DC` | `.chd` (consigliato), `.gdi`, `.cdi`; `.m3u` per più dischi |
+| [Deadcast](https://github.com/tyrannotorus/emulator-dreamcast-deadcast) | 1.2.5, basato su Flycast | Dreamcast, solo Brick Pro | `Arcade/Roms/DC` | `.chd` (consigliato), `.gdi`, `.cdi`; `.m3u` per più dischi |
+| [Flycast](https://github.com/flyinghead/flycast) | sperimentale, dalla 0.9.67 | Dreamcast sulla Smart Pro | `Arcade/Roms/DC` | `.chd` (consigliato), `.gdi`, `.cdi`, `.cue`; `.m3u` per più dischi |
 | ScummVM | 2026.4.0 | Avventure punta e clicca (Computer nello Store dalla 0.9.37) | `Arcade/Roms/SCUMMVM`, una cartella per gioco | I file originali del gioco |
 | Stella 2014, ProSystem, Gearcoleco, FreeIntv, Handy, Beetle WonderSwan, PokeMini, Beetle VB | dalla 0.9.34 | Atari 2600, Atari 7800, ColecoVision, Intellivision, Lynx, WonderSwan (Color), Pokémon mini, Virtual Boy | `Arcade/Roms/A2600`, `A7800`, `COLECO`, `INTV`, `LYNX`, `WS`, `WSC`, `POKEMINI`, `VB` | I BIOS sono nello [Store](Lo-Store) |
 | PPSSPP | 1.20.4 | PlayStation Portable | `Arcade/Roms/PSP` | `.iso`, `.cso`, `.chd`, `.pbp` |
@@ -45,7 +46,7 @@ Gli emulatori originali TrimUI e RetroArch non sono inclusi.
 ## Guide
 
 - [Installazione](Installazione): Scrivere l'immagine sulla microSD e fare la prima accensione.
-- [Lo Store](Lo-Store): Installare, aggiornare, archiviare ed eliminare gli emulatori.
+- [Lo Store](Lo-Store): Installare, aggiornare, archiviare ed eliminare gli emulatori, le app, i giochi Linux, i temi, le cornici e i filtri.
 - [Temi](Temi): Creare un tema, caricarlo, condividerlo nello Store.
 - [Caricare i giochi](Caricare-i-giochi): Dove mettere ROM, BIOS, immagini e musica, per arcade e console.
 - [Comandi](Comandi): I tasti nel launcher, nei giochi e nei menu.

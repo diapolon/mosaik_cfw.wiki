@@ -19,11 +19,11 @@
 | Menu | Pannello rapido (dalla 0.9.56): batteria, temperatura, tempo di gioco, Wi-Fi, altoparlante, LED, musica, cattura, sospendi, riavvia, spegni, luminosità e volume |
 | L / R | Cambiano scheda in libreria |
 
-Il primo pulsante della schermata iniziale apre **Piattaforme**: un disegno per ogni emulatore, più Linux, preferiti e collezioni. A apre la libreria, B dalla libreria torna a Piattaforme, X scarica le immagini di quell'emulatore (dalla 0.9.38). Gli emulatori arrivano dallo [Store](Lo-Store): il suo pulsante è anche nella schermata iniziale.
+Il primo pulsante della schermata iniziale apre **Piattaforme**: un disegno per ogni emulatore, più Linux, preferiti e collezioni. A apre la libreria, B dalla libreria torna a Piattaforme, X scarica le immagini di quell'emulatore (dalla 0.9.38), **Y** apre le **Opzioni** della console: proporzioni, filtro, cornice e processore per tutti i suoi giochi (dalla 0.9.63). La prima voce di ogni lista di giochi è **Gioco a caso** (dalla 0.9.64). Gli emulatori arrivano dallo [Store](Lo-Store): il suo pulsante è anche nella schermata iniziale.
 
 ## Nei giochi arcade e per console
 
-Premi **Menu** per aprire il menu del gioco: riprendi, salva e carica stato, proporzioni, filtro video, cornice, rotazione dello schermo, profilo CPU, opzioni del gioco, comandi, ricomincia, esci. Per uscire dal gioco scegli **Esci al menu**.
+Premi **Menu** per aprire il menu del gioco: riprendi, cambia gioco, salva e carica stato, cambia per (questo gioco o tutta la console), proporzioni, filtro video, cornice, rotazione dello schermo, profilo CPU, opzioni del gioco, comandi, ricomincia, esci. Per uscire dal gioco scegli **Esci al menu**.
 
 ### Tasti rapidi (tieni premuto Menu)
 
@@ -40,7 +40,7 @@ Dalla voce **Comandi** del menu puoi scegliere quale tasto della console usa ogn
 
 ## Nei giochi Dreamcast
 
-**Menu** apre il menu di Deadcast: stati salvati, opzioni e uscita. Esci sempre da lì, così i salvataggi della memory card vengono scritti. Una pressione breve dell'accensione sospende, tenerlo premuto spegne.
+Sulla Brick Pro il Dreamcast gira con Deadcast: **Menu** apre il menu di Deadcast, con stati salvati, opzioni e uscita. Sulla Smart Pro gira con Flycast (sperimentale, dalla 0.9.67): **Menu** apre il menu di Flycast. Esci sempre dal gioco dal menu dell'emulatore, così i salvataggi della memory card vengono scritti: lì il menu di gioco di Mosaik non c'è. Una pressione breve dell'accensione sospende, tenerlo premuto spegne.
 
 ## Levette analogiche
 

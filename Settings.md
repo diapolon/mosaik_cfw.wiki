@@ -17,12 +17,11 @@ Settings open with **Start** and are organized in eight sections. How they look 
 
 | Option | Description |
 |---|---|
-| Theme | Tessera, Cabinato or Onda, plus the themes installed from the [Store](Store). Each one changes the home screen, the library, the game page and the settings. From 0.9.63 each theme remembers its variant, thumbnails per row and home covers. |
+| Theme | Tessera, plus the themes installed from the [Store](Store) (Cabinato, Onda, Cover, Starry…). Each one changes the home screen, the library, the game page and the settings. From 0.9.63 each theme remembers its variant and home covers. |
 | Theme variant | The color scheme. Tessera: Coral, Sage, Night and more; Cabinato: Phosphor, Cobalt, Ruby and more. |
 | Language | Italian, English, German, Spanish, French and Portuguese. |
-| Thumbnails per row | How many covers each library row shows. |
 | Home covers | Size of the covers, in carousel themes. |
-| Reset theme | From 0.9.63: variant, thumbnails per row and home covers of the current theme as it was installed. |
+| Reset theme | From 0.9.63: variant and home covers of the current theme as it was installed. |
 | Box art as cover | For console games, shows the box as the cover, once it has been downloaded, instead of the screenshot. On by default. |
 | Screensaver | Your games' screenshots or a blank screen, after 2 or 5 minutes. |
 
@@ -74,10 +73,9 @@ Settings open with **Start** and are organized in eight sections. How they look 
 
 | Option | Description |
 |---|---|
-| Store | Up to 0.9.48; from 0.9.49 open it with the **Store** button on the home screen. See [Store](Store). |
 | Transfer files | Manage the card's files from a computer or phone over Wi-Fi, and make or restore a backup. See [Wi-Fi and updates](Wi-Fi-and-updates#transferring-files-over-wi-fi). |
-| Reset settings | Settings, lists, collections and Wi-Fi networks back to new; games, saves and play time stay. Asks twice, then restarts with the first-run screens. |
-| Erase everything | Also erases ROMs, BIOS files, saves, images, music, Linux games and apps, like a freshly written card; the system, emulators, themes and stick calibration stay. Asks three times: the last time hold A for 3 seconds. |
+| Reset settings | Settings, lists, collections and Wi-Fi networks back to new, and from 0.9.68 also the settings of each console; games, saves and play time stay. Asks twice, then restarts with the first-run screens. |
+| Erase everything | Also erases ROMs, BIOS files, saves, images, music, videos, and the Linux games and apps you copied yourself, like a freshly written card. The system, emulators, apps and Linux games from the Store, themes, bezels, filters and stick calibration stay (Linux games from the Store are kept from 0.9.68). Asks three times: the last time hold A for 3 seconds. |
 
 ## Updates
 
@@ -88,13 +86,14 @@ Settings open with **Start** and are organized in eight sections. How they look 
 | Update notice | Once a day, when Wi-Fi is connected, checks for a new version and shows a notice on the home screen. It doesn't download anything. |
 | Diagnostic log | Off by default. Turn it on to track down a problem: it writes to `Arcade/Logs`, fully from the next start. |
 | About | Space on the card and what uses it; at the bottom the version and the boot area generation, with a notice when some fixes need [writing the card again](Installation#writing-the-card-again-without-losing-anything). |
+| Support Mosaik | A PayPal donation to help development: shows a QR code. Also with **Y** on the first settings page. |
 
 Sleep, restart and power off are on the home screen.
 
 ## Per-game settings
 
-From the in-game menu you can change aspect ratio, filter, bezel, rotation, CPU profile, options and controls for that game only. With the CPU profile on Automatic the game uses the general profile; Minimum and Power saving use less power, but heavy games may slow down. When a game has its own profile, a short message says so when it starts.
+From the in-game menu you can change aspect ratio, filter, bezel, rotation, CPU profile, options and controls for that game only. With **Change for** in the same menu, or **Y** (**Options**) on a console in **Platforms**, the same choices apply to all the games of that console: see [Playing](Playing#the-in-game-menu). With the CPU profile on Automatic the game uses the general profile; Minimum and Power saving use less power, but heavy games may slow down. When a game has its own profile, a short message says so when it starts.
 
 To bring a game back to how it was the first time, open its details page, press **X** and choose **Reset game**. It clears that game's settings, DIP switches and high scores. Save states and battery saves are deleted only if you confirm it separately.
 
-**Saves** in the in-game menu is a page with three slots, each with a preview and the time it was saved, plus the automatic save and its previous copy: A loads, X saves. When you load a slot, the current game stays in the automatic save. The game page shows which slots are used.
+**Save states** in the in-game menu is a page with three slots, each with a preview and the time it was saved, plus the automatic save and its previous copy: A loads, X saves. When you load a slot, the current game stays in the automatic save. The game page shows which slots are used.

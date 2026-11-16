@@ -23,7 +23,7 @@ Puoi copiare i file anche senza togliere la scheda: vedi [Trasferire file via Wi
 | `Media` | Immagini dei giochi |
 | `Music` | Musica per l'app Lettore musicale (MP3, OGG, FLAC, WAV); `Music/Menu` è la musica di sottofondo del menu |
 | `Video` | Video per l'app Video (MP4, MKV, WebM, AVI, MOV), dalla 0.9.62 |
-| `Saves` | Salvataggi, una cartella per emulatore |
+| `Saves` | Salvataggi, una cartella per console (`Saves/gb`, `Saves/snes`…) |
 
 Ogni cartella dei giochi funziona quando il suo emulatore è installato dallo [Store](Lo-Store); se la cartella manca la crea la console.
 
@@ -43,7 +43,7 @@ La cartella `Arcade` è uguale per i due modelli: ROM e salvataggi si possono sp
 
 **PlayStation:** dischi in `.chd` (consigliato: un file per disco, più piccolo), `.cue` con i suoi `.bin`, oppure `.pbp`. Per un gioco su più dischi, scrivi nella stessa cartella un file `.m3u` con il nome di ogni disco su una riga: in elenco compare solo il `.m3u`, e **Disco** nel menu di gioco cambia disco. Un BIOS PlayStation (`scph5501.bin`, `scph1001.bin`…) in `Bios` è facoltativo: senza, l'emulatore usa il suo, che fa partire la maggior parte dei giochi. I giochi ricevono un DualShock, così quelli che usano le levette analogiche le leggono.
 
-**Dreamcast:** dischi in `.chd` (consigliato), `.gdi` con i file delle tracce, `.cdi`, oppure un `.m3u` per più dischi; il BIOS `dc_boot.bin` va in `Bios/dc`. Il Dreamcast gira con Deadcast, che ha un menu suo: si apre con **Menu**, ed è da lì che si esce sempre dal gioco, così i salvataggi della memory card vengono scritti. Impostazioni, memory card e stati salvati stanno in `Saves/dc`. Una pressione breve dell'accensione sospende, tenerlo premuto spegne. Per ora solo sulla Brick Pro: sulla Smart Pro lo schermo resta nero, e dalla 0.9.67 lo Store lì non lo propone.
+**Dreamcast:** dischi in `.chd` (consigliato), `.gdi` con i file delle tracce, `.cdi`, oppure un `.m3u` per più dischi; il BIOS `dc_boot.bin` va in `Bios/dc`. Sulla Brick Pro il Dreamcast gira con Deadcast, che ha un menu suo: si apre con **Menu**, ed è da lì che si esce sempre dal gioco, così i salvataggi della memory card vengono scritti. Impostazioni, memory card e stati salvati stanno in `Saves/dc`. Una pressione breve dell'accensione sospende, tenerlo premuto spegne. Sulla Smart Pro, dalla 0.9.67, lo Store propone invece Flycast (sperimentale): stessi giochi e cartella `Roms/DC`, anche `.cue`; BIOS in `Bios/dc` o `Bios` (senza `dc_boot.bin` usa il suo); **Menu** apre il menu di Flycast, da cui si esce; impostazioni e memory card in `Saves/dc/flycast`.
 
 ## Salvataggi a batteria
 
@@ -73,6 +73,7 @@ Se cancelli dei giochi, **Pulisci immagini** elimina le immagini che non servono
 ![La finestra dei filtri della libreria](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/filters.png)
 
 - In libreria, **Select** apre ricerca, genere, collezione e ordinamento.
+- La prima voce di ogni lista di giochi è **Gioco a caso** (dalla 0.9.64): **A** sceglie uno dei giochi mostrati.
 - **Y** aggiunge un gioco ai preferiti.
 - Nella scheda del gioco, **X** apre le collezioni e il cambio di genere.
 - Dalla 0.9.55 ci sono anche quattro collezioni che si riempiono da sole, accanto alle tue: **Da finire** (giochi con un salvataggio automatico giocati negli ultimi 30 giorni), **Partite brevi** (di solito meno di 10 minuti a partita), **Due giocatori** (dai dati di Scarica immagini) e **Mai giocati**. Compaiono solo se hanno qualche gioco.

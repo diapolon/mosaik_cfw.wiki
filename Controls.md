@@ -19,11 +19,11 @@
 | Menu | Quick panel (from 0.9.56): battery, temperature, play time, Wi-Fi, speaker, LED, music, screenshot, sleep, restart, power off, brightness and volume |
 | L / R | Switch tabs in the library |
 
-The first button on the home screen opens **Platforms**: one picture per emulator, plus Linux, favorites and collections. A opens the library, B in the library comes back to Platforms, X downloads the images of that emulator (from 0.9.38). Emulators come from the [Store](Store): its button is on the home screen too.
+The first button on the home screen opens **Platforms**: one picture per emulator, plus Linux, favorites and collections. A opens the library, B in the library comes back to Platforms, X downloads the images of that emulator (from 0.9.38), **Y** opens the console's **Options**: aspect ratio, filter, bezel and processor for all its games (from 0.9.63). The first item of every game list is **Random game** (from 0.9.64). Emulators come from the [Store](Store): its button is on the home screen too.
 
 ## In arcade and console games
 
-Press **Menu** to open the game menu: resume, save and load state, aspect ratio, video filter, bezel, screen rotation, CPU profile, game options, controls, restart, exit. To leave the game choose **Exit to menu**.
+Press **Menu** to open the game menu: resume, switch game, save and load state, change for (this game or the whole console), aspect ratio, video filter, bezel, screen rotation, CPU profile, game options, controls, restart, exit. To leave the game choose **Exit to menu**.
 
 ### Shortcuts (hold Menu)
 
@@ -40,7 +40,7 @@ From the menu's **Controls** item you can choose which console button each game 
 
 ## In Dreamcast games
 
-**Menu** opens Deadcast's own menu: save states, options and quit. Always quit from there, so the memory-card saves are written. A short press of power sleeps, holding it powers off.
+On the Brick Pro the Dreamcast runs with Deadcast: **Menu** opens Deadcast's own menu, with save states, options and quit. On the Smart Pro it runs with Flycast (experimental, from 0.9.67): **Menu** opens Flycast's own menu. Always quit the game from the emulator's menu, so the memory-card saves are written: Mosaik's game menu is not available there. A short press of power sleeps, holding it powers off.
 
 ## Analog sticks
 

@@ -24,7 +24,7 @@ Nella libreria premi **X** su un gioco per aprirne la scheda: immagine, piattafo
 
 ## Il menu di gioco
 
-Durante un gioco arcade o di una console premi **Menu**. Il gioco va in pausa; **B** ci torna. Quello che cambi qui vale **solo per questo gioco**: i valori generali sono in [Impostazioni](Impostazioni) (sezione Giochi).
+Durante un gioco arcade o di una console premi **Menu**. Il gioco va in pausa; **B** ci torna. Quello che cambi qui vale **solo per questo gioco**, o per tutti i giochi della console con **Cambia per**; i valori generali sono in [Impostazioni](Impostazioni) (sezione Giochi).
 
 ![Menu di gioco](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/ingame-menu.png)
 
@@ -83,7 +83,7 @@ Se un gioco rallenta o l'audio gracchia, prova **Prestazioni**. Sulla Brick Pro 
 
 ## Cornici
 
-Una cornice è un'immagine intorno al gioco, nelle parti vuote ai lati dello schermo. Si accende per tutti i giochi in **Impostazioni → Giochi → Cornici dei giochi**, o per un solo gioco dal menu.
+Una cornice è un'immagine intorno al gioco, nelle parti vuote ai lati dello schermo. Si accende per tutti i giochi in **Impostazioni → Giochi → Cornici dei giochi**, per una console (**Y** in **Piattaforme**), o per un solo gioco dal menu.
 
 Dalla 0.9.37 lo [Store](Lo-Store) ha una cartella **Cornici** con delle serie pronte, disegnate per Mosaik su entrambi gli schermi: **Portatili** (il gioco dentro una portatile, per Game Boy, GBA, Game Gear, Neo Geo Pocket, Lynx, WonderSwan, Pokémon mini), **Televisore** (un televisore di una volta per le console da casa) e **Sala giochi** (i fianchi di un cabinato, anche per i giochi verticali). Installale, poi accendi le cornici.
 
@@ -103,7 +103,7 @@ Puoi usare anche immagini tue. Mosaik cerca una PNG in quest'ordine:
 
 ![Comandi](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/ingame-controls.png)
 
-A sinistra il tasto della console, dopo il punto cosa fa nel gioco; **sinistra/destra** cambiano il tasto. La modifica vale solo per questo gioco; l'ultima voce rimette i comandi predefiniti.
+A sinistra il tasto della console, dopo il punto cosa fa nel gioco; **sinistra/destra** cambiano il tasto. La modifica vale solo per questo gioco, o per tutta la console con **Cambia per**; l'ultima voce rimette i comandi predefiniti.
 
 ## Scorciatoie
 

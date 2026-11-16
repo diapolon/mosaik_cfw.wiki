@@ -24,7 +24,7 @@ In the library, press **X** on a game to open its page: picture, platform, play 
 
 ## The in-game menu
 
-During an arcade or console game press **Menu**. The game pauses; **B** goes back to it. Everything you change here applies **to this game only**: the general defaults are in [Settings](Settings) (Games section).
+During an arcade or console game press **Menu**. The game pauses; **B** goes back to it. What you change here applies **to this game only**, or to all the games of the console with **Change for**; the general defaults are in [Settings](Settings) (Games section).
 
 ![In-game menu](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/ingame-menu.png)
 
@@ -83,7 +83,7 @@ If a game slows down or the sound crackles, try **Performance**. On the Brick Pr
 
 ## Bezels
 
-A bezel is a picture around the game, in the empty sides of the screen. Turn it on for all games in **Settings → Games → Game bezels**, or for one game from the menu.
+A bezel is a picture around the game, in the empty sides of the screen. Turn it on for all games in **Settings → Games → Game bezels**, for a console (**Y** in **Platforms**), or for one game from the menu.
 
 From 0.9.37 the [Store](Store) has a **Bezels** folder with ready-made sets, drawn for Mosaik on both screens: **Handhelds** (the game inside a handheld for Game Boy, GBA, Game Gear, Neo Geo Pocket, Lynx, WonderSwan, Pokémon mini), **Television** (an old TV set for the home consoles) and **Arcade** (the sides of a cabinet, also for vertical games). Install them, then turn the bezels on.
 
@@ -103,7 +103,7 @@ You can also use your own pictures. Mosaik looks for a PNG in this order:
 
 ![Controls](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/ingame-controls.png)
 
-On the left the console button, after the dot what it does in the game; **Left/Right** changes the button. The change applies to this game only; the last item brings back the default controls.
+On the left the console button, after the dot what it does in the game; **Left/Right** changes the button. The change applies to this game only, or to the whole console with **Change for**; the last item brings back the default controls.
 
 ## Shortcuts
 

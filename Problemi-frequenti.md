@@ -60,7 +60,15 @@ Controlla che il Wi-Fi sia collegato e che data e ora siano giuste. Alcuni gioch
 
 ## Dreamcast: salvataggi persi o il gioco non si chiude
 
-Esci sempre da un gioco Dreamcast dal menu di Deadcast (**Menu**, poi esci): solo così i salvataggi della memory card vengono scritti. Mentre Deadcast è aperto il menu di gioco di Mosaik non c'è; tenendo premuto l'accensione la console si spegne.
+Esci sempre da un gioco Dreamcast dal menu dell'emulatore (**Menu**, poi esci): Deadcast sulla Brick Pro, Flycast sulla Smart Pro. Solo così i salvataggi della memory card vengono scritti. Mentre sono aperti il menu di gioco di Mosaik non c'è; tenendo premuto l'accensione la console si spegne.
+
+## Suono dal lato sbagliato
+
+Corretto nella 0.9.66. **Impostazioni → Schermo e suono → Prova dei canali** fa un suono a sinistra, poi a destra, con il lato acceso: se il suono arriva dall'altro lato, diccelo.
+
+## Menu fermo su caricamento, o musica che si ferma
+
+La musica del menu suona solo da `Music/Menu` ed è spenta di partenza (dalla 0.9.61). Dalla 0.9.67, se si blocca il launcher riparte subito e scrive `Arcade/Logs/musica-blocco.txt`. Se la scheda non risponde dopo la sospensione, la console mostra la finestra per riavviare (dalla 0.9.63).
 
 ## Serve più dettaglio
 

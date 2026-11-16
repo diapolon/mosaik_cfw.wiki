@@ -57,6 +57,8 @@ Il modo più semplice è partire da una copia di un tema di base: copia `Arcade/
 | `sound_style`, `animation` | Suoni `soft` o `retro`; velocità e pulsazione delle animazioni |
 | `texts` | Titolo e descrizione in ogni lingua, per lo Store: `{ "it": { "title": "...", "description": "..." }, "en": { ... } }` |
 
+Le finestre a comparsa sono sempre piene: usano `surface` sopra `background`, anche se `surface` è trasparente (dalla 0.9.66).
+
 Consigli: se puoi, prova il tema su entrambi gli schermi, tieni il testo leggibile sullo sfondo e controlla i quattro angoli dello schermo (batteria, ora, tasti).
 
 ## Caricare un tema sulla console
@@ -66,7 +68,7 @@ I temi che copi tu **non** vengono verificati dal sistema: la firma serve solo a
 - con la scheda nel computer, copia la cartella del tema in `Arcade/Themes`;
 - oppure via Wi-Fi, con **Trasferisci file** (dalla 0.9.37 la cartella `Themes` è scrivibile dalla pagina) o con l'app **Esplora file**.
 
-Poi sceglilo in **Impostazioni → Aspetto → Tema**. Se un tema ha un errore, la console usa i colori predefiniti per le parti che mancano; per toglierlo basta cancellare la cartella.
+Poi sceglilo in **Impostazioni → Aspetto → Tema**. Ogni tema ricorda variante e copertine in home (dalla 0.9.63); **Impostazioni → Aspetto → Ripristina il tema** le riporta come le prevede il tema. Se un tema ha un errore, la console usa i colori predefiniti per le parti che mancano; per toglierlo basta cancellare la cartella.
 
 ## Condividere un tema nello Store
 

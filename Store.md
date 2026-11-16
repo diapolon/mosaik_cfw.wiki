@@ -24,11 +24,15 @@ Up to 0.9.66 the same states were written as labels (**Update**, **Archived**, *
 
 ![Consoles in the Store: installed in colour, the others in grey](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/store.png)
 
-From 0.9.45 the Store is the same on the Stable and Development system channels, and new packages arrive without a system update. A package with the orange flask (the **Experimental** label up to 0.9.66) installs, but has not been tried on the consoles yet (today: Nintendo 64, PlayStation Portable, the computers, and the apps Music player, SD card space and Diagnostics); its page says so above the Install button. Packages confirmed on a console show **Tested on** with the model. A package that needs a newer system answers **Update the system first**. A package that works only on one model is not shown on the other at all (from 0.9.67): today Deadcast, the Dreamcast emulator, appears only on the Brick Pro.
+From 0.9.45 the Store is the same on the Stable and Development system channels, and new packages arrive without a system update. A package with the orange flask (the **Experimental** label up to 0.9.66) installs, but has not been tried on the consoles yet (today most emulators; tested on the consoles: FinalBurn Neo, MAME 2003-Plus, Snes9x, Genesis Plus GX and, on the Brick Pro, Deadcast); its page says so above the Install button. Packages confirmed on a console show **Tested on** with the model. A package that needs a newer system answers **Update the system first**. A package that works only on one model is not shown on the other at all (from 0.9.67): today Deadcast, the Dreamcast emulator, appears only on the Brick Pro, and Flycast only on the Smart Pro.
 
 ## Installing, updating, archiving, deleting
 
-Press **A** on an emulator for its page (a full page from 0.9.67): the consoles it plays, version, installed version, download size and space on the card, state and the models it was tried on. Some packages, like the themes, have pictures: **L/R** show them. The buttons depend on its state:
+Press **A** on an emulator for its page (a full page from 0.9.67): the consoles it plays, version, installed version, download size and space on the card, state and the models it was tried on. Some packages, like the themes, have pictures: **L/R** show them.
+
+![A package page in the Store](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/store-page.png)
+
+The buttons depend on its state:
 
 - **Install** / **Update**: downloads the package and installs it. Press **B** to stop a download.
 - **Archive**: removes only the emulator. Games, saves and images stay, like archiving a game on the Switch: **Download again** brings it back with everything as before.
@@ -38,7 +42,7 @@ Before archiving or deleting, the console shows what is removed and what is kept
 
 ## Apps and themes
 
-From 0.9.40 the Apps folder has **Files**: it browses the card on the console and copies, moves, renames and deletes files and folders, creates folders and extracts `.zip` files (**A** opens, **X** marks several items, **Y** opens the actions, **B** goes back). It writes only in `Roms`, `Bios`, `Saves`, `Media`, `Music`, `Linux`, `Apps`, `Bezels` and `Themes`. After installing it, open it from the **Apps** button on the home screen.
+From 0.9.40 the Apps folder has **Files**: it browses the card on the console and copies, moves, renames and deletes files and folders, creates folders and extracts `.zip` files (**A** opens, **X** marks several items, **Y** opens the actions, **B** goes back). It writes only in `Roms`, `Bios`, `Saves`, `Media`, `Music`, `Video`, `Linux`, `Apps`, `Bezels` and `Themes`. After installing it, open it from the **Apps** button on the home screen.
 
 From 0.9.48 the Apps folder also has **Download images**: it is the program behind **Settings → ROMs and images → Download images** and **X** on a platform, now in the Store so it can be improved without a new system. Install it once after updating to 0.9.48; it does not appear among the Apps on the home screen, the console starts it by itself.
 

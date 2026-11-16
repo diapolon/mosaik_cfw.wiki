@@ -17,12 +17,11 @@ Le impostazioni si aprono con **Start** e sono divise in otto sezioni. L'aspetto
 
 | Voce | Descrizione |
 |---|---|
-| Tema | Tessera, Cabinato oppure Onda, più i temi installati dallo [Store](Lo-Store). Ognuno cambia la schermata iniziale, la libreria, la scheda del gioco e le impostazioni. Dalla 0.9.63 ogni tema ricorda variante, miniature per riga e copertine in home. |
+| Tema | Tessera, più i temi installati dallo [Store](Lo-Store) (Cabinato, Onda, Copertina, Stellato…). Ognuno cambia la schermata iniziale, la libreria, la scheda del gioco e le impostazioni. Dalla 0.9.63 ogni tema ricorda variante e copertine in home. |
 | Variante del tema | La combinazione di colori. Tessera: Corallo, Salvia, Notte e altre; Cabinato: Fosforo, Cobalto, Rubino e altre. |
 | Lingua | Italiano, inglese, tedesco, spagnolo, francese e portoghese. |
-| Miniature per riga | Quante copertine mostrare in ogni riga della libreria. |
 | Copertine in home | Grandezza delle copertine, nei temi a carosello. |
-| Ripristina il tema | Dalla 0.9.63: variante, miniature per riga e copertine in home del tema in uso come appena installato. |
+| Ripristina il tema | Dalla 0.9.63: variante e copertine in home del tema in uso come appena installato. |
 | Scatola come copertina | Per i giochi per console mostra come copertina la scatola, se è stata scaricata, invece della schermata. Accesa di base. |
 | Salvaschermo | Le schermate dei tuoi giochi oppure lo schermo spento, dopo 2 o 5 minuti. |
 
@@ -74,10 +73,9 @@ Le impostazioni si aprono con **Start** e sono divise in otto sezioni. L'aspetto
 
 | Voce | Descrizione |
 |---|---|
-| Store | Fino alla 0.9.48; dalla 0.9.49 si apre con il pulsante **Store** della schermata principale. Vedi [Lo Store](Lo-Store). |
 | Trasferisci file | Gestisci i file della scheda da un computer o da un telefono via Wi-Fi, e fai o ripristina un backup. Vedi [Wi-Fi e aggiornamenti](Wi-Fi-e-aggiornamenti#trasferire-file-via-wi-fi). |
-| Reimposta impostazioni | Impostazioni, liste, collezioni e reti Wi-Fi tornano come nuove; giochi, salvataggi e tempo di gioco restano. Chiede due volte, poi riavvia con le schermate del primo avvio. |
-| Cancella tutto | Cancella anche ROM, BIOS, salvataggi, immagini, musica, giochi Linux e app, come una scheda appena scritta; sistema, emulatori, temi e calibrazione delle levette restano. Chiede tre volte: l'ultima tieni premuto A per 3 secondi. |
+| Reimposta impostazioni | Impostazioni, liste, collezioni e reti Wi-Fi tornano come nuove, e dalla 0.9.68 anche le impostazioni di ogni console; giochi, salvataggi e tempo di gioco restano. Chiede due volte, poi riavvia con le schermate del primo avvio. |
+| Cancella tutto | Cancella anche ROM, BIOS, salvataggi, immagini, musica, video, e i giochi Linux e le app copiati da te, come una scheda appena scritta. Sistema, emulatori, app e giochi Linux dello Store, temi, cornici, filtri e calibrazione delle levette restano (i giochi Linux dello Store dalla 0.9.68). Chiede tre volte: l'ultima tieni premuto A per 3 secondi. |
 
 ## Aggiornamenti
 
@@ -88,12 +86,13 @@ Le impostazioni si aprono con **Start** e sono divise in otto sezioni. L'aspetto
 | Avviso aggiornamenti | Una volta al giorno, con il Wi-Fi collegato, controlla se c'è una versione nuova e lo segnala nella home. Non scarica nulla. |
 | Registro diagnostico | Spento di base. Accendilo se c'è un problema da capire: scrive in `Arcade/Logs`, del tutto dal prossimo avvio. |
 | Informazioni | Spazio sulla scheda e cosa lo occupa; in fondo la versione e la generazione dell'area di avvio, con un avviso se alcune correzioni richiedono di [riscrivere la scheda](Installazione#riscrivere-la-scheda-senza-perdere-niente). |
+| Sostieni Mosaik | Una donazione con PayPal per aiutare lo sviluppo: mostra un codice QR. Anche con **Y** nella prima pagina delle impostazioni. |
 
 Sospensione, riavvio e spegnimento sono nella schermata iniziale.
 
 ## Impostazioni del singolo gioco
 
-Dal menu in gioco puoi cambiare proporzioni, filtro, cornice, rotazione, profilo CPU, opzioni e comandi solo per quel gioco. Con il profilo CPU su Automatico il gioco usa il profilo generale; Minimo e Risparmio consumano meno, ma i giochi pesanti possono rallentare. Quando un gioco ha un profilo suo, un breve messaggio lo dice all'avvio.
+Dal menu in gioco puoi cambiare proporzioni, filtro, cornice, rotazione, profilo CPU, opzioni e comandi solo per quel gioco. Con **Cambia per** nello stesso menu, o **Y** (**Opzioni**) su una console in **Piattaforme**, le stesse scelte valgono per tutti i giochi di quella console: vedi [Giocare](Giocare#il-menu-di-gioco). Con il profilo CPU su Automatico il gioco usa il profilo generale; Minimo e Risparmio consumano meno, ma i giochi pesanti possono rallentare. Quando un gioco ha un profilo suo, un breve messaggio lo dice all'avvio.
 
 Per riportare un gioco com'era la prima volta, apri la sua scheda, premi **X** e scegli **Reimposta il gioco**. Cancella impostazioni, DIP switch e punteggi di quel gioco. Gli stati salvati e i salvataggi a batteria si cancellano solo se lo confermi a parte.
 

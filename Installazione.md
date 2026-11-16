@@ -11,7 +11,7 @@ Mosaik vive tutto sulla microSD. La memoria interna della console non viene tocc
 
    **Controlla il nome del file: con l'immagine dell'altro modello la console non parte.** Non si rovina nulla: basta scrivere quella giusta.
 
-   > **Ignora tutti gli altri file** della release. `file-0`, `file-1`…, `update.txt`, `update.sig`, `store.json` e `store.sig` servono all'aggiornamento Wi-Fi e allo Store della console, che li scaricano da soli. I file `store-….zip` sono gli emulatori, solo per una console senza Wi-Fi (punto 4). Gli archivi `.tar.gz` e `.tar.bz2` sono codice sorgente, pubblicato per le licenze open source.
+   > **Ignora tutti gli altri file** della release. `file-0`, `file-1`…, `update.txt`, `update.sig`, `store.cat`, `store.json` e `store.sig` servono all'aggiornamento Wi-Fi e allo Store della console, che li scaricano da soli. I file `store-….zip` sono gli emulatori, solo per una console senza Wi-Fi (punto 4). Gli archivi `.tar.gz` e `.tar.bz2` sono codice sorgente, pubblicato per le licenze open source.
 2. Apri [balenaEtcher](https://etcher.balena.io/), scegli il file e la microSD, poi avvia la scrittura. Etcher controlla da solo che la copia sia corretta.
 
 > **Tutto ciò che c'è sulla scheda viene cancellato.** Se il computer alla fine chiede di formattare una parte della scheda, rispondi di no.
@@ -26,7 +26,7 @@ Mosaik vive tutto sulla microSD. La memoria interna della console non viene tocc
 
 - Apri le impostazioni con **Start**.
 - La lingua si trova in Aspetto, data, ora e fuso orario in Sistema.
-- Se colleghi il Wi-Fi l'ora si regola da sola: vedi [Wi-Fi e aggiornamenti](Wi-Fi-e-aggiornamenti).
+- Se colleghi il Wi-Fi l'ora si regola da sola (**Impostazioni → Sistema → Ora automatica**, accesa di partenza): vedi [Wi-Fi e aggiornamenti](Wi-Fi-e-aggiornamenti).
 
 ## 4. Installa gli emulatori
 
@@ -45,7 +45,7 @@ La via più veloce: prima di scrivere, scarica un backup dalla pagina **Trasferi
 Alcune correzioni stanno nella parte della scheda da cui la console si avvia e arrivano solo scrivendo un'immagine nuova. In **Impostazioni → Aggiornamenti → Informazioni** la riga in fondo dice la generazione dell'**area di avvio**; se è vecchia compare un avviso arancione.
 
 1. Spegni la console e collega la scheda al computer.
-2. Dalla cartella `Arcade` copia sul computer: `Roms`, `Bios`, `Saves`, `Media`, `Music`, da `Dats` il file `arcadedb.tsv` e la cartella `history`, e da `System` i file `settings.json`, `wifi.conf`, `favorites.txt`, `recent.txt`, `hidden.txt`, `stats.tsv`, `core-options.txt` e la cartella `collections` (copia quelli che ci sono).
+2. Dalla cartella `Arcade` copia sul computer: `Roms`, `Bios`, `Saves`, `Media`, `Music`, `Video`, `Bezels`, `Linux`, da `Dats` il file `arcadedb.tsv` e la cartella `history`, e da `System` i file `settings.json`, `wifi.conf`, `favorites.txt`, `recent.txt`, `hidden.txt`, `stats.tsv`, `core-options.txt`, `fuso-orario.txt`, `temi.txt`, `avvio-gioco.txt`, `genre-custom.tsv`, `genre-groups.tsv` e le cartelle `collections`, `console` e `chiavi` (copia quelli che ci sono).
 3. Scrivi l'immagine nuova come al punto 1, accendi la console fino al menu e spegnila.
 4. Ricopia sulla scheda, in `Arcade`, le cartelle e i file salvati, sostituendo quelli presenti. Non ricopiare il resto di `System`: è il sistema nuovo.
 5. Reinstalla gli emulatori dallo [Store](Lo-Store).

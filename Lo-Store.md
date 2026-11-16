@@ -24,11 +24,15 @@ Fino alla 0.9.66 gli stessi stati erano scritti come etichette (**Aggiornamento*
 
 ![Le console nello Store: installate a colori, le altre in grigio](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/store.png)
 
-Dalla 0.9.45 lo Store è lo stesso sui canali Stabile e Sviluppo del sistema, e i pacchetti nuovi arrivano senza aggiornare il sistema. Un pacchetto con la beuta arancione (l'etichetta **Sperimentale** fino alla 0.9.66) si installa, ma non è ancora provato sulle console (oggi: Nintendo 64, PlayStation Portable, i computer e le app Lettore musicale, Spazio della SD e Diagnostica); la sua scheda lo dice sopra il pulsante Installa. I pacchetti confermati su una console mostrano **Provato su** con il modello. Un pacchetto che chiede un sistema più nuovo risponde **Aggiorna prima il sistema**. Un pacchetto che funziona solo su un modello non compare proprio sull'altro (dalla 0.9.67): oggi Deadcast, l'emulatore del Dreamcast, si vede solo sulla Brick Pro.
+Dalla 0.9.45 lo Store è lo stesso sui canali Stabile e Sviluppo del sistema, e i pacchetti nuovi arrivano senza aggiornare il sistema. Un pacchetto con la beuta arancione (l'etichetta **Sperimentale** fino alla 0.9.66) si installa, ma non è ancora provato sulle console (oggi quasi tutti; provati sulle console: FinalBurn Neo, MAME 2003-Plus, Snes9x, Genesis Plus GX e, sulla Brick Pro, Deadcast); la sua scheda lo dice sopra il pulsante Installa. I pacchetti confermati su una console mostrano **Provato su** con il modello. Un pacchetto che chiede un sistema più nuovo risponde **Aggiorna prima il sistema**. Un pacchetto che funziona solo su un modello non compare proprio sull'altro (dalla 0.9.67): oggi Deadcast, l'emulatore del Dreamcast, si vede solo sulla Brick Pro, e Flycast solo sulla Smart Pro.
 
 ## Installare, aggiornare, archiviare, eliminare
 
-Premi **A** su un emulatore per la sua pagina (a schermo intero dalla 0.9.67): le console che fa giocare, versione, versione installata, misura da scaricare e spazio sulla scheda, stato e modelli su cui è provato. Alcuni pacchetti, come i temi, hanno delle immagini: **L/R** le mostrano. I pulsanti dipendono dallo stato:
+Premi **A** su un emulatore per la sua pagina (a schermo intero dalla 0.9.67): le console che fa giocare, versione, versione installata, misura da scaricare e spazio sulla scheda, stato e modelli su cui è provato. Alcuni pacchetti, come i temi, hanno delle immagini: **L/R** le mostrano.
+
+![La pagina di un pacchetto nello Store](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/store-page.png)
+
+I pulsanti dipendono dallo stato:
 
 - **Installa** / **Aggiorna**: scarica il pacchetto e lo installa. **B** ferma lo scaricamento.
 - **Archivia**: toglie solo l'emulatore. Giochi, salvataggi e immagini restano, come archiviare un gioco sulla Switch: **Scarica di nuovo** lo riporta con tutto com'era.
@@ -38,7 +42,7 @@ Prima di archiviare o eliminare, la console mostra cosa si toglie e cosa resta, 
 
 ## App e temi
 
-Dalla 0.9.40 la cartella App ha **Esplora file**: sfoglia la scheda sulla console e copia, sposta, rinomina ed elimina file e cartelle, crea cartelle ed estrae i file `.zip` (**A** apre, **X** segna più elementi, **Y** apre le azioni, **B** torna indietro). Scrive solo in `Roms`, `Bios`, `Saves`, `Media`, `Music`, `Linux`, `Apps`, `Bezels` e `Themes`. Dopo averla installata si apre dal pulsante **App** della schermata iniziale.
+Dalla 0.9.40 la cartella App ha **Esplora file**: sfoglia la scheda sulla console e copia, sposta, rinomina ed elimina file e cartelle, crea cartelle ed estrae i file `.zip` (**A** apre, **X** segna più elementi, **Y** apre le azioni, **B** torna indietro). Scrive solo in `Roms`, `Bios`, `Saves`, `Media`, `Music`, `Video`, `Linux`, `Apps`, `Bezels` e `Themes`. Dopo averla installata si apre dal pulsante **App** della schermata iniziale.
 
 Dalla 0.9.48 la cartella App ha anche **Scarica immagini**: è il programma dietro **Impostazioni → ROM e immagini → Scarica immagini** e la **X** su una piattaforma, ora nello Store per poterlo migliorare senza un sistema nuovo. Si installa una volta dopo l'aggiornamento alla 0.9.48; non compare fra le App della schermata principale, lo avvia la console da sola.
 

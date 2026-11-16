@@ -60,7 +60,15 @@ Check that Wi-Fi is connected and that the date and time are right. Some lesser-
 
 ## Dreamcast: saves lost or the game won't close
 
-Always leave a Dreamcast game from Deadcast's own menu (**Menu**, then quit): the memory-card saves are written only then. Mosaik's game menu is not available while Deadcast runs; holding power powers off.
+Always leave a Dreamcast game from the emulator's own menu (**Menu**, then quit): Deadcast on the Brick Pro, Flycast on the Smart Pro. The memory-card saves are written only then. Mosaik's game menu is not available while they run; holding power powers off.
+
+## Sound on the wrong side
+
+Fixed in 0.9.66. **Settings → Display and sound → Channel test** plays a sound on the left, then on the right, with the side lit up: if the sound comes from the other side, tell us.
+
+## Menu stuck on loading, or music that stops
+
+Menu music plays only from `Music/Menu` and is off by default (from 0.9.61). From 0.9.67, if it gets stuck the launcher restarts at once and writes `Arcade/Logs/musica-blocco.txt`. If the card does not answer after sleep, the console shows the window to restart (from 0.9.63).
 
 ## Need more detail
 

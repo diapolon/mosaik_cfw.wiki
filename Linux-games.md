@@ -40,6 +40,7 @@ Arcade/Linux/MyGame/
 | `title`, `year`, `author` | Shown in the library and on the game's details page. |
 | `env` | Environment variables set before the game starts. |
 | `keys` | For games that don't read controllers: each console button presses the given keyboard key. |
+| `min_system` | The oldest Mosaik version the game needs, for example `"0.9.58"`: on an older system it doesn't start and says so (from 0.9.62). Required for Store packages. `app.json` has it too. |
 
 ## Libraries a game can use
 
@@ -56,11 +57,11 @@ Programs that aren't games (tools, players, viewers) go in `Arcade/Apps`, one fo
 ```
 Arcade/Apps/MyApp/
     launch.sh      required: starts the app
-    app.json       optional: title, description, author, env, keys
+    app.json       optional: title, description, author, env, keys, min_system
     icon.png       optional: icon
 ```
 
-When there is at least one app, the home screen gets an **Apps** entry with the list. Apps start like Linux games (hold **Menu** to quit) and don't go into the library, recent games or play time. You can copy them with Transfer files; they go into the backup with the games, and Erase everything removes them.
+When there is at least one app, the home screen gets an **Apps** entry with the list. Apps start like Linux games (hold **Menu** to quit) and don't go into the library, recent games or play time. You can copy them with Transfer files. Apps you copied yourself go into the backup with the games, and Erase everything removes them; apps from the Store stay and are reinstalled after a restore. From 0.9.68 Erase everything also keeps the Linux games from the Store.
 
 ## If something goes wrong
 

@@ -23,7 +23,7 @@ You can also copy files without taking the card out: see [Transferring files ove
 | `Media` | Game images |
 | `Music` | Music for the Music player app (MP3, OGG, FLAC, WAV); `Music/Menu` is the menu's background music |
 | `Video` | Videos for the Video app (MP4, MKV, WebM, AVI, MOV), from 0.9.62 |
-| `Saves` | Saves, one folder per emulator |
+| `Saves` | Saves, one folder per console (`Saves/gb`, `Saves/snes`…) |
 
 Each game folder works once its emulator is installed from the [Store](Store); the console creates the folder if it is missing.
 
@@ -43,7 +43,7 @@ The `Arcade` folder is the same on both models: ROMs and saves can move from one
 
 **PlayStation:** discs as `.chd` (recommended: one file per disc, smaller), `.cue` with its `.bin` files, or `.pbp`. For a game on several discs, write a `.m3u` file in the same folder with the name of each disc on its own line: only the `.m3u` shows in the list, and **Disc** in the game menu changes disc. A PlayStation BIOS (`scph5501.bin`, `scph1001.bin`…) in `Bios` is optional: without it the emulator uses its own, which runs most games. Games get a DualShock, so the ones that use the analog sticks can read them.
 
-**Dreamcast:** discs as `.chd` (recommended), `.gdi` with its track files, `.cdi`, or a `.m3u` for several discs; the BIOS `dc_boot.bin` goes in `Bios/dc`. The Dreamcast runs with Deadcast, which has its own menu: open it with **Menu** and always quit the game from there, so the memory-card saves are written. Settings, memory cards and save states are in `Saves/dc`. A short press of power sleeps, holding it powers off. For now on the Brick Pro only: on the Smart Pro the screen stays black, and from 0.9.67 the Store does not offer it there.
+**Dreamcast:** discs as `.chd` (recommended), `.gdi` with its track files, `.cdi`, or a `.m3u` for several discs; the BIOS `dc_boot.bin` goes in `Bios/dc`. On the Brick Pro the Dreamcast runs with Deadcast, which has its own menu: open it with **Menu** and always quit the game from there, so the memory-card saves are written. Settings, memory cards and save states are in `Saves/dc`. A short press of power sleeps, holding it powers off. On the Smart Pro, from 0.9.67, the Store offers Flycast (experimental) instead: same games and `Roms/DC` folder, also `.cue`; BIOS in `Bios/dc` or `Bios` (without `dc_boot.bin` it uses its own); **Menu** opens Flycast's menu, quit from there; its settings and memory cards are in `Saves/dc/flycast`.
 
 ## Battery saves
 
@@ -73,6 +73,7 @@ If you delete games, **Clean up images** removes the images no longer needed.
 ![The library filters window](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/filters.png)
 
 - In the library, **Select** opens search, genre, collection and sorting.
+- The first item of every game list is **Random game** (from 0.9.64): **A** picks one of the games shown.
 - **Y** adds a game to your favorites.
 - On the game's details page, **X** opens collections and genre change.
 - From 0.9.55 there are also four collections that fill themselves, next to yours: **To finish** (games with an autosave played in the last 30 days), **Quick sessions** (usually under 10 minutes a session), **Two players** (from the data of Download images) and **Never played**. They appear only when they have games.

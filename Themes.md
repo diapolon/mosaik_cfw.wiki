@@ -57,6 +57,8 @@ The easiest way is to start from a copy of a built-in theme: copy `Arcade/Themes
 | `sound_style`, `animation` | `soft` or `retro` sounds; animation speed and pulse |
 | `texts` | Title and description in each language, for the Store: `{ "it": { "title": "...", "description": "..." }, "en": { ... } }` |
 
+Pop-up windows are always solid: they use `surface` drawn over `background`, even when `surface` is see-through (from 0.9.66).
+
 Tips: try your theme on both screen sizes if you can, keep text readable on the background, and check the four corners of the screen (battery, clock, button hints).
 
 ## Loading a theme on your console
@@ -66,7 +68,7 @@ Themes you copy yourself are **not** checked by the system: only Store packages 
 - with the card in a computer, copy the theme folder into `Arcade/Themes`;
 - or over Wi-Fi, with **Transfer files** (from 0.9.37 the `Themes` folder is writable from the page) or with the **Files** app.
 
-Then choose it in **Settings → Appearance → Theme**. If a theme has a mistake, the console uses the default colours for the missing parts; delete the folder to remove it.
+Then choose it in **Settings → Appearance → Theme**. Each theme remembers its variant and home covers (from 0.9.63); **Settings → Appearance → Reset theme** brings them back to how the theme defines them. If a theme has a mistake, the console uses the default colours for the missing parts; delete the folder to remove it.
 
 ## Sharing a theme in the Store
 

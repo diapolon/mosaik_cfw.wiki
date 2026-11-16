@@ -4,7 +4,7 @@
 2. Premi **A** per vedere le reti e scegli la tua.
 3. Scrivi la password con la tastiera a schermo: **X** passa tra maiuscole, minuscole e simboli.
 
-Le reti restano memorizzate. Con il Wi-Fi collegato l'ora si regola da sola. Dopo l'accensione la console si collega in circa 15 secondi: fino ad allora l'icona del Wi-Fi pulsa.
+Le reti restano memorizzate. Con il Wi-Fi collegato l'ora si regola da sola, una volta per accensione (**Impostazioni → Sistema → Ora automatica**, dalla 0.9.64). Dopo l'accensione la console si collega in circa 15 secondi: fino ad allora l'icona del Wi-Fi pulsa.
 
 ## Trasferire file via Wi-Fi
 
@@ -19,11 +19,11 @@ Puoi copiare file sulla scheda e dalla scheda senza toglierla dalla console.
 ![La pagina del trasferimento nel browser](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/transfer-page.png)
 
 Dalla pagina puoi:
-- **caricare** ROM, BIOS, immagini, musica, giochi Linux e app, file singoli o cartelle intere, anche trascinandoli sulla pagina (le cartelle solo dal computer);
+- **caricare** ROM, BIOS, immagini, musica, video, giochi Linux, app e temi, file singoli o cartelle intere, anche trascinandoli sulla pagina (le cartelle solo dal computer);
 - **scaricare** qualsiasi file, o una cartella intera come zip, per esempio tutti i salvataggi o i registri;
 - **creare cartelle, rinominare ed eliminare**.
 
-Si scrive solo in `Roms`, `Bios`, `Saves`, `Media`, `Music`, `Linux`, `Apps` e `Bezels`. Il resto del sistema si può solo scaricare, e le password del Wi-Fi non si vedono mai. Un file compare sulla scheda solo quando è arrivato completo: se la corrente va via durante un caricamento, il file a metà si toglie alla successiva apertura della finestra. Chiudendo la finestra, i giochi e le immagini nuovi compaiono subito nella libreria.
+Si scrive solo in `Roms`, `Bios`, `Saves`, `Media`, `Music`, `Video`, `Linux`, `Apps`, `Bezels` e `Themes`. Il resto del sistema si può solo scaricare, e le password del Wi-Fi non si vedono mai. Un file compare sulla scheda solo quando è arrivato completo: se la corrente va via durante un caricamento, il file a metà si toglie alla successiva apertura della finestra. Chiudendo la finestra, i giochi e le immagini nuovi compaiono subito nella libreria.
 
 Il trasferimento resta acceso solo finché la finestra è aperta, e il PIN cambia ogni volta. **Dimentica i browser**, nella finestra, cancella tutti i browser ricordati.
 
@@ -32,7 +32,7 @@ Il trasferimento resta acceso solo finché la finestra è aperta, e il PIN cambi
 Nella pagina del trasferimento, il riquadro **Backup** nella cartella principale:
 
 - **Scarica backup** salva un solo zip (`mosaik-backup-….zip`) con salvataggi, impostazioni (anche quelle di ogni console e tema), preferiti, collezioni, tempo di gioco, BIOS e le cornici che hai aggiunto. Ricorda anche gli emulatori, le app e i temi installati dallo Store, così dopo un ripristino possono tornare. Spunta le caselle per aggiungere le reti Wi-Fi (con le password: tieni lo zip per te), **Anche immagini, musica e video** (le immagini dei giochi e le cartelle `Music` e `Video`) e **Anche giochi e app** (ROM, giochi Linux e le app che hai aggiunto tu, con la misura accanto; solo fino a circa 3,5 GB). Le app dello Store non si copiano: si riscaricano.
-- **Ripristina backup** carica uno zip di backup. La console elenca le sue parti (salvataggi, impostazioni e liste, BIOS, reti Wi-Fi, immagini, giochi) con il numero di file, tutte spuntate: togli la spunta a quello che non vuoi, per esempio per riportare solo i salvataggi. Poi scrive i file e riavvia con le impostazioni del backup. Prima di scrivere controlla lo spazio libero e tutti i file dello zip: un backup rovinato non cambia niente.
+- **Ripristina backup** carica uno zip di backup. La console elenca le sue parti (salvataggi, impostazioni e liste, BIOS, reti Wi-Fi, immagini, musica e video, giochi e app) con il numero di file, tutte spuntate: togli la spunta a quello che non vuoi, per esempio per riportare solo i salvataggi. Poi scrive i file e riavvia con le impostazioni del backup. Prima di scrivere controlla lo spazio libero e tutti i file dello zip: un backup rovinato non cambia niente.
 
 Un backup passa dalla Smart Pro alla Brick Pro e viceversa; la calibrazione delle levette resta di ogni console. Puoi anche copiare uno zip di backup nella cartella principale della scheda, per esempio dopo averne scritta una nuova: al prossimo avvio (su una scheda nuova, subito dopo la scelta della lingua) la console chiede se importarlo, una volta per ogni file. Gli emulatori non sono nel backup, solo il loro elenco: dopo un ripristino, a Wi-Fi collegato, la console chiede **Rimettere emulatori e app?** e li scarica tutti dallo [Store](Lo-Store), uno dopo l'altro (quelli non riusciti si ripropongono all'avvio dopo). Vale per i backup fatti con la 0.9.29 o dopo; con quelli più vecchi reinstalla gli emulatori dallo Store. Un backup senza giochi ricorda di ricopiare le ROM.
 
