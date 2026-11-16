@@ -5,7 +5,7 @@ Dalla versione 0.9.20 gli emulatori non fanno parte del sistema: installi solo q
 - Nella home scegli il pulsante **Store** (la borsa). Fino alla 0.9.48 c'era anche in **Impostazioni → Scheda e dati**.
 - Su una scheda nuova, ancora senza emulatori, la console propone di aprirlo dopo che hai collegato il Wi-Fi.
 
-Lo Store si apre sulle sue cartelle: **Arcade**, **Console**, **Computer** (dalla 0.9.37; prima ScummVM sta in Console), **App**, **Temi**, **Cornici** (dalla 0.9.37), **Filtri** (dalla 0.9.51) e **Giochi Linux**. La cartella **Giochi Linux** ha i primi giochi dalla 0.9.58: vedi [Giochi Linux](Giochi-Linux#dallo-store). Console e computer sono in ordine di marca e poi di anno (dal catalogo della 0.9.58). Una cartella segnata *Presto* non ha ancora pacchetti: arriveranno con i prossimi aggiornamenti (dalla 0.9.40 c'è l'app **Esplora file**; altre app sono in prova sul canale Sviluppo). Un numero su una cartella dice quanti dei suoi pacchetti hanno un aggiornamento.
+Lo Store si apre sulle sue cartelle: prima gli emulatori (**Arcade**, **Console**, **Computer**), poi **Giochi Linux**, **App** e le aggiunte al sistema (**Temi**, **Cornici**, **Filtri**); quest'ordine è dalla 0.9.67. **Computer** c'è dalla 0.9.37 (prima ScummVM sta in Console), **Cornici** dalla 0.9.37, **Filtri** dalla 0.9.51. La cartella **Giochi Linux** ha i primi giochi dalla 0.9.58: vedi [Giochi Linux](Giochi-Linux#dallo-store). Console e computer sono in ordine di marca e poi di anno (dal catalogo della 0.9.58). Una cartella segnata *Presto* non ha ancora pacchetti: arriveranno con i prossimi aggiornamenti (dalla 0.9.40 c'è l'app **Esplora file**; altre app sono in prova sul canale Sviluppo). Una freccia con un numero su una cartella dice quanti dei suoi pacchetti hanno un aggiornamento.
 
 ![Le cartelle dello Store](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/store-folders.png)
 
@@ -14,17 +14,21 @@ Dentro una cartella ogni emulatore ha l'immagine della sua console:
 | Aspetto | Significa |
 |---|---|
 | A colori | Installato e aggiornato |
-| A colori, con **Aggiornamento** | C'è una versione più nuova |
+| A colori, con la **freccia** azzurra | C'è una versione più nuova |
 | In grigio | Non installato |
-| In grigio, con **Archiviato** | Archiviato: l'emulatore non c'è più, i suoi giochi e salvataggi sono ancora sulla scheda |
+| In grigio, con la **scatola** grigia | Archiviato: l'emulatore non c'è più, i suoi giochi e salvataggi sono ancora sulla scheda |
+| **Beuta** arancione | Sperimentale: non ancora provato sulle console |
+| **Punto esclamativo** rosso | Serve un sistema più nuovo |
+
+Fino alla 0.9.66 gli stessi stati erano scritti come etichette (**Aggiornamento**, **Archiviato**, **Sperimentale**).
 
 ![Le console nello Store: installate a colori, le altre in grigio](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/store.png)
 
-Dalla 0.9.45 lo Store è lo stesso sui canali Stabile e Sviluppo del sistema, e i pacchetti nuovi arrivano senza aggiornare il sistema. Un pacchetto con l'etichetta arancione **Sperimentale** si installa, ma non è ancora provato sulle console (oggi: Nintendo 64, PlayStation Portable, i computer e le app Lettore musicale, Spazio della SD e Diagnostica); la sua scheda lo dice sopra il pulsante Installa. I pacchetti confermati su una console mostrano **Provato su** con il modello. Un pacchetto che chiede un sistema più nuovo risponde **Aggiorna prima il sistema**.
+Dalla 0.9.45 lo Store è lo stesso sui canali Stabile e Sviluppo del sistema, e i pacchetti nuovi arrivano senza aggiornare il sistema. Un pacchetto con la beuta arancione (l'etichetta **Sperimentale** fino alla 0.9.66) si installa, ma non è ancora provato sulle console (oggi: Nintendo 64, PlayStation Portable, i computer e le app Lettore musicale, Spazio della SD e Diagnostica); la sua scheda lo dice sopra il pulsante Installa. I pacchetti confermati su una console mostrano **Provato su** con il modello. Un pacchetto che chiede un sistema più nuovo risponde **Aggiorna prima il sistema**. Un pacchetto che funziona solo su un modello non compare proprio sull'altro (dalla 0.9.67): oggi Deadcast, l'emulatore del Dreamcast, si vede solo sulla Brick Pro.
 
 ## Installare, aggiornare, archiviare, eliminare
 
-Premi **A** su un emulatore per i dettagli: le console che fa giocare, versione, misura da scaricare e spazio sulla scheda. I pulsanti dipendono dallo stato:
+Premi **A** su un emulatore per la sua pagina (a schermo intero dalla 0.9.67): le console che fa giocare, versione, versione installata, misura da scaricare e spazio sulla scheda, stato e modelli su cui è provato. Alcuni pacchetti, come i temi, hanno delle immagini: **L/R** le mostrano. I pulsanti dipendono dallo stato:
 
 - **Installa** / **Aggiorna**: scarica il pacchetto e lo installa. **B** ferma lo scaricamento.
 - **Archivia**: toglie solo l'emulatore. Giochi, salvataggi e immagini restano, come archiviare un gioco sulla Switch: **Scarica di nuovo** lo riporta con tutto com'era.
@@ -41,6 +45,8 @@ Dalla 0.9.48 la cartella App ha anche **Scarica immagini**: è il programma diet
 Dalla 0.9.53 la cartella App ha anche **Spazio della SD** (Sperimentale): mostra quanto della scheda usa Mosaik e la allarga a tutta la scheda quando serve. Vedi [Problemi frequenti](Problemi-frequenti#solo-2-gb-di-spazio-su-una-scheda-grande).
 
 Dalla 0.9.57 la cartella App ha anche **Diagnostica** (Sperimentale): una pagina con lo stato della console (sistema, scheda, batteria, processore e memoria, Wi-Fi, controller). **A** prova la velocità del Wi-Fi, **X** salva un rapporto in `Arcade/Logs/diagnostica-<data>.txt` con le ultime righe dei log, da allegare a una segnalazione: i nomi delle reti e gli indirizzi IP e MAC sono tolti. Le app si sospendono e si spengono da sole se lasciate ferme, come il menu (dalla 0.9.57, con le app aggiornate).
+
+Dalla 0.9.67 la cartella App ha anche **Scarica file** (Sperimentale): scarica file dagli indirizzi web che scrivi in `Apps/urlget/links.txt`, uno per riga (copia il file con **Trasferisci file**, via Wi-Fi). Un indirizzo può essere un file, oppure un item di archive.org: allora l'app ne elenca i file, li scegli (anche per tipo) e scegli dove vanno, una cartella di `Roms` o `Bios`. Solo indirizzi HTTPS, e ogni file è controllato con la sua misura e la sua impronta prima di prendere il suo nome. L'app non ha indirizzi suoi: scarica solo ciò che hai il diritto di avere.
 
 Dalla 0.9.62 la cartella App ha anche **Video** (Sperimentale): riproduce i file MP4, MKV, WebM, AVI e MOV della cartella `Video` (copiali con **Trasferisci file**, via Wi-Fi) e riprende ogni video da dove l'avevi lasciato. **A** mette in pausa, **Sinistra/Destra** saltano di 10 secondi, **L/R** di un minuto, **B** torna all'elenco. Il 720p va fluido; il 1080p funziona in H.264.
 
@@ -77,7 +83,7 @@ Con un sistema più vecchio della 0.9.37 le serie compaiono tra le console e nei
 | Console | mGBA | Game Boy Advance |
 | Console | Beetle NeoPop | Neo Geo Pocket |
 | Console | PCSX ReARMed | PlayStation |
-| Console | Deadcast | Dreamcast (provato sulla Brick Pro) |
+| Console | Deadcast | Dreamcast, solo Brick Pro (sulla Smart Pro lo schermo resta nero; dalla 0.9.67 lo Store lì non lo mostra) |
 | Console | Genesis Plus GX | anche Sega CD / Mega-CD (BIOS `bios_CD_U.bin`, `bios_CD_E.bin` o `bios_CD_J.bin`) |
 | Console | Beetle PCE Fast | anche PC Engine CD (BIOS `syscard3.pce`) |
 | Console | Stella 2014 | Atari 2600 |

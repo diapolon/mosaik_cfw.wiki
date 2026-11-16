@@ -5,7 +5,7 @@ From version 0.9.20 the emulators are not part of the system: you install only t
 - On the home screen, choose the **Store** button (the bag). Up to 0.9.48 it was also in **Settings → Card and data**.
 - On a new card, with no emulators yet, the console offers to open it after you connect the Wi-Fi.
 
-The Store opens on its folders: **Arcade**, **Consoles**, **Computers** (from 0.9.37; before, ScummVM is under Consoles), **Apps**, **Themes**, **Bezels** (from 0.9.37), **Filters** (from 0.9.51) and **Linux games**. The **Linux games** folder has its first games from 0.9.58: see [Linux games](Linux-games#from-the-store). Consoles and computers are sorted by maker and then by year (from the catalogue of 0.9.58). A folder marked *Soon* has no packages yet: they will arrive with the next updates (the **Files** app is there from 0.9.40; more apps are being tested on the Development channel). A number on a folder tells how many of its packages have an update.
+The Store opens on its folders: first the emulators (**Arcade**, **Consoles**, **Computers**), then **Linux games**, **Apps**, and the additions to the system (**Themes**, **Bezels**, **Filters**); this order is from 0.9.67. **Computers** is there from 0.9.37 (before, ScummVM is under Consoles), **Bezels** from 0.9.37, **Filters** from 0.9.51. The **Linux games** folder has its first games from 0.9.58: see [Linux games](Linux-games#from-the-store). Consoles and computers are sorted by maker and then by year (from the catalogue of 0.9.58). A folder marked *Soon* has no packages yet: they will arrive with the next updates (the **Files** app is there from 0.9.40; more apps are being tested on the Development channel). An arrow with a number on a folder tells how many of its packages have an update.
 
 ![The Store folders](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/store-folders.png)
 
@@ -14,17 +14,21 @@ Inside a folder every emulator has the picture of its console:
 | Looks like | Means |
 |---|---|
 | In colour | Installed and up to date |
-| In colour, with **Update** | A newer version is available |
+| In colour, with a blue **arrow** | A newer version is available |
 | In grey | Not installed |
-| In grey, with **Archived** | Archived: the emulator is gone, its games and saves are still on the card |
+| In grey, with a grey **box** | Archived: the emulator is gone, its games and saves are still on the card |
+| Orange **flask** | Experimental: not tried on the consoles yet |
+| Red **exclamation mark** | It needs a newer system |
+
+Up to 0.9.66 the same states were written as labels (**Update**, **Archived**, **Experimental**).
 
 ![Consoles in the Store: installed in colour, the others in grey](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/store.png)
 
-From 0.9.45 the Store is the same on the Stable and Development system channels, and new packages arrive without a system update. A package with the orange **Experimental** label installs, but has not been tried on the consoles yet (today: Nintendo 64, PlayStation Portable, the computers, and the apps Music player, SD card space and Diagnostics); its page says so above the Install button. Packages confirmed on a console show **Tested on** with the model. A package that needs a newer system answers **Update the system first**.
+From 0.9.45 the Store is the same on the Stable and Development system channels, and new packages arrive without a system update. A package with the orange flask (the **Experimental** label up to 0.9.66) installs, but has not been tried on the consoles yet (today: Nintendo 64, PlayStation Portable, the computers, and the apps Music player, SD card space and Diagnostics); its page says so above the Install button. Packages confirmed on a console show **Tested on** with the model. A package that needs a newer system answers **Update the system first**. A package that works only on one model is not shown on the other at all (from 0.9.67): today Deadcast, the Dreamcast emulator, appears only on the Brick Pro.
 
 ## Installing, updating, archiving, deleting
 
-Press **A** on an emulator for its details: the consoles it plays, version, download size and space on the card. The buttons depend on its state:
+Press **A** on an emulator for its page (a full page from 0.9.67): the consoles it plays, version, installed version, download size and space on the card, state and the models it was tried on. Some packages, like the themes, have pictures: **L/R** show them. The buttons depend on its state:
 
 - **Install** / **Update**: downloads the package and installs it. Press **B** to stop a download.
 - **Archive**: removes only the emulator. Games, saves and images stay, like archiving a game on the Switch: **Download again** brings it back with everything as before.
@@ -41,6 +45,8 @@ From 0.9.48 the Apps folder also has **Download images**: it is the program behi
 From 0.9.53 the Apps folder also has **SD card space** (Experimental): it shows how much of the card Mosaik uses and expands it to the whole card when needed. See [Troubleshooting](Troubleshooting#only-about-2-gb-of-space-on-a-big-card).
 
 From 0.9.57 the Apps folder also has **Diagnostics** (Experimental): one page with the state of the console (system, card, battery, processor and memory, Wi-Fi, controllers). **A** tests the Wi-Fi speed, **X** saves a report in `Arcade/Logs/diagnostica-<date>.txt` with the last lines of the logs, to attach to a bug report: network names, IP and MAC addresses are removed. Apps go to sleep and power off by themselves when left idle, like the menu (from 0.9.57, with the apps updated).
+
+From 0.9.67 the Apps folder also has **Download files** (Experimental): it downloads files from web addresses that you write in `Apps/urlget/links.txt`, one per line (copy the file with **Transfer files**, by Wi-Fi). An address can be a file, or an archive.org item: then the app lists its files, you choose them (also by type) and where they go, a `Roms` folder or `Bios`. Only HTTPS addresses, and every file is checked against its size and fingerprint before it takes its name. The app has no addresses of its own: only download what you have the right to have.
 
 From 0.9.62 the Apps folder also has **Video** (Experimental): it plays MP4, MKV, WebM, AVI and MOV files from the `Video` folder (copy them with **Transfer files**, by Wi-Fi), and resumes each video where you left it. **A** pauses, **Left/Right** skip 10 seconds, **L/R** one minute, **B** goes back to the list. 720p plays smoothly; 1080p works in H.264.
 
@@ -77,7 +83,7 @@ On a system older than 0.9.37 the sets appear among the consoles and are not use
 | Consoles | mGBA | Game Boy Advance |
 | Consoles | Beetle NeoPop | Neo Geo Pocket |
 | Consoles | PCSX ReARMed | PlayStation |
-| Consoles | Deadcast | Dreamcast (tested on the Brick Pro) |
+| Consoles | Deadcast | Dreamcast, Brick Pro only (on the Smart Pro the screen stays black; from 0.9.67 the Store does not show it there) |
 | Consoles | Genesis Plus GX | also Sega CD / Mega-CD (BIOS `bios_CD_U.bin`, `bios_CD_E.bin` or `bios_CD_J.bin`) |
 | Consoles | Beetle PCE Fast | also PC Engine CD (BIOS `syscard3.pce`) |
 | Consoles | Stella 2014 | Atari 2600 |

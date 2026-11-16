@@ -43,7 +43,7 @@ The `Arcade` folder is the same on both models: ROMs and saves can move from one
 
 **PlayStation:** discs as `.chd` (recommended: one file per disc, smaller), `.cue` with its `.bin` files, or `.pbp`. For a game on several discs, write a `.m3u` file in the same folder with the name of each disc on its own line: only the `.m3u` shows in the list, and **Disc** in the game menu changes disc. A PlayStation BIOS (`scph5501.bin`, `scph1001.bin`…) in `Bios` is optional: without it the emulator uses its own, which runs most games. Games get a DualShock, so the ones that use the analog sticks can read them.
 
-**Dreamcast:** discs as `.chd` (recommended), `.gdi` with its track files, `.cdi`, or a `.m3u` for several discs; the BIOS `dc_boot.bin` goes in `Bios/dc`. The Dreamcast runs with Deadcast, which has its own menu: open it with **Menu** and always quit the game from there, so the memory-card saves are written. Settings, memory cards and save states are in `Saves/dc`. A short press of power sleeps, holding it powers off. Tested on the Brick Pro; on the Smart Pro the picture may not be right yet.
+**Dreamcast:** discs as `.chd` (recommended), `.gdi` with its track files, `.cdi`, or a `.m3u` for several discs; the BIOS `dc_boot.bin` goes in `Bios/dc`. The Dreamcast runs with Deadcast, which has its own menu: open it with **Menu** and always quit the game from there, so the memory-card saves are written. Settings, memory cards and save states are in `Saves/dc`. A short press of power sleeps, holding it powers off. For now on the Brick Pro only: on the Smart Pro the screen stays black, and from 0.9.67 the Store does not offer it there.
 
 ## Battery saves
 
