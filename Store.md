@@ -24,7 +24,7 @@ Up to 0.9.66 the same states were written as labels (**Update**, **Archived**, *
 
 ![Consoles in the Store: installed in colour, the others in grey](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/store.png)
 
-From 0.9.45 the Store is the same on the Stable and Development system channels, and new packages arrive without a system update. A package with the orange flask (the **Experimental** label up to 0.9.66) installs, but has not been tried on the consoles yet (today most emulators; tested on the consoles: FinalBurn Neo, MAME 2003-Plus, Snes9x, Genesis Plus GX and, on the Brick Pro, Deadcast and Mupen64Plus); its page says so above the Install button. Packages confirmed on a console show **Tested on** with the model. A package that needs a newer system answers **Update the system first**. A package that works only on one model is not shown on the other at all (from 0.9.67): today Deadcast, the Dreamcast emulator, appears only on the Brick Pro, and Flycast only on the Smart Pro.
+From 0.9.45 the Store is the same on the Stable and Development system channels, and new packages arrive without a system update. A package with the orange flask (the **Experimental** label up to 0.9.66) installs, but has not been tried on the consoles yet (today most emulators; tested on the consoles: FinalBurn Neo, MAME 2003-Plus, Snes9x, Genesis Plus GX, Mupen64Plus and, on the Brick Pro, Deadcast); its page says so above the Install button. A package without the flask has been tried on the consoles where the Store shows it (up to 0.9.76 its page also said **Tested on** with the model). A package that needs a newer system answers **Update the system first**. A package that works only on one model is not shown on the other at all (from 0.9.67): today Deadcast, the Dreamcast emulator, appears only on the Brick Pro, and Flycast only on the Smart Pro.
 
 ## Installing, updating, deleting
 
@@ -100,7 +100,7 @@ On a system older than 0.9.37 the sets appear among the consoles and are not use
 | Consoles | PokeMini | Pokémon mini |
 | Consoles | Beetle VB | Virtual Boy |
 | Consoles | PPSSPP | PlayStation Portable (from 0.9.37) |
-| Consoles | Mupen64Plus | Nintendo 64 (from 0.9.44), tested on the Brick Pro, no longer experimental from 0.9.75. `.z64`, `.n64`, `.v64` in `Roms/N64`; hold Menu for Mosaik's menu with save and load state (system 0.9.75) and the **Controls** page (0.9.76), and exit from there so the saves are written. See [Controls](Controls#in-nintendo-64-games) |
+| Consoles | Mupen64Plus | Nintendo 64 (from 0.9.44), tested on the Smart Pro and the Brick Pro, no longer experimental from 0.9.75. `.z64`, `.n64`, `.v64` in `Roms/N64`; hold Menu for Mosaik's menu with save and load state (system 0.9.75) and the **Controls** page (0.9.76), and exit from there so the saves are written. See [Controls](Controls#in-nintendo-64-games) |
 | Computers | ScummVM | Point-and-click adventures: each game in its own folder in `Roms/SCUMMVM` |
 | Computers | Fuse | ZX Spectrum, **experimental**: `.tzx`, `.tap`, `.z80`, `.sna` and more in `Roms/ZX`; Select opens the emulator's own keyboard |
 | Computers | blueMSX | MSX and MSX2, **experimental**: cartridges (`.rom`, `.mx1`, `.mx2`) in `Roms/MSX`, with the free C-BIOS included. For disks and tapes you need the original BIOS: from the next system update, copy your blueMSX `Machines` and `Databases` folders to `Bios/bluemsx` |
