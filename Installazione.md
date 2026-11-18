@@ -11,7 +11,7 @@ Mosaik vive tutto sulla microSD. La memoria interna della console non viene tocc
 
    **Controlla il nome del file: con l'immagine dell'altro modello la console non parte.** Non si rovina nulla: basta scrivere quella giusta.
 
-   > **Ignora tutti gli altri file** della release. `file-0`, `file-1`…, `update.txt`, `update.sig`, `store.cat`, `store.json` e `store.sig` servono all'aggiornamento Wi-Fi e allo Store della console, che li scaricano da soli. I file `store-….zip` sono gli emulatori, solo per una console senza Wi-Fi (punto 4). Gli archivi `.tar.gz` e `.tar.bz2` sono codice sorgente, pubblicato per le licenze open source.
+   > **Ignora tutti gli altri file** della release. `file-0`, `file-1`…, `update.txt`, `update.sig` e `store.cat` servono all'aggiornamento Wi-Fi e allo Store della console, che li scaricano da soli. I file `store-….zip` sono gli emulatori, solo per una console senza Wi-Fi, e vogliono accanto `store.json` e `store.sig` (punto 4). Gli archivi `.tar.gz` e `.tar.bz2` sono codice sorgente, pubblicato per le licenze open source.
 2. Apri [balenaEtcher](https://etcher.balena.io/), scegli il file e la microSD, poi avvia la scrittura. Etcher controlla da solo che la copia sia corretta.
 
 > **Tutto ciò che c'è sulla scheda viene cancellato.** Se il computer alla fine chiede di formattare una parte della scheda, rispondi di no.
@@ -32,7 +32,7 @@ Mosaik vive tutto sulla microSD. La memoria interna della console non viene tocc
 
 Una scheda nuova non ha emulatori. Collega il Wi-Fi (**Impostazioni → Sistema → Wi-Fi**): la console propone di aprire lo **Store**, dove scegli gli emulatori che ti servono. Vedi [Lo Store](Lo-Store).
 
-Senza Wi-Fi, scarica dalla release i file `store-….zip` degli emulatori che vuoi e copiali nella cartella principale della scheda: al prossimo avvio la console propone di installarli.
+Senza Wi-Fi, scarica dalla release i file `store-….zip` degli emulatori che vuoi e copiali nella cartella principale della scheda **insieme a `store.json` e `store.sig`** della stessa release: dimostrano che i pacchetti sono autentici, e senza un pacchetto viene rifiutato. Al prossimo avvio la console propone di installarli.
 
 ## 5. Copia i giochi
 

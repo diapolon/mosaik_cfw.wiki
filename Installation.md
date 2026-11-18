@@ -11,7 +11,7 @@ Mosaik lives entirely on the microSD. The console's internal storage is left alo
 
    **Check the file name: with the image of the other model the console won't start.** Nothing gets damaged: just write the right one.
 
-   > **Ignore all the other files** in the release. `file-0`, `file-1`…, `update.txt`, `update.sig`, `store.cat`, `store.json` and `store.sig` are for the console's Wi-Fi updater and Store, which download them by themselves. The `store-….zip` files are the emulators, only for a console without Wi-Fi (step 4). The `.tar.gz` and `.tar.bz2` archives are source code, published for the open-source licenses.
+   > **Ignore all the other files** in the release. `file-0`, `file-1`…, `update.txt`, `update.sig` and `store.cat` are for the console's Wi-Fi updater and Store, which download them by themselves. The `store-….zip` files are the emulators, only for a console without Wi-Fi, and they need `store.json` and `store.sig` next to them (step 4). The `.tar.gz` and `.tar.bz2` archives are source code, published for the open-source licenses.
 2. Open [balenaEtcher](https://etcher.balena.io/), choose the file and the microSD, then start writing. Etcher checks the copy by itself.
 
 > **Everything on the card is erased.** If your computer asks to format part of the card afterwards, say no.
@@ -32,7 +32,7 @@ Mosaik lives entirely on the microSD. The console's internal storage is left alo
 
 A new card has no emulators. Connect the Wi-Fi (**Settings → System → Wi-Fi**): the console offers to open the **Store**, where you choose the emulators you need. See [Store](Store).
 
-Without Wi-Fi, download from the release the `store-….zip` files of the emulators you want and copy them to the main folder of the card: at the next start the console offers to install them.
+Without Wi-Fi, download from the release the `store-….zip` files of the emulators you want and copy them to the main folder of the card **together with `store.json` and `store.sig`** from the same release: they prove the packages are genuine, and without them a package is refused. At the next start the console offers to install them.
 
 ## 5. Copy your games
 
