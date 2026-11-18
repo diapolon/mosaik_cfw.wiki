@@ -2,7 +2,7 @@
 
 | Button | What it does |
 |---|---|
-| Power, short press | From 0.9.70 a window with **Cancel**, **Sleep**, **Restart** and **Power off**, everywhere: in the menu, in games (Restart and Power off save the game first), in Linux games and apps; Sleep is already selected, and pressing power again sleeps. Deadcast, Flycast, PPSSPP and N64 still sleep right away. Up to 0.9.69 it only asks whether to sleep. One more press wakes the console and the game continues where it was. |
+| Power, short press | From 0.9.70 a window with **Cancel**, **Sleep**, **Restart** and **Power off**, everywhere: in the menu, in games (Restart and Power off save the game first), in Linux games and apps; Sleep is already selected, and pressing power again sleeps. Deadcast and PPSSPP still sleep right away. Up to 0.9.69 it only asks whether to sleep. One more press wakes the console and the game continues where it was. |
 | Power, held | After a couple of seconds it asks whether to power off or restart. During a game it saves and powers off. |
 | Volume + / − | Change the volume, with an on-screen bar even in games. |
 
@@ -36,11 +36,31 @@ Press **Menu** to open the game menu: resume, switch game, save and load state, 
 | Menu + Up / Down | Volume |
 | Menu + Left / Right | Brightness |
 
-From the menu's **Controls** item you can choose which console button each game control uses, for that game only. Every item of the menu is explained in [Playing](Playing).
+From the menu's **Controls** item you can choose which console button each game control uses, for this game, the whole console or every game (**Change for**). Every item of the menu is explained in [Playing](Playing).
 
 ## In Dreamcast games
 
-On the Brick Pro the Dreamcast runs with Deadcast: **Menu** opens Deadcast's own menu, with save states, options and quit. On the Smart Pro it runs with Flycast (experimental, from 0.9.67): **Menu** opens Flycast's own menu. Always quit the game from the emulator's menu, so the memory-card saves are written: Mosaik's game menu is not available there. A short press of power sleeps, holding it powers off.
+On the Brick Pro the Dreamcast runs with Deadcast: **Menu** opens Deadcast's own menu, with save states, options and quit; Mosaik's game menu is not available there, and a short press of power sleeps right away. On the Smart Pro it runs with Flycast (experimental, from 0.9.67): **Menu** or **Select** open Flycast's own menu, and **holding Menu** opens Mosaik's menu, with a **Controls** page (from 0.9.76). Always quit the game from the emulator's menu, so the memory-card saves are written. From 0.9.76 A, B, X and Y are the buttons with those letters on the TrimUI (update **Dreamcast** in the Store); controls already changed by hand are kept.
+
+## In Nintendo 64 games
+
+Hold **Menu** for 1 second: Mosaik's menu appears over the paused game with resume, **Save state** and **Load state** (from 0.9.75, one slot, in `Saves/n64/state`), **Controls** (from 0.9.76), volume, brightness and exit. Always leave the game with **Exit to menu**, so the cartridge saves are written.
+
+The **Controls** page shows which TrimUI button does each Nintendo 64 button:
+
+<img src="https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/ingame-n64-controls.png" width="480" alt="Controls page of the Nintendo 64">
+
+| Nintendo 64 | TrimUI |
+|---|---|
+| A, B | A, B |
+| Z | L2 or R2 |
+| L, R | L1, R1 |
+| Start | Start |
+| Stick | Left stick |
+| D-pad | D-pad |
+| C buttons | Right stick; also Y (C left) and X (C up) |
+
+Up to 0.9.75 the buttons went by position (the N64 A was the TrimUI B): update **Nintendo 64** in the Store. The controls are in `Saves/n64/mupen64plus/mupen64plus.cfg`, which you can edit with **Files** or **Transfer files**; controls changed by hand are kept by the update. To try the heavier Glide64mk2 graphics, write `glide64mk2` in `Saves/n64/video.txt`.
 
 ## Analog sticks
 

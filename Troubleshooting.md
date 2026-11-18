@@ -60,7 +60,7 @@ Check that Wi-Fi is connected and that the date and time are right. Some lesser-
 
 ## Dreamcast: saves lost or the game won't close
 
-Always leave a Dreamcast game from the emulator's own menu (**Menu**, then quit): Deadcast on the Brick Pro, Flycast on the Smart Pro. The memory-card saves are written only then. Mosaik's game menu is not available while they run; holding power powers off.
+Always leave a Dreamcast game from the emulator's own menu (**Menu**, then quit): Deadcast on the Brick Pro, Flycast on the Smart Pro. The memory-card saves are written only then. With Deadcast Mosaik's game menu is not available; with Flycast holding Menu opens it, but quit from Flycast's menu anyway. Holding power powers off.
 
 ## Sound on the wrong side
 

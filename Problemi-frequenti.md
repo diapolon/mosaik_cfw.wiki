@@ -60,7 +60,7 @@ Controlla che il Wi-Fi sia collegato e che data e ora siano giuste. Alcuni gioch
 
 ## Dreamcast: salvataggi persi o il gioco non si chiude
 
-Esci sempre da un gioco Dreamcast dal menu dell'emulatore (**Menu**, poi esci): Deadcast sulla Brick Pro, Flycast sulla Smart Pro. Solo così i salvataggi della memory card vengono scritti. Mentre sono aperti il menu di gioco di Mosaik non c'è; tenendo premuto l'accensione la console si spegne.
+Esci sempre da un gioco Dreamcast dal menu dell'emulatore (**Menu**, poi esci): Deadcast sulla Brick Pro, Flycast sulla Smart Pro. Solo così i salvataggi della memory card vengono scritti. Con Deadcast il menu di gioco di Mosaik non c'è; con Flycast si apre tenendo premuto Menu, ma esci comunque dal menu di Flycast. Tenendo premuto l'accensione la console si spegne.
 
 ## Suono dal lato sbagliato
 

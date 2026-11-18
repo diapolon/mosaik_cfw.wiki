@@ -36,7 +36,7 @@ Every emulator is a package you install from the [Store](Store) (from version 0.
 | PPSSPP | 1.20.4 | PlayStation Portable | `Arcade/Roms/PSP` | `.iso`, `.cso`, `.chd`, `.pbp` |
 | Fuse, blueMSX, VICE (experimental) | from 0.9.46 | ZX Spectrum, MSX, Commodore 64 (Computers in the Store) | `Arcade/Roms/ZX`, `MSX`, `C64` | `.tzx`, `.tap`, `.z80`; `.rom`, `.dsk`, `.cas`; `.d64`, `.t64`, `.prg`, `.crt` (zipped or not). MSX BIOS in `Bios/bluemsx` |
 | DOSBox Pure, PUAE (experimental) | from 0.9.47 | DOS, Amiga (Computers in the Store) | `Arcade/Roms/DOS`, `Arcade/Roms/AMIGA` | DOS: a `.zip` per game; Amiga: `.adf`, `.hdf`, `.lha`, `.m3u`. Amiga Kickstart in `Bios` |
-| Mupen64Plus | 2.6.0 (experimental) | Nintendo 64 | `Arcade/Roms/N64` | `.z64`, `.n64`, `.v64` |
+| Mupen64Plus | 2.6.0 | Nintendo 64 | `Arcade/Roms/N64` | `.z64`, `.n64`, `.v64` |
 | Linux games | - | Native 64-bit ARM games | `Arcade/Linux` | See [Linux games](Linux-games) |
 
 BIOS files go in `Arcade/Bios`, for example `neogeo.zip` for Neo Geo games. The GBA works without a BIOS; `gba_bios.bin` is used if present. **ROMs and BIOS files are not included.**

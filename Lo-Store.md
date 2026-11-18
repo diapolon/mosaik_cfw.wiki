@@ -24,7 +24,7 @@ Fino alla 0.9.66 gli stessi stati erano scritti come etichette (**Aggiornamento*
 
 ![Le console nello Store: installate a colori, le altre in grigio](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/store.png)
 
-Dalla 0.9.45 lo Store è lo stesso sui canali Stabile e Sviluppo del sistema, e i pacchetti nuovi arrivano senza aggiornare il sistema. Un pacchetto con la beuta arancione (l'etichetta **Sperimentale** fino alla 0.9.66) si installa, ma non è ancora provato sulle console (oggi quasi tutti; provati sulle console: FinalBurn Neo, MAME 2003-Plus, Snes9x, Genesis Plus GX e, sulla Brick Pro, Deadcast); la sua scheda lo dice sopra il pulsante Installa. I pacchetti confermati su una console mostrano **Provato su** con il modello. Un pacchetto che chiede un sistema più nuovo risponde **Aggiorna prima il sistema**. Un pacchetto che funziona solo su un modello non compare proprio sull'altro (dalla 0.9.67): oggi Deadcast, l'emulatore del Dreamcast, si vede solo sulla Brick Pro, e Flycast solo sulla Smart Pro.
+Dalla 0.9.45 lo Store è lo stesso sui canali Stabile e Sviluppo del sistema, e i pacchetti nuovi arrivano senza aggiornare il sistema. Un pacchetto con la beuta arancione (l'etichetta **Sperimentale** fino alla 0.9.66) si installa, ma non è ancora provato sulle console (oggi quasi tutti; provati sulle console: FinalBurn Neo, MAME 2003-Plus, Snes9x, Genesis Plus GX e, sulla Brick Pro, Deadcast e Mupen64Plus); la sua scheda lo dice sopra il pulsante Installa. I pacchetti confermati su una console mostrano **Provato su** con il modello. Un pacchetto che chiede un sistema più nuovo risponde **Aggiorna prima il sistema**. Un pacchetto che funziona solo su un modello non compare proprio sull'altro (dalla 0.9.67): oggi Deadcast, l'emulatore del Dreamcast, si vede solo sulla Brick Pro, e Flycast solo sulla Smart Pro.
 
 ## Installare, aggiornare, eliminare
 
@@ -88,7 +88,7 @@ Con un sistema più vecchio della 0.9.37 le serie compaiono tra le console e nei
 | Console | Beetle NeoPop | Neo Geo Pocket |
 | Console | PCSX ReARMed | PlayStation |
 | Console | Deadcast | Dreamcast, solo Brick Pro (sulla Smart Pro lo schermo resta nero; dalla 0.9.67 lo Store lì non lo mostra) |
-| Console | Flycast | Dreamcast sulla Smart Pro, **sperimentale**, richiede il sistema 0.9.67: stessi giochi, BIOS e cartella `Roms/DC` di Deadcast; **Menu** apre il menu di Flycast, da cui si esce dal gioco. Impostazioni e memory card stanno in `Saves/dc/flycast` |
+| Console | Flycast | Dreamcast sulla Smart Pro, **sperimentale**, richiede il sistema 0.9.67: stessi giochi, BIOS e cartella `Roms/DC` di Deadcast; **Menu** apre il menu di Flycast, da cui si esce dal gioco; tenendo premuto Menu si apre il menu di Mosaik con la pagina **Comandi**. Impostazioni e memory card stanno in `Saves/dc/flycast` |
 | Console | Genesis Plus GX | anche Sega CD / Mega-CD (BIOS `bios_CD_U.bin`, `bios_CD_E.bin` o `bios_CD_J.bin`) |
 | Console | Beetle PCE Fast | anche PC Engine CD (BIOS `syscard3.pce`) |
 | Console | Stella 2014 | Atari 2600 |
@@ -100,7 +100,7 @@ Con un sistema più vecchio della 0.9.37 le serie compaiono tra le console e nei
 | Console | PokeMini | Pokémon mini |
 | Console | Beetle VB | Virtual Boy |
 | Console | PPSSPP | PlayStation Portable (dalla 0.9.37) |
-| Console | Mupen64Plus | Nintendo 64, **sperimentale** (dalla 0.9.44): non ancora provato con giochi sulle console. `.z64`, `.n64`, `.v64` in `Roms/N64`; tieni premuto Menu ed esci dal menu di Mosaik, così i salvataggi vengono scritti |
+| Console | Mupen64Plus | Nintendo 64 (dalla 0.9.44), provato sulla Brick Pro, non più sperimentale dalla 0.9.75. `.z64`, `.n64`, `.v64` in `Roms/N64`; tieni premuto Menu per il menu di Mosaik con salva e carica stato (sistema 0.9.75) e la pagina **Comandi** (0.9.76), ed esci da lì, così i salvataggi vengono scritti. Vedi [Comandi](Comandi#nei-giochi-nintendo-64) |
 | Computer | ScummVM | Avventure punta e clicca: ogni gioco nella sua cartella in `Roms/SCUMMVM` |
 | Computer | Fuse | ZX Spectrum, **sperimentale**: `.tzx`, `.tap`, `.z80`, `.sna` e altri in `Roms/ZX`; Select apre la tastiera dell'emulatore |
 | Computer | blueMSX | MSX e MSX2, **sperimentale**: cartucce (`.rom`, `.mx1`, `.mx2`) in `Roms/MSX`, con C-BIOS, libero, già incluso. Per dischi e cassette servono i BIOS originali: dal prossimo aggiornamento del sistema, copia le cartelle `Machines` e `Databases` di blueMSX in `Bios/bluemsx` |

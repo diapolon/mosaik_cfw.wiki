@@ -2,7 +2,7 @@
 
 | Tasto | Cosa fa |
 |---|---|
-| Accensione, breve | Dalla 0.9.70 una finestra con **Annulla**, **Sospendi**, **Riavvia** e **Spegni**, da ogni parte: nel menu, nei giochi (Riavvia e Spegni salvano prima la partita), nei giochi Linux e nelle app; Sospendi è già scelto, e premendo di nuovo il tasto si sospende. Deadcast, Flycast, PPSSPP e N64 sospendono ancora subito. Fino alla 0.9.69 chiede solo se sospendere. Un'altra pressione risveglia la console e il gioco riprende da dove era. |
+| Accensione, breve | Dalla 0.9.70 una finestra con **Annulla**, **Sospendi**, **Riavvia** e **Spegni**, da ogni parte: nel menu, nei giochi (Riavvia e Spegni salvano prima la partita), nei giochi Linux e nelle app; Sospendi è già scelto, e premendo di nuovo il tasto si sospende. Deadcast e PPSSPP sospendono ancora subito. Fino alla 0.9.69 chiede solo se sospendere. Un'altra pressione risveglia la console e il gioco riprende da dove era. |
 | Accensione, tenuto | Dopo un paio di secondi chiede se spegnere o riavviare. Durante un gioco salva la partita e spegne. |
 | Volume + / − | Regolano il volume, con una barra a schermo anche in gioco. |
 
@@ -36,11 +36,31 @@ Premi **Menu** per aprire il menu del gioco: riprendi, cambia gioco, salva e car
 | Menu + Su / Giù | Volume |
 | Menu + Sinistra / Destra | Luminosità |
 
-Dalla voce **Comandi** del menu puoi scegliere quale tasto della console usa ogni comando del gioco, solo per quel gioco. Ogni voce del menu è spiegata in [Giocare](Giocare).
+Dalla voce **Comandi** del menu puoi scegliere quale tasto della console usa ogni comando del gioco, per questo gioco, per tutta la console o per tutti i giochi (**Cambia per**). Ogni voce del menu è spiegata in [Giocare](Giocare).
 
 ## Nei giochi Dreamcast
 
-Sulla Brick Pro il Dreamcast gira con Deadcast: **Menu** apre il menu di Deadcast, con stati salvati, opzioni e uscita. Sulla Smart Pro gira con Flycast (sperimentale, dalla 0.9.67): **Menu** apre il menu di Flycast. Esci sempre dal gioco dal menu dell'emulatore, così i salvataggi della memory card vengono scritti: lì il menu di gioco di Mosaik non c'è. Una pressione breve dell'accensione sospende, tenerlo premuto spegne.
+Sulla Brick Pro il Dreamcast gira con Deadcast: **Menu** apre il menu di Deadcast, con stati salvati, opzioni e uscita; lì il menu di gioco di Mosaik non c'è, e una pressione breve dell'accensione sospende subito. Sulla Smart Pro gira con Flycast (sperimentale, dalla 0.9.67): **Menu** o **Select** aprono il menu di Flycast, e **tenendo premuto Menu** si apre il menu di Mosaik, con la pagina **Comandi** (dalla 0.9.76). Esci sempre dal gioco dal menu dell'emulatore, così i salvataggi della memory card vengono scritti. Dalla 0.9.76 A, B, X e Y sono i tasti con quelle lettere sulla TrimUI (aggiorna **Dreamcast** nello Store); i comandi già cambiati a mano restano.
+
+## Nei giochi Nintendo 64
+
+Tieni premuto **Menu** per 1 secondo: sopra al gioco fermo compare il menu di Mosaik con riprendi, **Salva stato** e **Carica stato** (dalla 0.9.75, uno slot, in `Saves/n64/state`), **Comandi** (dalla 0.9.76), volume, luminosità ed esci. Esci sempre dal gioco con **Esci al menu**, così i salvataggi della cartuccia vengono scritti.
+
+La pagina **Comandi** mostra quale tasto della TrimUI fa ogni tasto del Nintendo 64:
+
+<img src="https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/ingame-n64-controls.png" width="480" alt="Pagina Comandi del Nintendo 64">
+
+| Nintendo 64 | TrimUI |
+|---|---|
+| A, B | A, B |
+| Z | L2 o R2 |
+| L, R | L1, R1 |
+| Start | Start |
+| Levetta | Levetta sinistra |
+| Croce | Croce |
+| Tasti C | Levetta destra; anche Y (C sinistra) e X (C su) |
+
+Fino alla 0.9.75 i tasti andavano per posizione (la A del N64 era la B della TrimUI): aggiorna **Nintendo 64** nello Store. I comandi sono in `Saves/n64/mupen64plus/mupen64plus.cfg`, che puoi cambiare con **Esplora file** o **Trasferisci file**; quelli cambiati a mano l'aggiornamento li lascia. Per provare la grafica Glide64mk2, più pesante, scrivi `glide64mk2` in `Saves/n64/video.txt`.
 
 ## Levette analogiche
 
