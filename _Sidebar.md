@@ -1,4 +1,4 @@
-**[English](Home)**
+**[English](Home)** · [Website](https://www.mosaikcfw.org)
 
 - [Installation](Installation)
 - [Store](Store)
@@ -11,7 +11,7 @@
 - [Linux games and apps](Linux-games)
 - [Troubleshooting](Troubleshooting)
 
-**[Italiano](Italiano)**
+**[Italiano](Italiano)** · [Sito](https://www.mosaikcfw.org/it/)
 
 - [Installazione](Installazione)
 - [Lo Store](Lo-Store)
