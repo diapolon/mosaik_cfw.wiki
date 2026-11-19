@@ -56,6 +56,8 @@ Le impostazioni si aprono con **Start** e sono divise in otto sezioni. L'aspetto
 | Batteria | Dalla 0.9.64: la carica delle ultime ore in un grafico e il tempo rimasto, stimato dopo circa un quarto d'ora di uso a batteria (la sospensione non conta). Dalla 0.9.65 anche l'ultima sospensione e quanta carica è costata, disegnata come una linea grigia sottile. |
 | Wi-Fi | Accende o spegne il Wi-Fi. Se è acceso, dopo l'accensione della console si collega in circa 15 secondi. |
 | Reti Wi-Fi | Mostra le reti a cui collegarsi. |
+| Bluetooth | Dalla 0.9.88: accende o spegne il Bluetooth, per cuffie e casse. Vedi [Cuffie Bluetooth](Cuffie-Bluetooth). |
+| Dispositivi Bluetooth | Cerca (**Y**), abbina e collega (**A**), dimentica (**X**) cuffie, casse e controller. |
 | Ora automatica | Dalla 0.9.64, accesa di partenza: con il Wi-Fi collegato la console prende l'ora esatta da internet, una volta per accensione. |
 | Data e ora, Fuso orario | L'ora segue anche l'ora legale. Dalla 0.9.39 ci sono tutti i fusi: **A** su Fuso orario apre le regioni, poi le città con lo scostamento da UTC. |
 | Sospensione automatica | Mette in sospensione dopo un periodo senza usare i tasti, nel launcher e (dalla 0.9.57) nelle app. Mai mentre la console lavora: scarica, installa, verifica, trasferisce file, gioca. Una finestra che aspetta una scelta non la tiene sveglia. Il tasto di accensione la risveglia. |

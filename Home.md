@@ -53,5 +53,6 @@ The stock TrimUI emulators and RetroArch are not included.
 - [Playing](Playing): The game page and the in-game menu: saves, performance profile, aspect ratio, filters, bezels, controls.
 - [Settings](Settings): What each option does, category by category.
 - [Wi-Fi and updates](Wi-Fi-and-updates): Connect the console, transfer files, back up and restore, update the system.
+- [Bluetooth headphones](Bluetooth): Pair headphones and speakers, sound and volume.
 - [Linux games and apps](Linux-games): Add native games and apps with launch.sh.
 - [Troubleshooting](Troubleshooting): Black screen, games that won't start, slowdowns.

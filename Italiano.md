@@ -53,5 +53,6 @@ Gli emulatori originali TrimUI e RetroArch non sono inclusi.
 - [Giocare](Giocare): La scheda del gioco e il menu di gioco: salvataggi, profilo prestazioni, proporzioni, filtri, cornici, comandi.
 - [Impostazioni](Impostazioni): Cosa fa ogni voce, categoria per categoria.
 - [Wi-Fi e aggiornamenti](Wi-Fi-e-aggiornamenti): Collegare la console, trasferire file, fare backup e ripristino, aggiornare il sistema.
+- [Cuffie Bluetooth](Cuffie-Bluetooth): Abbinare cuffie e casse, suono e volume.
 - [Giochi Linux e app](Giochi-Linux): Aggiungere giochi nativi e app con launch.sh.
 - [Problemi frequenti](Problemi-frequenti): Schermo nero, giochi che non partono, rallentamenti.

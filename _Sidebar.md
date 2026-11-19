@@ -8,6 +8,7 @@
 - [Playing: saves, picture, bezels](Playing)
 - [Settings](Settings)
 - [Wi-Fi and updates](Wi-Fi-and-updates)
+- [Bluetooth headphones](Bluetooth)
 - [Linux games and apps](Linux-games)
 - [Troubleshooting](Troubleshooting)
 
@@ -21,5 +22,6 @@
 - [Giocare: salvataggi, immagine, cornici](Giocare)
 - [Impostazioni](Impostazioni)
 - [Wi-Fi e aggiornamenti](Wi-Fi-e-aggiornamenti)
+- [Cuffie Bluetooth](Cuffie-Bluetooth)
 - [Giochi Linux e app](Giochi-Linux)
 - [Problemi frequenti](Problemi-frequenti)

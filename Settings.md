@@ -56,6 +56,8 @@ Settings open with **Start** and are organized in eight sections. How they look 
 | Battery | From 0.9.64: charge over the last hours as a chart and the time left, estimated after about a quarter of an hour of use on battery (sleep does not count). From 0.9.65 also the last sleep and how much charge it cost, drawn as a thin grey line. |
 | Wi-Fi | Turns Wi-Fi on or off. When it is on, the console connects about 15 seconds after power-on. |
 | Wi-Fi networks | Shows the networks to connect to. |
+| Bluetooth | From 0.9.88: turns Bluetooth on or off, for headphones and speakers. See [Bluetooth headphones](Bluetooth). |
+| Bluetooth devices | Search (**Y**), pair and connect (**A**), forget (**X**) headphones, speakers and controllers. |
 | Automatic time | From 0.9.64, on by default: with Wi-Fi connected the console gets the exact time from the internet, once per power on. |
 | Date and time, Time zone | The time also follows daylight saving. From 0.9.39 every time zone is there: **A** on Time zone opens the regions, then the cities with their offset from UTC. |
 | Auto sleep | Puts the console to sleep after a period without input, in the launcher and (from 0.9.57) in the apps. Never while the console is working: downloading, installing, checking, transferring files, playing. A window waiting for your choice does not keep it awake. The power button wakes it. |
