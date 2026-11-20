@@ -24,3 +24,14 @@ Headphones have **their own volume**, remembered: the volume keys, the quick pan
 - Wi-Fi and Bluetooth share the same chip: with music in the headphones, downloads over Wi-Fi can be slower.
 - Bluetooth uses some battery: turn it off when you don't need it.
 - If something does not work, `Arcade/Logs/bluetooth.log` on the card says what happened.
+
+## Security
+
+The console runs the Linux kernel of the TrimUI firmware (4.9.191), which still has the Bluetooth flaws found in 2020 ("BleedingTooth"). Mosaik cannot change that kernel: it belongs to the firmware. While Bluetooth is on, someone nearby with the right tools could at least crash the console (it freezes or restarts). Nobody has shown more than that on these consoles, but it can't be ruled out.
+
+What Mosaik does about it:
+
+- Bluetooth is **off** until you turn it on.
+- From 0.9.99, with **no paired device** the console does not accept incoming Bluetooth connections at all: pairing always starts from the console. With paired headphones it accepts them again, because many headphones reconnect by themselves when they are turned on.
+
+What you can do: **turn Bluetooth off when you don't use it**, especially in crowded places, and forget the devices you no longer use (**X** in Bluetooth devices).

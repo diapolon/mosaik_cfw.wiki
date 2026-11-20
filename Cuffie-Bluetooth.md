@@ -24,3 +24,14 @@ Le cuffie hanno **il loro volume**, ricordato: i tasti del volume, il pannello r
 - Wi-Fi e Bluetooth usano lo stesso chip: con la musica nelle cuffie, gli scaricamenti via Wi-Fi possono essere più lenti.
 - Il Bluetooth consuma un po' di batteria: spegnilo quando non ti serve.
 - Se qualcosa non va, `Arcade/Logs/bluetooth.log` sulla scheda dice cosa è successo.
+
+## Sicurezza
+
+La console usa il kernel Linux del firmware TrimUI (4.9.191), che ha ancora i difetti Bluetooth scoperti nel 2020 («BleedingTooth»). Mosaik non può cambiare quel kernel: è del firmware. Con il Bluetooth acceso, qualcuno vicino con gli strumenti giusti potrebbe almeno far cadere la console (si blocca o si riavvia). Su queste console nessuno ha mostrato di più, ma non si può escludere.
+
+Cosa fa Mosaik:
+
+- Il Bluetooth è **spento** finché non lo accendi.
+- Dalla 0.9.99, **senza dispositivi abbinati** la console non accetta nessuna connessione Bluetooth in arrivo: l'abbinamento parte sempre dalla console. Con cuffie abbinate le accetta di nuovo, perché molte cuffie si ricollegano da sole quando le accendi.
+
+Cosa puoi fare tu: **spegni il Bluetooth quando non ti serve**, soprattutto nei posti affollati, e dimentica i dispositivi che non usi più (**X** in Dispositivi Bluetooth).
