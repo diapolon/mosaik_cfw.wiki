@@ -15,11 +15,17 @@
 | X | Scheda del gioco |
 | Y | Aggiunge o toglie dai preferiti |
 | Start | Impostazioni |
-| Select | Filtri e ordinamento (in libreria); **Cambia gioco** nella schermata principale (dalla 0.9.52) |
+| Select | Filtri e ordinamento (in Giochi); **Cambia gioco** nella schermata principale (dalla 0.9.52); la guida dell'emulatore in Piattaforme (dalla 0.9.105) |
 | Menu | Pannello rapido (dalla 0.9.56): batteria, temperatura, tempo di gioco, Wi-Fi, altoparlante, LED, musica, cattura, sospendi, riavvia, spegni, luminosità e volume |
-| L / R | Cambiano scheda in libreria |
+| L / R | Cambiano scheda in Giochi |
 
-Il primo pulsante della schermata iniziale apre **Piattaforme**: un disegno per ogni emulatore, più Linux, preferiti e collezioni. A apre la libreria, B dalla libreria torna a Piattaforme, X scarica le immagini di quell'emulatore (dalla 0.9.38), **Y** apre le **Opzioni** della console: proporzioni, filtro, cornice e processore per tutti i suoi giochi (dalla 0.9.63). La prima voce di ogni lista di giochi è **Gioco a caso** (dalla 0.9.64). Gli emulatori arrivano dallo [Store](Lo-Store): il suo pulsante è anche nella schermata iniziale.
+Il primo pulsante della schermata iniziale apre **Piattaforme**: un disegno per ogni emulatore, più Linux, preferiti e collezioni. A apre i giochi, B da Giochi torna a Piattaforme, X scarica le immagini di quell'emulatore (dalla 0.9.38), **Y** apre le **Opzioni** della console: proporzioni, filtro, cornice e processore per tutti i suoi giochi (dalla 0.9.63). La prima voce di ogni lista di giochi è **Gioco a caso** (dalla 0.9.64). Gli emulatori arrivano dallo [Store](Lo-Store): il suo pulsante è anche nella schermata iniziale.
+
+### Guida degli emulatori
+
+Dalla 0.9.105, in Piattaforme **Select** apre la guida dell'emulatore scelto: il disegno della tua console (Smart Pro o Brick Pro) con cosa fa ogni tasto in quei giochi, e accanto la cartella dove vanno i giochi e i BIOS che servono. Al primo gioco di un emulatore con un menu suo (PSP, Nintendo 64, Dreamcast) la guida compare da sola, una volta. C'è anche nella scheda di ogni emulatore dello Store, prima di installarlo, e dalla 0.9.109 nelle app con tanti tasti (Lettore musicale, Video): **Select** nella schermata App.
+
+![La guida di FinalBurn Neo](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/guide.png)
 
 ## Nei giochi arcade e per console
 

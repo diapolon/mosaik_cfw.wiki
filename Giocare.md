@@ -4,7 +4,7 @@ Come gestire un gioco dalla sua scheda e dal menu che si apre mentre giochi: sal
 
 Dalla 0.9.64 la prima voce di ogni lista di giochi è **Gioco a caso** (un dado): **A** sceglie uno dei giochi mostrati e ne apre la scheda.
 
-Nella libreria premi **X** su un gioco per aprirne la scheda: immagine, piattaforma, tempo di gioco e ultima partita. Da qui **A** avvia il gioco, **Y** lo aggiunge ai preferiti o lo toglie, **X** apre le opzioni del gioco.
+In Giochi premi **X** su un gioco per aprirne la scheda: immagine, piattaforma, tempo di gioco e ultima partita. Da qui **A** avvia il gioco, **Y** lo aggiunge ai preferiti o lo toglie, **X** apre le opzioni del gioco.
 
 ![Scheda del gioco](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/game-page.png)
 
@@ -47,7 +47,7 @@ Durante un gioco arcade o di una console premi **Menu**. Il gioco va in pausa; *
 | Scorciatoie | L'elenco delle combinazioni con Menu |
 | Come gli altri giochi / Come le Impostazioni | Con **Cambia per: Questo gioco** toglie le scelte di questo gioco, che torna a seguire la console; con **Tutti i giochi <console>** toglie le scelte della console, i cui giochi tornano alle Impostazioni (le scelte dei singoli giochi restano). Rotazione, salvataggi e stati restano |
 | Ricomincia | Fa ripartire il gioco dall'inizio; quello che non hai salvato si perde |
-| Esci al menu | Torna alla libreria |
+| Esci al menu | Torna a Giochi |
 
 Dalla 0.9.63 formato, filtro, cornice e processore per tutti i giochi di una console si scelgono anche senza avviarne uno: in **Piattaforme**, premi **Y** (**Opzioni**) sulla console. Sono le stesse scelte di **Cambia per: Tutti i giochi <console>**; comandi e opzioni del gioco restano nel menu del gioco.
 

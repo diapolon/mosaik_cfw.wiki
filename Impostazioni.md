@@ -17,7 +17,7 @@ Le impostazioni si aprono con **Start** e sono divise in otto sezioni. L'aspetto
 
 | Voce | Descrizione |
 |---|---|
-| Tema | Tessera, più i temi installati dallo [Store](Lo-Store) (Cabinato, Onda, Copertina, Stellato…). Ognuno cambia la schermata iniziale, la libreria, la scheda del gioco e le impostazioni. Dalla 0.9.63 ogni tema ricorda variante e copertine in home. |
+| Tema | Tessera, più i temi installati dallo [Store](Lo-Store) (Cabinato, Onda, Copertina, Stellato…). Ognuno cambia la schermata iniziale, Giochi, la scheda del gioco e le impostazioni. Dalla 0.9.63 ogni tema ricorda variante e copertine in home. |
 | Variante del tema | La combinazione di colori. Tessera: Corallo, Salvia, Notte e altre; Cabinato: Fosforo, Cobalto, Rubino e altre. |
 | Lingua | Italiano, inglese, tedesco, spagnolo, francese e portoghese. |
 | Copertine in home | Grandezza delle copertine, nei temi a carosello. |

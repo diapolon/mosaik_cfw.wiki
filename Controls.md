@@ -15,11 +15,17 @@
 | X | Game details |
 | Y | Add to or remove from favorites |
 | Start | Settings |
-| Select | Filters and sorting (in the library); **Switch game** on the home screen (from 0.9.52) |
+| Select | Filters and sorting (in Games); **Switch game** on the home screen (from 0.9.52); the emulator guide in Platforms (from 0.9.105) |
 | Menu | Quick panel (from 0.9.56): battery, temperature, play time, Wi-Fi, speaker, LED, music, screenshot, sleep, restart, power off, brightness and volume |
-| L / R | Switch tabs in the library |
+| L / R | Switch tabs in Games |
 
-The first button on the home screen opens **Platforms**: one picture per emulator, plus Linux, favorites and collections. A opens the library, B in the library comes back to Platforms, X downloads the images of that emulator (from 0.9.38), **Y** opens the console's **Options**: aspect ratio, filter, bezel and processor for all its games (from 0.9.63). The first item of every game list is **Random game** (from 0.9.64). Emulators come from the [Store](Store): its button is on the home screen too.
+The first button on the home screen opens **Platforms**: one picture per emulator, plus Linux, favorites and collections. A opens the games, B in Games comes back to Platforms, X downloads the images of that emulator (from 0.9.38), **Y** opens the console's **Options**: aspect ratio, filter, bezel and processor for all its games (from 0.9.63). The first item of every game list is **Random game** (from 0.9.64). Emulators come from the [Store](Store): its button is on the home screen too.
+
+### Emulator guide
+
+From 0.9.105, in Platforms **Select** opens the guide of the chosen emulator: a drawing of your console (Smart Pro or Brick Pro) with what each button does in those games, and next to it the folder for the games and the BIOS files they need. The first game of an emulator with its own menu (PSP, Nintendo 64, Dreamcast) shows the guide by itself, once. It is also on each emulator's page in the Store, before you install it, and from 0.9.109 in the apps with many buttons (Music player, Video): **Select** on the Apps screen.
+
+![The FinalBurn Neo guide](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/guide.png)
 
 ## In arcade and console games
 

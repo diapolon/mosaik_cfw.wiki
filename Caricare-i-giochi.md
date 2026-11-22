@@ -70,13 +70,13 @@ Se cancelli dei giochi, **Pulisci immagini** elimina le immagini che non servono
 
 ## Trovare e ordinare i giochi
 
-![La finestra dei filtri della libreria](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/filters.png)
+![La finestra dei filtri di Giochi](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/filters.png)
 
-- In libreria, **Select** apre ricerca, genere, collezione e ordinamento.
+- In Giochi, **Select** apre ricerca, genere, collezione e ordinamento.
 - La prima voce di ogni lista di giochi è **Gioco a caso** (dalla 0.9.64): **A** sceglie uno dei giochi mostrati.
 - **Y** aggiunge un gioco ai preferiti.
 - Nella scheda del gioco, **X** apre le collezioni e il cambio di genere.
 - Dalla 0.9.55 ci sono anche quattro collezioni che si riempiono da sole, accanto alle tue: **Da finire** (giochi con un salvataggio automatico giocati negli ultimi 30 giorni), **Partite brevi** (di solito meno di 10 minuti a partita), **Due giocatori** (dai dati di Scarica immagini) e **Mai giocati**. Compaiono solo se hanno qualche gioco.
 - **Impostazioni → Giochi → Generi dei giochi** rinomina o accorpa i generi.
 - **Giochi doppi** decide cosa mostrare se un gioco arcade è sia in FinalBurn Neo sia in MAME.
-- **Piattaforme** (il primo pulsante della schermata iniziale) mostra ogni emulatore con un disegno: A apre la sua libreria.
+- **Piattaforme** (il primo pulsante della schermata iniziale) mostra ogni emulatore con un disegno: A apre i suoi giochi.

@@ -23,7 +23,7 @@ Dalla pagina puoi:
 - **scaricare** qualsiasi file, o una cartella intera come zip, per esempio tutti i salvataggi o i registri;
 - **creare cartelle, rinominare ed eliminare**.
 
-Si scrive solo in `Roms`, `Bios`, `Saves`, `Media`, `Music`, `Video`, `Linux`, `Apps`, `Bezels` e `Themes`. Il resto del sistema si può solo scaricare, e le password del Wi-Fi non si vedono mai. Un file compare sulla scheda solo quando è arrivato completo: se la corrente va via durante un caricamento, il file a metà si toglie alla successiva apertura della finestra. Chiudendo la finestra, i giochi e le immagini nuovi compaiono subito nella libreria.
+Si scrive solo in `Roms`, `Bios`, `Saves`, `Media`, `Music`, `Video`, `Linux`, `Apps`, `Bezels` e `Themes`. Il resto del sistema si può solo scaricare, e le password del Wi-Fi non si vedono mai. Un file compare sulla scheda solo quando è arrivato completo: se la corrente va via durante un caricamento, il file a metà si toglie alla successiva apertura della finestra. Chiudendo la finestra, i giochi e le immagini nuovi compaiono subito in Giochi.
 
 Il trasferimento resta acceso solo finché la finestra è aperta, e il PIN cambia ogni volta. **Dimentica i browser**, nella finestra, cancella tutti i browser ricordati.
 

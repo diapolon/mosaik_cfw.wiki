@@ -17,7 +17,7 @@ Settings open with **Start** and are organized in eight sections. How they look 
 
 | Option | Description |
 |---|---|
-| Theme | Tessera, plus the themes installed from the [Store](Store) (Cabinato, Onda, Cover, Starry…). Each one changes the home screen, the library, the game page and the settings. From 0.9.63 each theme remembers its variant and home covers. |
+| Theme | Tessera, plus the themes installed from the [Store](Store) (Cabinato, Onda, Cover, Starry…). Each one changes the home screen, Games, the game page and the settings. From 0.9.63 each theme remembers its variant and home covers. |
 | Theme variant | The color scheme. Tessera: Coral, Sage, Night and more; Cabinato: Phosphor, Cobalt, Ruby and more. |
 | Language | Italian, English, German, Spanish, French and Portuguese. |
 | Home covers | Size of the covers, in carousel themes. |

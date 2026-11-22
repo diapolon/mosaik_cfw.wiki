@@ -70,13 +70,13 @@ If you delete games, **Clean up images** removes the images no longer needed.
 
 ## Finding and sorting games
 
-![The library filters window](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/filters.png)
+![The Games filters window](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/filters.png)
 
-- In the library, **Select** opens search, genre, collection and sorting.
+- In Games, **Select** opens search, genre, collection and sorting.
 - The first item of every game list is **Random game** (from 0.9.64): **A** picks one of the games shown.
 - **Y** adds a game to your favorites.
 - On the game's details page, **X** opens collections and genre change.
 - From 0.9.55 there are also four collections that fill themselves, next to yours: **To finish** (games with an autosave played in the last 30 days), **Quick sessions** (usually under 10 minutes a session), **Two players** (from the data of Download images) and **Never played**. They appear only when they have games.
 - **Settings → Games → Game genres** renames or merges genres.
 - **Duplicate games** decides what to show when an arcade game is in both FinalBurn Neo and MAME.
-- **Platforms** (the first button on the home screen) shows each emulator as an illustration: A opens its library.
+- **Platforms** (the first button on the home screen) shows each emulator as an illustration: A opens its games.

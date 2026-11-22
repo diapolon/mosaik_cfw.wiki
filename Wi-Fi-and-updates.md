@@ -23,7 +23,7 @@ From the page you can:
 - **download** any file, or a whole folder as a zip, for example all your saves or the logs;
 - **create folders, rename and delete**.
 
-You can write only in `Roms`, `Bios`, `Saves`, `Media`, `Music`, `Video`, `Linux`, `Apps`, `Bezels` and `Themes`. The rest of the system can only be downloaded, and the Wi-Fi passwords are never shown. A file appears on the card only when it has arrived complete: if the power goes off during an upload, the half-copied file is removed the next time you open the window. When you close the window, new games and images show up in the library right away.
+You can write only in `Roms`, `Bios`, `Saves`, `Media`, `Music`, `Video`, `Linux`, `Apps`, `Bezels` and `Themes`. The rest of the system can only be downloaded, and the Wi-Fi passwords are never shown. A file appears on the card only when it has arrived complete: if the power goes off during an upload, the half-copied file is removed the next time you open the window. When you close the window, new games and images show up in Games right away.
 
 The transfer stays on only while the window is open, and the PIN changes every time. **Forget browsers**, in the window, removes all remembered browsers.
 

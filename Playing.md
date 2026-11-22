@@ -4,7 +4,7 @@ How to manage a game from its page and from the menu that opens during play: sav
 
 From 0.9.64 the first item of every game list is **Random game** (a die): **A** picks one of the games shown and opens its page.
 
-In the library, press **X** on a game to open its page: picture, platform, play time and when you last played. From here **A** starts the game, **Y** adds it to favorites or removes it, **X** opens the game options.
+In Games, press **X** on a game to open its page: picture, platform, play time and when you last played. From here **A** starts the game, **Y** adds it to favorites or removes it, **X** opens the game options.
 
 ![Game page](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/game-page.png)
 
@@ -47,7 +47,7 @@ During an arcade or console game press **Menu**. The game pauses; **B** goes bac
 | Shortcuts | The list of combinations with Menu |
 | Like the other games / Like Settings | With **Change for: This game**, removes this game's choices, so it follows the console again; with **All <console> games**, removes the console's choices, so its games follow Settings (choices made for single games stay). Rotation, saves and states stay |
 | Restart | Starts the game again from the beginning; unsaved progress is lost |
-| Exit to menu | Back to the library |
+| Exit to menu | Back to Games |
 
 From 0.9.63 you can also set aspect ratio, filter, bezel and processor for all the games of a console without starting one: on **Platforms**, press **Y** (**Options**) on the console. These are the same choices as **Change for: All <console> games**; controls and game options stay in the game menu.
 
