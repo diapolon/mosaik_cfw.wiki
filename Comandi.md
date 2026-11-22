@@ -23,7 +23,7 @@ Il primo pulsante della schermata iniziale apre **Piattaforme**: un disegno per 
 
 ### Guida degli emulatori
 
-Dalla 0.9.105, in Piattaforme **Select** apre la guida dell'emulatore scelto: il disegno della tua console (Smart Pro o Brick Pro) con cosa fa ogni tasto in quei giochi, e accanto la cartella dove vanno i giochi e i BIOS che servono. Al primo gioco di un emulatore con un menu suo (PSP, Nintendo 64, Dreamcast) la guida compare da sola, una volta. C'è anche nella scheda di ogni emulatore dello Store, prima di installarlo, e dalla 0.9.109 nelle app con tanti tasti (Lettore musicale, Video): **Select** nella schermata App.
+Dalla 0.9.105, in Piattaforme **Select** apre la guida dell'emulatore scelto: il disegno della tua console (Smart Pro o Brick Pro) con cosa fa ogni tasto in quei giochi, e accanto la cartella dove vanno i giochi e i BIOS che servono. Al primo gioco di un emulatore con un menu suo (PSP, Nintendo 64, Dreamcast) la guida compare da sola, una volta. C'è anche nella scheda di ogni emulatore dello Store, prima di installarlo, e dalla 0.9.109 nelle app che ne portano una (**Select** nella schermata App): arriva con le prossime versioni di Lettore musicale e Video.
 
 ![La guida di FinalBurn Neo](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/it/guide.png)
 

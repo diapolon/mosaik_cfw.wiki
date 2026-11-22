@@ -23,7 +23,7 @@ The first button on the home screen opens **Platforms**: one picture per emulato
 
 ### Emulator guide
 
-From 0.9.105, in Platforms **Select** opens the guide of the chosen emulator: a drawing of your console (Smart Pro or Brick Pro) with what each button does in those games, and next to it the folder for the games and the BIOS files they need. The first game of an emulator with its own menu (PSP, Nintendo 64, Dreamcast) shows the guide by itself, once. It is also on each emulator's page in the Store, before you install it, and from 0.9.109 in the apps with many buttons (Music player, Video): **Select** on the Apps screen.
+From 0.9.105, in Platforms **Select** opens the guide of the chosen emulator: a drawing of your console (Smart Pro or Brick Pro) with what each button does in those games, and next to it the folder for the games and the BIOS files they need. The first game of an emulator with its own menu (PSP, Nintendo 64, Dreamcast) shows the guide by itself, once. It is also on each emulator's page in the Store, before you install it, and from 0.9.109 in the apps that bring one (**Select** on the Apps screen): it comes with the next Music player and Video versions.
 
 ![The FinalBurn Neo guide](https://raw.githubusercontent.com/diapolon/mosaik_cfw/main/docs/images/guide.png)
 
