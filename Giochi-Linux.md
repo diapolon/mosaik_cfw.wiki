@@ -40,6 +40,8 @@ Arcade/Linux/MioGioco/
 | `title`, `year`, `author` | Compaiono in Giochi e nella scheda del gioco. |
 | `env` | Variabili d'ambiente impostate prima di avviare il gioco. |
 | `keys` | Per i giochi che non leggono i controller: ogni tasto della console preme il tasto della tastiera indicato. |
+| `cpu` | Velocità del processore mentre il gioco gira: 1 = 816, 2 = 1200, 3 = 1608, 4 = 2000 MHz (dalla 0.9.104). |
+| `opaque` | `true` per un programma che mostra lo schermo nero con il solo audio: Mosaik rende opaco il display mentre gira (dalla 0.9.112). C'è anche in `app.json`. |
 | `min_system` | La versione di Mosaik più vecchia che serve al gioco, per esempio `"0.9.58"`: con un sistema più vecchio non parte e lo dice (dalla 0.9.62). Obbligatorio per i pacchetti dello Store. C'è anche in `app.json`. |
 
 ## Librerie che un gioco può usare
@@ -61,7 +63,7 @@ Arcade/Apps/MiaApp/
     icon.png       facoltativo: icona
 ```
 
-Quando c'è almeno un'app, la schermata iniziale mostra la voce **App** con l'elenco. Le app partono come i giochi Linux (tieni premuto **Menu** per uscire) e non finiscono in Giochi, tra i giochi recenti o nel tempo di gioco. Si copiano con Trasferisci file. Le app copiate da te vanno nel backup insieme ai giochi, e Cancella tutto le toglie; quelle dello Store restano e si reinstallano dopo un ripristino. Dalla 0.9.68 Cancella tutto tiene anche i giochi Linux dello Store.
+Quando c'è almeno un'app, la schermata iniziale mostra la voce **App** con le app in una griglia, come lo Store (dalla 0.9.112; prima un elenco). Le app partono come i giochi Linux (tieni premuto **Menu** per uscire) e non finiscono in Giochi, tra i giochi recenti o nel tempo di gioco. Si copiano con Trasferisci file. Le app copiate da te vanno nel backup insieme ai giochi, e Cancella tutto le toglie; quelle dello Store restano e si reinstallano dopo un ripristino. Dalla 0.9.68 Cancella tutto tiene anche i giochi Linux dello Store.
 
 ## Se qualcosa non va
 
