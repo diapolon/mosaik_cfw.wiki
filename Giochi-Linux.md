@@ -44,6 +44,11 @@ Arcade/Linux/MioGioco/
 | `opaque` | `true` per un programma che mostra lo schermo nero con il solo audio: Mosaik rende opaco il display mentre gira (dalla 0.9.112). C'è anche in `app.json`. |
 | `min_system` | La versione di Mosaik più vecchia che serve al gioco, per esempio `"0.9.58"`: con un sistema più vecchio non parte e lo dice (dalla 0.9.62). Obbligatorio per i pacchetti dello Store. C'è anche in `app.json`. |
 
+
+### Standby automatico
+
+Dalla 0.9.113 anche i giochi Linux vanno in standby da soli, come i menu: dopo i minuti di **Sospensione automatica** (Impostazioni → Sistema) senza toccare niente, anche con il gioco in pausa, la console si sospende e al risveglio riprendi da dov'eri. **Spegnimento automatico** chiude il gioco e spegne. Un gioco che deve restare sveglio, per esempio mentre scarica qualcosa, crea `/tmp/stay_awake` (come sul firmware originale) e lo toglie quando ha finito.
+
 ## Librerie che un gioco può usare
 
 Un gioco trova queste sulla console senza portarle: la libreria C (glibc 2.33), `libstdc++` (GCC 10), `libgcc_s`, `libm`, `libpthread`, `libdl`, `libz`, **SDL2** (2.30.8, con la grafica PowerVR e l'audio), `libEGL` e `libGLESv2` (OpenGL ES 2.0), `libasound`, `libudev`. Dalla 0.9.59 anche **SDL2_image**, **SDL2_mixer** e **SDL2_ttf** (PNG, JPG, OGG, MP3, FLAC, WAV, TTF). Il resto va dentro il programma o in una cartella `lib` del gioco, con `export LD_LIBRARY_PATH="$PWD/lib:$LD_LIBRARY_PATH"` in `launch.sh`.

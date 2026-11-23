@@ -44,6 +44,11 @@ Arcade/Linux/MyGame/
 | `opaque` | `true` for a program that shows a black screen with sound only: Mosaik makes the display opaque while it runs (from 0.9.112). `app.json` has it too. |
 | `min_system` | The oldest Mosaik version the game needs, for example `"0.9.58"`: on an older system it doesn't start and says so (from 0.9.62). Required for Store packages. `app.json` has it too. |
 
+
+### Auto sleep
+
+From 0.9.113 Linux games go to sleep by themselves, like the menus: after the minutes set in **Auto sleep** (Settings → System) without pressing anything, also when the game is paused, the console sleeps; it wakes up where you left it. **Auto power off** closes the game and turns the console off. A game that must stay awake, for example while downloading, creates `/tmp/stay_awake` (as on the stock firmware) and removes it when done.
+
 ## Libraries a game can use
 
 A game finds these on the console without bringing them: the C library (glibc 2.33), `libstdc++` (GCC 10), `libgcc_s`, `libm`, `libpthread`, `libdl`, `libz`, **SDL2** (2.30.8, with the PowerVR graphics chip and sound), `libEGL` and `libGLESv2` (OpenGL ES 2.0), `libasound`, `libudev`. From 0.9.59 also **SDL2_image**, **SDL2_mixer** and **SDL2_ttf** (PNG, JPG, OGG, MP3, FLAC, WAV, TTF). Anything else goes inside the program or in a `lib` folder of the game, with `export LD_LIBRARY_PATH="$PWD/lib:$LD_LIBRARY_PATH"` in `launch.sh`.
