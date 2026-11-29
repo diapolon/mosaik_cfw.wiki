@@ -73,3 +73,14 @@ La musica del menu suona solo da `Music/Menu` ed è spenta di partenza (dalla 0.
 ## Serve più dettaglio
 
 Il registro è spento di base. Accendilo in **Impostazioni → Aggiornamenti → Registro diagnostico**, riavvia la console, riproduci il problema e guarda i file in `Arcade/Logs`.
+
+## Ho tolto la scheda a console accesa
+
+Dalla 0.9.114 il sistema gira in memoria, quindi non si rompe niente: una finestra dice **Scheda tolta** e conta fino allo spegnimento o alla sospensione (**Impostazioni → Sistema → Scheda tolta**), con **Sospendi ora** e **Spegni ora**. I LED lampeggiano rossi. Finché la scheda è fuori non si scrive niente.
+
+- **Rimetti la stessa scheda**: la console la controlla e riprende da dove eri. Un gioco va in pausa e riprende; un gioco su disco (PlayStation, Sega CD, PC Engine CD) si salva e si riapre dallo stesso punto; un gioco Linux o un'app si chiude e torni al menu.
+- **Una scheda infilata a metà** conta come ancora fuori: spingila bene e il conto alla rovescia si ferma.
+- **Una scheda diversa** fa riavviare la console, senza scriverci niente.
+- **Non togliere la scheda mentre la console è in sospensione**: una scheda cambiata sul computer e rimessa prima del risveglio potrebbe non essere notata. Spegni prima la console, oppure usa **Trasferisci file**.
+
+Com'è andata è scritto in `Arcade/Logs/scheda-tolta.txt`.

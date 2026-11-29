@@ -60,7 +60,8 @@ Settings open with **Start** and are organized in eight sections. How they look 
 | Bluetooth devices | Search (**Y**), pair and connect (**A**), forget (**X**) headphones, speakers and controllers. |
 | Automatic time | From 0.9.64, on by default: with Wi-Fi connected the console gets the exact time from the internet, once per power on. |
 | Date and time, Time zone | The time also follows daylight saving. From 0.9.39 every time zone is there: **A** on Time zone opens the regions, then the cities with their offset from UTC. |
-| Auto sleep | Puts the console to sleep after a period without input, in the launcher and (from 0.9.57) in the apps. Never while the console is working: downloading, installing, checking, transferring files, playing. A window waiting for your choice does not keep it awake. The power button wakes it. |
+| Card removed | From 0.9.114: what the console does when you take the card out with it on: turn off or sleep after 30 seconds, 1 or 5 minutes. See [Troubleshooting](Troubleshooting#i-took-the-card-out-with-the-console-on). |
+| Auto sleep | Puts the console to sleep after a period without input, in the launcher, (from 0.9.57) in the apps and (from 0.9.113) in Linux games, also while paused; a controller connected after the game started, or a button held down, counts as play. Never while the console is working: downloading, installing, checking, transferring files, playing. A window waiting for your choice does not keep it awake. The power button wakes it. |
 | Auto power off | Powers off after a period without input, in the launcher and (from 0.9.57) in the apps, with the same rules as Auto sleep. |
 
 ## ROMs and images

@@ -60,7 +60,8 @@ Le impostazioni si aprono con **Start** e sono divise in otto sezioni. L'aspetto
 | Dispositivi Bluetooth | Cerca (**Y**), abbina e collega (**A**), dimentica (**X**) cuffie, casse e controller. |
 | Ora automatica | Dalla 0.9.64, accesa di partenza: con il Wi-Fi collegato la console prende l'ora esatta da internet, una volta per accensione. |
 | Data e ora, Fuso orario | L'ora segue anche l'ora legale. Dalla 0.9.39 ci sono tutti i fusi: **A** su Fuso orario apre le regioni, poi le città con lo scostamento da UTC. |
-| Sospensione automatica | Mette in sospensione dopo un periodo senza usare i tasti, nel launcher e (dalla 0.9.57) nelle app. Mai mentre la console lavora: scarica, installa, verifica, trasferisce file, gioca. Una finestra che aspetta una scelta non la tiene sveglia. Il tasto di accensione la risveglia. |
+| Scheda tolta | Dalla 0.9.114: cosa fa la console quando togli la scheda a console accesa: spegnersi o sospendersi dopo 30 secondi, 1 o 5 minuti. Vedi [Problemi frequenti](Problemi-frequenti#ho-tolto-la-scheda-a-console-accesa). |
+| Sospensione automatica | Mette in sospensione dopo un periodo senza usare i tasti, nel launcher, (dalla 0.9.57) nelle app e (dalla 0.9.113) nei giochi Linux, anche in pausa; un controller collegato dopo l'avvio del gioco, o un tasto tenuto premuto, conta come gioco. Mai mentre la console lavora: scarica, installa, verifica, trasferisce file, gioca. Una finestra che aspetta una scelta non la tiene sveglia. Il tasto di accensione la risveglia. |
 | Spegnimento automatico | Spegne dopo un periodo senza usare i tasti, nel launcher e (dalla 0.9.57) nelle app, con le stesse regole della sospensione. |
 
 ## ROM e immagini

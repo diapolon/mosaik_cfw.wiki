@@ -73,3 +73,14 @@ Menu music plays only from `Music/Menu` and is off by default (from 0.9.61). Fro
 ## Need more detail
 
 Logs are off by default. Turn them on in **Settings → Updates → Diagnostic log**, restart the console, reproduce the problem and look at the files in `Arcade/Logs`.
+
+## I took the card out with the console on
+
+From 0.9.114 the system runs from memory, so nothing breaks: a window says **Card removed** and counts down to turning off or sleeping (**Settings → System → Card removed**), with **Sleep now** and **Turn off now**. The LEDs blink red. Nothing is written while the card is out.
+
+- **Put the same card back**: the console checks it and carries on where you were. A game pauses and resumes; a disc game (PlayStation, Sega CD, PC Engine CD) is saved and reopened at the same point; a Linux game or app closes and you go back to the menu.
+- **A card that is only half in** counts as still out: push it in properly and the countdown stops.
+- **A different card** makes the console restart, without writing anything on it.
+- **Don't take the card out while the console sleeps**: a card changed on a computer and put back before waking may not be noticed. Turn the console off first, or use **Transfer files**.
+
+What happened is written in `Arcade/Logs/scheda-tolta.txt`.
